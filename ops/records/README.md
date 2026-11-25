@@ -1,0 +1,33 @@
+# ops/records/ — registros Variorum
+
+Un **registro Variorum** es un sidecar JSON que identifica un artefacto por el `sha256` de sus bytes y dice qué etiqueta de versión le da el proyecto. La especificación es pública: <https://github.com/kaelaxiom/variorum>.
+
+Este directorio guarda un registro por cada artefacto del archivo que se ha podido **hashear desde sus propios bytes**. El nombre de cada archivo es `<12 hex del digest>.variorum.json` (regla `CORE-13` del estándar), así que dos registros nunca colisionan aunque describan archivos homónimos.
+
+| Registro | Artefacto | Etiqueta | Tamaño |
+|---|---|---|---|
+| [`fc0cadf23dc1.variorum.json`](fc0cadf23dc1.variorum.json) | `Gel86a.zip` — instalador final de GEL 8.6a (2002) | `custom` 8.6 | 2 520 484 B |
+
+## Cómo se emite
+
+```bash
+# el digest se calcula del archivo; el script no acepta un digest como entrada
+python3 ops/tools/variorum_record.py stamp <archivo> \
+  --scheme-name custom --version <etiqueta> --conformance core
+```
+
+## Cómo se comprueba
+
+```bash
+# recomputa el digest y el tamaño del artefacto y los compara con el registro
+python3 ops/tools/variorum_record.py check ops/records/<prefijo>.variorum.json --artifact <archivo>
+```
+
+`check` devuelve 0 si el registro sigue describiendo esos bytes y 1 si dejó de hacerlo. Es la única comprobación que este repositorio puede hacer por su cuenta; la validación completa del formato la hace el CLI de referencia del estándar.
+
+## Reglas
+
+1. **El digest se calcula, nunca se copia.** El panel de descargas ya guarda un `sha256` por archivo alojado; copiarlo al registro convertiría la evidencia en una segunda afirmación de lo mismo. Sólo se emite registro para los bytes que se han tenido en la mano.
+2. **Un artefacto, un registro.** Nada de registrar "la colección" en un solo archivo; para relacionar artefactos el estándar tiene `lineage`, que este proyecto todavía no usa.
+3. **La etiqueta es la del archivo, sin normalizar.** `8.6` es la versión de la taxonomía de [ADR-011](../../docs/adr/011-descargas-coleccion-privada.md); `Gel 8.6a (instalador final)` es la variante y vive en la ficha, no en el registro.
+4. **La declaración de conformidad es explícita** (`--conformance core`): dice qué clases del estándar satisface el proyecto, y el script se niega a declarar una clase cuyo miembro no escribe.

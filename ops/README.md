@@ -4,7 +4,8 @@
 ops/
 ├── deploy/    → deploy.py (ftplib + BWS; SOLO complementa, nunca borra)
 ├── tests/     → smoke/e2e (lint PHP, curl, paridad)
-├── tools/     → importador Markdown→SQLite + verificador de paridad
+├── tools/     → importador Markdown→SQLite + verificador de paridad + registros Variorum
+├── records/   → registros Variorum de los artefactos publicados (uno por artefacto)
 └── reports/   → reportes generados (paridad, QA)
 ```
 
@@ -22,6 +23,10 @@ rm -f app/data/ops.sqlite && bash ops/tests/e2e.sh        # 0 fallos
 
 # Deploy (credenciales BWS en runtime)
 python3 ops/deploy/deploy.py --root                       # producción; catálogo: patrón .uploading + RENAME
+
+# Registro Variorum de un artefacto publicado (el digest se calcula del archivo)
+python3 ops/tools/variorum_record.py stamp <archivo> --scheme-name custom --version <etiqueta> --conformance core
+python3 ops/tools/variorum_record.py check ops/records/<prefijo>.variorum.json --artifact <archivo>
 ```
 
-Ver también [AGENTS.md](../AGENTS.md) (flujo de contenido completo) y [SPEC v3 §8](../docs/SPEC.md) (operación).
+Ver también [AGENTS.md](../AGENTS.md) (flujo de contenido completo), [SPEC v3 §8](../docs/SPEC.md) (operación) y [Variorum](../docs/variorum.md) (registros de los artefactos publicados).
