@@ -33,7 +33,8 @@
       {"slug": "ofimatica", "label": "Ofimática", "tools": ["lotus-1-2-3", "microsoft-excel"]},
       {"slug": "arte-ascii", "label": "Arte ASCII", "tools": ["bannermania", "figlet"]},
       {"slug": "mantenimiento", "label": "Mantenimiento", "tools": ["system-mechanic"]},
-      {"slug": "agentes-ia", "label": "Agentes de IA", "tools": ["openclaw"]}
+      {"slug": "agentes-ia", "label": "Agentes de IA", "tools": ["openclaw"]},
+      {"slug": "computo-distribuido", "label": "Cómputo distribuido", "tools": ["seti-at-home"]}
     ],
     "editor": [
       {"slug": "ides", "label": "IDEs",

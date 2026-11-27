@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-10-15T10:24:40",
+  "generated_at": "2026-11-27T17:46:06",
   "base_url": "https://software-tools.pcabrera.com",
   "tools": {
     "axon-idea-processor": [
@@ -892,6 +892,43 @@
         "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
         "license": "Comercial — TheBrain Technologies",
         "source_url": "https://www.thebrain.com/"
+      }
+    ],
+    "program-cc": [
+      {
+        "filename": "cc.zip",
+        "version": "3B",
+        "variant": "DOS (paquete completo)",
+        "year": "1985",
+        "visibility": "clave",
+        "size": "483 KB",
+        "sha256": "5777eb4d4eb449f5c1a2c896a822c729da6175c58a2050d45aa831c2e750d1cb",
+        "license": "Comercial histórico (©1984–85 Peter M. Thompson) — colección privada; redistribución no verificada",
+        "source_url": ""
+      }
+    ],
+    "seti-at-home": [
+      {
+        "filename": "SETIhome_3.03_Windows.exe",
+        "version": "3.03",
+        "variant": "Instalador Windows (cliente + protector de pantalla)",
+        "year": "2000",
+        "visibility": "clave",
+        "size": "775 KB",
+        "sha256": "4d89ad1eb9ab94937e5424369a4da928fe338e3d7248b0962fec7c4b775318fd",
+        "license": "Freeware — UC Berkeley (SETI@home); copia de estudio, redistribución no verificada",
+        "source_url": "https://setiathome.berkeley.edu/"
+      },
+      {
+        "filename": "seti-at-home.oficial.link",
+        "version": "",
+        "variant": "Sitio oficial (SETI@home, en hibernación)",
+        "year": "1999",
+        "visibility": "enlace",
+        "size": "1 B",
+        "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+        "license": "Proyecto de UC Berkeley — sitio oficial",
+        "source_url": "https://setiathome.berkeley.edu/"
       }
     ],
     "system-mechanic": [
