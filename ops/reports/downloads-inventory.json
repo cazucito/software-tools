@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-27T17:46:06",
+  "generated_at": "2026-11-27T17:56:10",
   "base_url": "https://software-tools.pcabrera.com",
   "tools": {
     "axon-idea-processor": [
@@ -103,6 +103,41 @@
         "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
         "license": "Comercial — Balsamiq",
         "source_url": "https://balsamiq.com/wireframes/desktop/release-notes/"
+      }
+    ],
+    "brainwave-generator": [
+      {
+        "filename": "brainwave-generator.oficial.link",
+        "version": "",
+        "variant": "Sitio oficial",
+        "year": "2005",
+        "visibility": "enlace",
+        "size": "1 B",
+        "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+        "license": "Shareware — Noromaa Solutions",
+        "source_url": "https://www.bwgen.com/"
+      },
+      {
+        "filename": "bwgen-3.1.12.oficial.link",
+        "version": "3.1.12",
+        "variant": "Descarga oficial (3.1.12, 2005-02-22)",
+        "year": "2005",
+        "visibility": "enlace",
+        "size": "1 B",
+        "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+        "license": "Shareware — Noromaa Solutions",
+        "source_url": "https://www.bwgen.com/download.html"
+      },
+      {
+        "filename": "bwgen31.exe",
+        "version": "3.1.12",
+        "variant": "Instalador Windows (autoextraíble)",
+        "year": "2005",
+        "visibility": "clave",
+        "size": "1.2 MB",
+        "sha256": "6315041f0f961cee1e54eee6d964447e55cbcf203d2b30aca0865009e3a3c916",
+        "license": "Shareware — Noromaa Solutions (prueba de un mes; licencia personal 40 USD)",
+        "source_url": "https://www.bwgen.com/download.html"
       }
     ],
     "gel": [
