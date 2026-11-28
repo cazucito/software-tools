@@ -1,0 +1,28 @@
+{
+  "variorum": "0.1",
+  "id": "urn:variorum:sha256:3320334c3147835283183991573fde5df5299f89bc280fd5f27beda3d1d921b5",
+  "artifact": {
+    "digest": "sha256:3320334c3147835283183991573fde5df5299f89bc280fd5f27beda3d1d921b5",
+    "size": 1257497,
+    "mediaType": "application/vnd.microsoft.portable-executable",
+    "name": "pae-1.55.exe"
+  },
+  "scheme": {
+    "name": "custom",
+    "version": "1.55"
+  },
+  "created": "2026-11-27T20:15:00-06:00",
+  "producer": {
+    "name": "software-tools",
+    "kind": "software",
+    "software": {
+      "name": "ops/tools/variorum_record.py",
+      "version": "1.0.0"
+    }
+  },
+  "extensions": {
+    "variorum:conformance": [
+      "core"
+    ]
+  }
+}

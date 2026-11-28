@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-27T20:03:49",
+  "generated_at": "2026-11-27T20:15:33",
   "base_url": "https://software-tools.pcabrera.com",
   "tools": {
     "audiosphere": [
@@ -552,6 +552,30 @@
         "sha256": "39f1335b49b5e46aa97d28c7963831b8113060e39a4013c15bc564294f7df7f6",
         "license": "GEL plug-in — freeware",
         "source_url": ""
+      }
+    ],
+    "i-vcdp": [
+      {
+        "filename": "i-vcdp-1999.exe",
+        "version": "1999",
+        "variant": "Instalador InstallShield (1999)",
+        "year": "1999",
+        "visibility": "clave",
+        "size": "1.2 MB",
+        "sha256": "553d9913bb5fa8196fc304a0e7d653485142428199be97e3e633d7104468ca0d",
+        "license": "Open source — proyecto I-VCDP (SourceForge)",
+        "source_url": "https://sourceforge.net/projects/i-vcdp/"
+      },
+      {
+        "filename": "i-vcdp-sitio.oficial.link",
+        "version": "",
+        "variant": "Sitio oficial (SourceForge)",
+        "year": "1999",
+        "visibility": "enlace",
+        "size": "1 B",
+        "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+        "license": "Proyecto I-VCDP",
+        "source_url": "https://sourceforge.net/projects/i-vcdp/"
       }
     ],
     "icddb": [
@@ -1193,6 +1217,19 @@
         "source_url": "https://web.archive.org/web/20050108094649/http://www.fastream.com/"
       }
     ],
+    "pae": [
+      {
+        "filename": "pae-1.55.exe",
+        "version": "1.55",
+        "variant": "Paquete 16 bits (NE)",
+        "year": "1998",
+        "visibility": "clave",
+        "size": "1.2 MB",
+        "sha256": "3320334c3147835283183991573fde5df5299f89bc280fd5f27beda3d1d921b5",
+        "license": "Desconocida — autor sin identificar",
+        "source_url": ""
+      }
+    ],
     "pdf-xchange": [
       {
         "filename": "pdf-xchange-sitio.oficial.link",
@@ -1340,6 +1377,54 @@
         "sha256": "5777eb4d4eb449f5c1a2c896a822c729da6175c58a2050d45aa831c2e750d1cb",
         "license": "Comercial histórico (©1984–85 Peter M. Thompson) — colección privada; redistribución no verificada",
         "source_url": ""
+      }
+    ],
+    "quicktime": [
+      {
+        "filename": "quicktime-6-installer.zip",
+        "version": "6",
+        "variant": "Instalador + caché offline (zip)",
+        "year": "2002",
+        "visibility": "clave",
+        "size": "10.6 MB",
+        "sha256": "78341ccb74f905649e02c209880336e545246de15bb6ebf025d102d243dd7c36",
+        "license": "Freeware — Apple Inc. (QuickTime 6; Player gratuito, Pro de pago)",
+        "source_url": "http://web.archive.org/web/20050101014740/http://www.apple.com:80/quicktime/"
+      },
+      {
+        "filename": "quicktime-sitio.oficial.link",
+        "version": "",
+        "variant": "Sitio oficial (Wayback, 2005)",
+        "year": "2002",
+        "visibility": "enlace",
+        "size": "1 B",
+        "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+        "license": "Apple Inc.",
+        "source_url": "http://web.archive.org/web/20050101014740/http://www.apple.com:80/quicktime/"
+      }
+    ],
+    "realone-player": [
+      {
+        "filename": "realone-player-2-gold.exe",
+        "version": "2 Gold",
+        "variant": "Instalador Windows",
+        "year": "2003",
+        "visibility": "clave",
+        "size": "8.2 MB",
+        "sha256": "7f75a1eb123b6712ac5d9f9bddd8a5e7e6a1bbdab44fa34db89ffe4493cf4876",
+        "license": "Freeware — RealNetworks",
+        "source_url": "http://web.archive.org/web/20031207052137/http://www.real.com:80/realone/"
+      },
+      {
+        "filename": "realone-player-sitio.oficial.link",
+        "version": "",
+        "variant": "Sitio oficial (Wayback, 2003)",
+        "year": "2003",
+        "visibility": "enlace",
+        "size": "1 B",
+        "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+        "license": "RealNetworks, Inc.",
+        "source_url": "http://web.archive.org/web/20031207052137/http://www.real.com:80/realone/"
       }
     ],
     "scrivener": [
@@ -1539,6 +1624,30 @@
         "sha256": "dc09538d04cb899218f3bdfdb5205f60359cff68cb1428d1228c6d91743d8cb9",
         "license": "GPLv3 — open source (umlet/umlet)",
         "source_url": ""
+      }
+    ],
+    "viplay": [
+      {
+        "filename": "viplay-2.09.exe",
+        "version": "2.09",
+        "variant": "Instalador Windows (full)",
+        "year": "2004",
+        "visibility": "clave",
+        "size": "1013 KB",
+        "sha256": "7aefeb29a01c65b80e8bef0cb20857d600348ec2045e12e2146aeb77bf306408",
+        "license": "Freeware — URUWorks",
+        "source_url": "https://www.uruworks.net/"
+      },
+      {
+        "filename": "viplay-sitio.oficial.link",
+        "version": "",
+        "variant": "Sitio oficial",
+        "year": "2004",
+        "visibility": "enlace",
+        "size": "1 B",
+        "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+        "license": "URUWorks",
+        "source_url": "https://www.uruworks.net/"
       }
     ],
     "vnc": [

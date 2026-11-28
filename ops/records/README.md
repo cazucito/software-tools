@@ -34,6 +34,11 @@ Este directorio guarda un registro por cada artefacto del archivo que se ha podi
 | [`163adb3fdef7.variorum.json`](163adb3fdef7.variorum.json) | `scrivener-1.6.1.exe` — Scrivener 1.6.1 (2011) | `custom` 1.6.1 | 55 621 528 B |
 | [`61e9a861fcfb.variorum.json`](61e9a861fcfb.variorum.json) | `winpdfeditor-2.0.1.exe` — WinPDFEditor 2.0.1 (2013) | `custom` 2.0.1 | 28 391 488 B |
 | [`e6220f497b29.variorum.json`](e6220f497b29.variorum.json) | `criptext.exe` — Criptext (versión sin identificar) | `custom` desconocida | 300 032 B |
+| [`78341ccb74f9.variorum.json`](78341ccb74f9.variorum.json) | `quicktime-6-installer.zip` — QuickTime 6 (instalador + caché) | `custom` 6 | 11 115 204 B |
+| [`7f75a1eb123b.variorum.json`](7f75a1eb123b.variorum.json) | `realone-player-2-gold.exe` — RealOne Player 2 Gold | `custom` 2-Gold | 8 630 272 B |
+| [`7aefeb29a01c.variorum.json`](7aefeb29a01c.variorum.json) | `viplay-2.09.exe` — ViPlay 2.09 | `custom` 2.09 | 1 037 257 B |
+| [`553d9913bb5f.variorum.json`](553d9913bb5f.variorum.json) | `i-vcdp-1999.exe` — I-VCDP (1999) | `custom` 1999 | 1 234 944 B |
+| [`3320334c3147.variorum.json`](3320334c3147.variorum.json) | `pae-1.55.exe` — PAE 1.55 (sin identificar) | `custom` 1.55 | 1 257 497 B |
 
 ## Cómo se emite
 
