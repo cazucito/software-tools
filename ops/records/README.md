@@ -11,6 +11,13 @@ Este directorio guarda un registro por cada artefacto del archivo que se ha podi
 | [`6315041f0f96.variorum.json`](6315041f0f96.variorum.json) | `bwgen31.exe` — instalador de BrainWave Generator 3.1.12 (2005) | `custom` 3.1.12 | 1 207 296 B |
 | [`04a867f3dc5e.variorum.json`](04a867f3dc5e.variorum.json) | `codigo-b-3.0-2003.zip` — instalador de Código B 3.0 (2003) | `custom` 3.0 | 49 366 010 B |
 | [`4938757855a8.variorum.json`](4938757855a8.variorum.json) | `copernic-2001-pro-5.0.zip` — instalador de Copernic 2001 Pro 5.0 (2001) | `custom` 5.0 | 5 676 809 B |
+| [`29ea7f607c1f.variorum.json`](29ea7f607c1f.variorum.json) | `netfileserver-6.7.5.zip` — NetFileServer 6.7.5 (2002) | `custom` 6.7.5 | 2 209 605 B |
+| [`fca3fe010543.variorum.json`](fca3fe010543.variorum.json) | `Teleport_Pro_Installer.exe` — instalador de Teleport Pro (2003) | `custom` 2003 | 684 439 B |
+| [`88d64f61c68c.variorum.json`](88d64f61c68c.variorum.json) | `ws_ftple.exe` — WS_FTP LE (2000) | `custom` LE | 707 072 B |
+| [`9cb5f83e0004.variorum.json`](9cb5f83e0004.variorum.json) | `wsftppro_spanish.exe` — WS_FTP Pro 8.02 (2000) | `custom` 8.02 | 4 505 759 B |
+| [`88767c6ce9d1.variorum.json`](88767c6ce9d1.variorum.json) | `Bmonitorpro.exe` — Bandwidth Monitor Pro (1999) | `custom` 2 | 1 085 440 B |
+| [`5048db1fc4f3.variorum.json`](5048db1fc4f3.variorum.json) | `Mobilenetswitch2.msi` — Mobile Net Switch 2 (2004) | `custom` 2 | 2 866 688 B |
+| [`f1d0b5f5b1a5.variorum.json`](f1d0b5f5b1a5.variorum.json) | `vnc-visores-2015-2017.zip` — visores RealVNC y TigerVNC | `custom` 2015-2017 | 36 598 629 B |
 
 ## Cómo se emite
 

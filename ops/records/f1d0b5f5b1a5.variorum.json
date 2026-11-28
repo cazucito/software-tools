@@ -1,0 +1,28 @@
+{
+  "variorum": "0.1",
+  "id": "urn:variorum:sha256:f1d0b5f5b1a574dc1c9f68e2605d3cfec6bd008f3a7edd8ae013d2865e43c5af",
+  "artifact": {
+    "digest": "sha256:f1d0b5f5b1a574dc1c9f68e2605d3cfec6bd008f3a7edd8ae013d2865e43c5af",
+    "size": 36598629,
+    "mediaType": "application/zip",
+    "name": "vnc-visores-2015-2017.zip"
+  },
+  "scheme": {
+    "name": "custom",
+    "version": "2015-2017"
+  },
+  "created": "2026-11-27T19:10:19-06:00",
+  "producer": {
+    "name": "software-tools",
+    "kind": "software",
+    "software": {
+      "name": "ops/tools/variorum_record.py",
+      "version": "1.0.0"
+    }
+  },
+  "extensions": {
+    "variorum:conformance": [
+      "core"
+    ]
+  }
+}

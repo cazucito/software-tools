@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-27T18:46:56",
+  "generated_at": "2026-11-27T19:11:04",
   "base_url": "https://software-tools.pcabrera.com",
   "tools": {
     "axon-idea-processor": [
@@ -103,6 +103,30 @@
         "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
         "license": "Comercial — Balsamiq",
         "source_url": "https://balsamiq.com/wireframes/desktop/release-notes/"
+      }
+    ],
+    "bandwidth-monitor-pro": [
+      {
+        "filename": "Bmonitorpro.exe",
+        "version": "2",
+        "variant": "Instalador Windows",
+        "year": "1999",
+        "visibility": "clave",
+        "size": "1.0 MB",
+        "sha256": "88767c6ce9d10468dda4f11d07a86e6c0ac3e6a2dd74acce7b2650f57d90e2a4",
+        "license": "Shareware — bandwidthmonitorpro.com",
+        "source_url": "https://web.archive.org/web/20041230114352/http://www.bandwidthmonitorpro.com/"
+      },
+      {
+        "filename": "bandwidth-monitor-pro-sitio.oficial.link",
+        "version": "",
+        "variant": "Sitio del producto (Wayback, 2004)",
+        "year": "1999",
+        "visibility": "enlace",
+        "size": "1 B",
+        "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+        "license": "bandwidthmonitorpro.com",
+        "source_url": "https://web.archive.org/web/20041230114352/http://www.bandwidthmonitorpro.com/"
       }
     ],
     "brainwave-generator": [
@@ -443,6 +467,30 @@
         "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
         "license": "Comercial — Corel Corporation",
         "source_url": "https://www.mindmanager.com/"
+      }
+    ],
+    "mobile-net-switch": [
+      {
+        "filename": "Mobilenetswitch2.msi",
+        "version": "2",
+        "variant": "Instalador MSI (Windows)",
+        "year": "2004",
+        "visibility": "clave",
+        "size": "2.7 MB",
+        "sha256": "5048db1fc4f30addf11916c64bf183783993b2d75de8c81ae32eb655ab9c9da2",
+        "license": "Comercial — Rinie Huijgen / Mobile Net Switch",
+        "source_url": "https://web.archive.org/web/20050101011039/http://www.mobilenetswitch.com/"
+      },
+      {
+        "filename": "mobile-net-switch-sitio.oficial.link",
+        "version": "",
+        "variant": "Sitio del producto (Wayback, 2005)",
+        "year": "2004",
+        "visibility": "enlace",
+        "size": "1 B",
+        "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+        "license": "Mobile Net Switch",
+        "source_url": "https://web.archive.org/web/20050101011039/http://www.mobilenetswitch.com/"
       }
     ],
     "netbeans": [
@@ -953,6 +1001,30 @@
         "source_url": ""
       }
     ],
+    "netfileserver": [
+      {
+        "filename": "netfileserver-6.7.5.zip",
+        "version": "6.7.5",
+        "variant": "Instalador completo (zip)",
+        "year": "2002",
+        "visibility": "clave",
+        "size": "2.1 MB",
+        "sha256": "29ea7f607c1f2d8a986eabe588b1aab0296a80c07c349ef977562b203a910448",
+        "license": "Freeware — Fastream Technologies",
+        "source_url": "https://web.archive.org/web/20050108094649/http://www.fastream.com/"
+      },
+      {
+        "filename": "netfileserver-sitio.oficial.link",
+        "version": "",
+        "variant": "Sitio del fabricante (Wayback, 2005)",
+        "year": "2002",
+        "visibility": "enlace",
+        "size": "1 B",
+        "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+        "license": "Fastream Technologies",
+        "source_url": "https://web.archive.org/web/20050108094649/http://www.fastream.com/"
+      }
+    ],
     "personal-brain": [
       {
         "filename": "Personal_Brain_3.02.zip",
@@ -1071,6 +1143,30 @@
         "source_url": "https://www.iolo.com/products/system-mechanic/"
       }
     ],
+    "teleport-pro": [
+      {
+        "filename": "Teleport_Pro_Installer.exe",
+        "version": "",
+        "variant": "Instalador Windows (2003)",
+        "year": "2003",
+        "visibility": "clave",
+        "size": "668 KB",
+        "sha256": "fca3fe010543280fc12ea831d79c6a06f71a0a072faa1224069358d176185ff6",
+        "license": "Comercial — Tennyson Maxwell / TMax Software",
+        "source_url": "https://web.archive.org/web/20120419223736/http://www.teleportpro.com/"
+      },
+      {
+        "filename": "teleport-pro-sitio.oficial.link",
+        "version": "",
+        "variant": "Sitio oficial (Wayback, 2012)",
+        "year": "2003",
+        "visibility": "enlace",
+        "size": "1 B",
+        "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+        "license": "Tennyson Maxwell / TMax Software",
+        "source_url": "https://web.archive.org/web/20120419223736/http://www.teleportpro.com/"
+      }
+    ],
     "thebrain-8": [
       {
         "filename": "TheBrain_windows_8_0_1_3.exe",
@@ -1161,6 +1257,76 @@
         "sha256": "dc09538d04cb899218f3bdfdb5205f60359cff68cb1428d1228c6d91743d8cb9",
         "license": "GPLv3 — open source (umlet/umlet)",
         "source_url": ""
+      }
+    ],
+    "vnc": [
+      {
+        "filename": "vnc-realvnc.oficial.link",
+        "version": "",
+        "variant": "Sitio oficial (RealVNC)",
+        "year": "2015",
+        "visibility": "enlace",
+        "size": "1 B",
+        "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+        "license": "RealVNC Ltd",
+        "source_url": "https://www.realvnc.com/"
+      },
+      {
+        "filename": "vnc-tigervnc.oficial.link",
+        "version": "",
+        "variant": "Sitio oficial (TigerVNC)",
+        "year": "2015",
+        "visibility": "enlace",
+        "size": "1 B",
+        "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+        "license": "TigerVNC project",
+        "source_url": "https://tigervnc.org/"
+      },
+      {
+        "filename": "vnc-visores-2015-2017.zip",
+        "version": "5.2.3 / 1.8.80",
+        "variant": "Visores RealVNC y TigerVNC (zip)",
+        "year": "2015",
+        "visibility": "clave",
+        "size": "34.9 MB",
+        "sha256": "f1d0b5f5b1a574dc1c9f68e2605d3cfec6bd008f3a7edd8ae013d2865e43c5af",
+        "license": "RealVNC (comercial) y TigerVNC (GPLv2)",
+        "source_url": "https://www.realvnc.com/"
+      }
+    ],
+    "ws-ftp": [
+      {
+        "filename": "ws-ftp.oficial.link",
+        "version": "",
+        "variant": "Ficha del producto (Wikipedia)",
+        "year": "2000",
+        "visibility": "enlace",
+        "size": "1 B",
+        "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+        "license": "Ipswitch, Inc.",
+        "source_url": "https://en.wikipedia.org/wiki/WS_FTP"
+      },
+      {
+        "filename": "ws_ftple.exe",
+        "version": "LE",
+        "variant": "Instalador Windows (edición LE)",
+        "year": "2000",
+        "visibility": "clave",
+        "size": "691 KB",
+        "sha256": "88d64f61c68cdb3a3a875a18393b23e32ed6deeb4c4071cb851b91e9b5b6a661",
+        "license": "Freeware — Ipswitch (edición LE)",
+        "source_url": "https://en.wikipedia.org/wiki/WS_FTP"
+      },
+      {
+        "filename": "wsftppro_spanish.exe",
+        "version": "8.02",
+        "variant": "Instalador Windows (Pro, español)",
+        "year": "2000",
+        "visibility": "clave",
+        "size": "4.3 MB",
+        "sha256": "9cb5f83e0004d808be765fd5749793ca457846070b4077b6214442fb6b002385",
+        "license": "Comercial — Ipswitch",
+        "source_url": "https://en.wikipedia.org/wiki/WS_FTP"
       }
     ]
   }

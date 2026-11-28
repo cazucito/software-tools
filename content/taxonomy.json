@@ -22,10 +22,10 @@
   "families": {
     "tool": [
       {"slug": "navegadores", "label": "Navegadores",
-       "tools": ["netscape-navigator", "internet-explorer", "mozilla-firefox", "google-chrome"]},
+       "tools": ["netscape-navigator", "internet-explorer", "mozilla-firefox", "google-chrome", "teleport-pro"]},
       {"slug": "correo", "label": "Correo", "tools": ["eudora", "microsoft-outlook"]},
       {"slug": "archivos-y-respaldo", "label": "Archivos y respaldo",
-       "tools": ["pkzip", "winzip", "norton-commander", "windows-explorer", "norton-ghost", "acronis-true-image"]},
+       "tools": ["pkzip", "winzip", "norton-commander", "windows-explorer", "norton-ghost", "acronis-true-image", "netfileserver", "ws-ftp"]},
       {"slug": "diagramacion", "label": "Diagramación y conocimiento",
        "tools": ["axon-idea-processor", "balsamiq-mockups", "mindmanager", "personal-brain", "thebrain-8", "umlet"]},
       {"slug": "calculo-e-ingenieria", "label": "Cálculo e ingeniería",
@@ -37,7 +37,9 @@
       {"slug": "computo-distribuido", "label": "Cómputo distribuido", "tools": ["seti-at-home"]},
       {"slug": "audio-y-bienestar", "label": "Audio y bienestar", "tools": ["brainwave-generator"]},
       {"slug": "estudio-biblico", "label": "Estudio bíblico", "tools": ["codigo-b"]},
-      {"slug": "busqueda", "label": "Búsqueda", "tools": ["copernic-2001"]}
+      {"slug": "busqueda", "label": "Búsqueda", "tools": ["copernic-2001"]},
+      {"slug": "redes", "label": "Redes", "tools": ["bandwidth-monitor-pro", "mobile-net-switch"]},
+      {"slug": "acceso-remoto", "label": "Acceso remoto", "tools": ["vnc"]}
     ],
     "editor": [
       {"slug": "ides", "label": "IDEs",
