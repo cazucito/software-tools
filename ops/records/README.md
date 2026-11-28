@@ -18,6 +18,7 @@ Este directorio guarda un registro por cada artefacto del archivo que se ha podi
 | [`88767c6ce9d1.variorum.json`](88767c6ce9d1.variorum.json) | `Bmonitorpro.exe` — Bandwidth Monitor Pro (1999) | `custom` 2 | 1 085 440 B |
 | [`5048db1fc4f3.variorum.json`](5048db1fc4f3.variorum.json) | `Mobilenetswitch2.msi` — Mobile Net Switch 2 (2004) | `custom` 2 | 2 866 688 B |
 | [`f1d0b5f5b1a5.variorum.json`](f1d0b5f5b1a5.variorum.json) | `vnc-visores-2015-2017.zip` — visores RealVNC y TigerVNC | `custom` 2015-2017 | 36 598 629 B |
+| [`6a49f9d05625.variorum.json`](6a49f9d05625.variorum.json) | `audiosphere-2.57.zip` — AudioSphere 2.57 (2001) | `custom` 2.57 | 653 289 B |
 
 ## Cómo se emite
 

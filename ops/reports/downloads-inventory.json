@@ -1,7 +1,31 @@
 {
-  "generated_at": "2026-11-27T19:11:04",
+  "generated_at": "2026-11-27T19:41:12",
   "base_url": "https://software-tools.pcabrera.com",
   "tools": {
+    "audiosphere": [
+      {
+        "filename": "audiosphere-2.57.zip",
+        "version": "2.57",
+        "variant": "Instalador Windows (zip original)",
+        "year": "2001",
+        "visibility": "clave",
+        "size": "638 KB",
+        "sha256": "6a49f9d0562564f1b274a11fada136fb6b2518b70a0b2b0d0dd026a5035efa1f",
+        "license": "Shareware — Svet-Soft (USD 14.97)",
+        "source_url": "http://web.archive.org/web/20020202024534/http://www.svet-soft.com:80/audio.html"
+      },
+      {
+        "filename": "audiosphere-sitio.oficial.link",
+        "version": "",
+        "variant": "Sitio oficial (Wayback, 2002)",
+        "year": "2001",
+        "visibility": "enlace",
+        "size": "1 B",
+        "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+        "license": "Svet-Soft",
+        "source_url": "http://web.archive.org/web/20020202024534/http://www.svet-soft.com:80/audio.html"
+      }
+    ],
     "axon-idea-processor": [
       {
         "filename": "Axon_Idea_2004.zip",
