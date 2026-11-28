@@ -9,6 +9,7 @@ Este directorio guarda un registro por cada artefacto del archivo que se ha podi
 | [`fc0cadf23dc1.variorum.json`](fc0cadf23dc1.variorum.json) | `Gel86a.zip` — instalador final de GEL 8.6a (2002) | `custom` 8.6 | 2 520 484 B |
 | [`4d89ad1eb9ab.variorum.json`](4d89ad1eb9ab.variorum.json) | `SETIhome_3.03_Windows.exe` — instalador del cliente SETI@home 3.03 (diciembre 2000) | `custom` 3.03 | 793 600 B |
 | [`6315041f0f96.variorum.json`](6315041f0f96.variorum.json) | `bwgen31.exe` — instalador de BrainWave Generator 3.1.12 (2005) | `custom` 3.1.12 | 1 207 296 B |
+| [`04a867f3dc5e.variorum.json`](04a867f3dc5e.variorum.json) | `codigo-b-3.0-2003.zip` — instalador de Código B 3.0 (2003) | `custom` 3.0 | 49 366 010 B |
 
 ## Cómo se emite
 

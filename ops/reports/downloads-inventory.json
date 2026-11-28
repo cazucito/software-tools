@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-27T17:56:10",
+  "generated_at": "2026-11-27T18:25:19",
   "base_url": "https://software-tools.pcabrera.com",
   "tools": {
     "axon-idea-processor": [
@@ -138,6 +138,41 @@
         "sha256": "6315041f0f961cee1e54eee6d964447e55cbcf203d2b30aca0865009e3a3c916",
         "license": "Shareware — Noromaa Solutions (prueba de un mes; licencia personal 40 USD)",
         "source_url": "https://www.bwgen.com/download.html"
+      }
+    ],
+    "codigo-b": [
+      {
+        "filename": "codigo-b-3.0-2003.zip",
+        "version": "3.0",
+        "variant": "Instalador completo (CD, 2003)",
+        "year": "2003",
+        "visibility": "clave",
+        "size": "47.1 MB",
+        "sha256": "04a867f3dc5e2520e5f8c97705a9032d14b83fac31f7d42ea005ef56b8d7356f",
+        "license": "Freeware — Fernando Acevedo, Ángel Gutiérrez y David Zurdo; distribuido con la revista Más Allá (MC Ediciones, 2003)",
+        "source_url": "https://archive.org/details/codigo-b-sinresolver.com"
+      },
+      {
+        "filename": "codigo-b-libro.oficial.link",
+        "version": "",
+        "variant": "Libro «Código B» (Edaf, 2004)",
+        "year": "2004",
+        "visibility": "enlace",
+        "size": "1 B",
+        "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+        "license": "Edaf — libro con CD",
+        "source_url": "https://openlibrary.org/books/OL9131629M"
+      },
+      {
+        "filename": "codigo-b-sinresolver.oficial.link",
+        "version": "",
+        "variant": "Copia en Internet Archive (sinresolver.com, con parche)",
+        "year": "2003",
+        "visibility": "enlace",
+        "size": "1 B",
+        "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+        "license": "Freeware — autores originales",
+        "source_url": "https://archive.org/details/codigo-b-sinresolver.com"
       }
     ],
     "gel": [

@@ -1,0 +1,28 @@
+{
+  "variorum": "0.1",
+  "id": "urn:variorum:sha256:04a867f3dc5e2520e5f8c97705a9032d14b83fac31f7d42ea005ef56b8d7356f",
+  "artifact": {
+    "digest": "sha256:04a867f3dc5e2520e5f8c97705a9032d14b83fac31f7d42ea005ef56b8d7356f",
+    "size": 49366010,
+    "mediaType": "application/zip",
+    "name": "codigo-b-3.0-2003.zip"
+  },
+  "scheme": {
+    "name": "custom",
+    "version": "3.0"
+  },
+  "created": "2026-11-27T18:24:35-06:00",
+  "producer": {
+    "name": "software-tools",
+    "kind": "software",
+    "software": {
+      "name": "ops/tools/variorum_record.py",
+      "version": "1.0.0"
+    }
+  },
+  "extensions": {
+    "variorum:conformance": [
+      "core"
+    ]
+  }
+}

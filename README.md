@@ -1,6 +1,6 @@
 # software-tools
 
-Archivo personal del software: **60 herramientas, 1991 → hoy** — cada una con su historia de uso. La home es un **mapa mental** navegable (categorías → familias → herramientas) con búsqueda; cada ficha puede traer descargas personales.
+Archivo personal del software: **61 herramientas, 1991 → hoy** — cada una con su historia de uso. La home es un **mapa mental** navegable (categorías → familias → herramientas) con búsqueda; cada ficha puede traer descargas personales.
 
 ## Estado
 
