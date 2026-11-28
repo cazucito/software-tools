@@ -24,3 +24,6 @@ app/server/config.local.php
 # Python
 __pycache__/
 *.pyc
+
+# material sensible (keygens, cracks, NFOs): nunca se publica
+_private/
