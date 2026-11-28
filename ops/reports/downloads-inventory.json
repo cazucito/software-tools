@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-27T19:41:12",
+  "generated_at": "2026-11-27T19:53:20",
   "base_url": "https://software-tools.pcabrera.com",
   "tools": {
     "audiosphere": [
@@ -188,6 +188,30 @@
         "source_url": "https://www.bwgen.com/download.html"
       }
     ],
+    "bs-player": [
+      {
+        "filename": "bs-player-sitio.oficial.link",
+        "version": "",
+        "variant": "Sitio oficial",
+        "year": "2003",
+        "visibility": "enlace",
+        "size": "1 B",
+        "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+        "license": "Webteh",
+        "source_url": "https://bsplayer.com/"
+      },
+      {
+        "filename": "bsplayer-1.00.810.exe",
+        "version": "1.00.810",
+        "variant": "Instalador Windows (Nullsoft)",
+        "year": "2003",
+        "visibility": "clave",
+        "size": "2.2 MB",
+        "sha256": "668fd9ae06e8d6993a2214f95f1b4019b565a51cb5edb4ac357586e6a90e009d",
+        "license": "Freeware — Webteh",
+        "source_url": "https://bsplayer.com/"
+      }
+    ],
     "codigo-b": [
       {
         "filename": "codigo-b-3.0-2003.zip",
@@ -223,6 +247,41 @@
         "source_url": "https://archive.org/details/codigo-b-sinresolver.com"
       }
     ],
+    "cool-edit-pro": [
+      {
+        "filename": "cool-edit-pro-2.0-setup.exe",
+        "version": "2.0",
+        "variant": "Instalador Windows",
+        "year": "2002",
+        "visibility": "clave",
+        "size": "19.3 MB",
+        "sha256": "5b000331d89d02d4b8254f55a4dfde253e256ff9d8f28c65c8891ba3ecd0e3d5",
+        "license": "Comercial — Syntrillium Software (instalador; sin keygen)",
+        "source_url": "http://web.archive.org/web/20021205232433/http://www.syntrillium.com:80/cooledit/"
+      },
+      {
+        "filename": "cool-edit-pro-adobe-audition.oficial.link",
+        "version": "",
+        "variant": "Sucesor: Adobe Audition",
+        "year": "2002",
+        "visibility": "enlace",
+        "size": "1 B",
+        "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+        "license": "Adobe Inc.",
+        "source_url": "https://www.adobe.com/products/audition.html"
+      },
+      {
+        "filename": "cool-edit-pro-sitio.oficial.link",
+        "version": "",
+        "variant": "Sitio oficial (Wayback, 2002)",
+        "year": "2002",
+        "visibility": "enlace",
+        "size": "1 B",
+        "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+        "license": "Syntrillium Software",
+        "source_url": "http://web.archive.org/web/20021205232433/http://www.syntrillium.com:80/cooledit/"
+      }
+    ],
     "copernic-2001": [
       {
         "filename": "copernic-2001-pro-5.0.zip",
@@ -256,6 +315,30 @@
         "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
         "license": "Copernic Inc.",
         "source_url": "https://www.copernic.com/"
+      }
+    ],
+    "fractmus": [
+      {
+        "filename": "fractmus-2000.exe",
+        "version": "2000",
+        "variant": "Ejecutable Windows (sin instalador)",
+        "year": "2000",
+        "visibility": "clave",
+        "size": "893 KB",
+        "sha256": "24656f4f4fc21a4f04d55788b45b9aaaae5c7c230e9a6c445bd06708afc3f4f3",
+        "license": "Freeware — Gustavo Díaz-Jerez",
+        "source_url": "https://fractmus.com/"
+      },
+      {
+        "filename": "fractmus-sitio.oficial.link",
+        "version": "",
+        "variant": "Sitio oficial",
+        "year": "2000",
+        "visibility": "enlace",
+        "size": "1 B",
+        "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+        "license": "Gustavo Díaz-Jerez",
+        "source_url": "https://fractmus.com/"
       }
     ],
     "gel": [
@@ -456,6 +539,54 @@
         "sha256": "39f1335b49b5e46aa97d28c7963831b8113060e39a4013c15bc564294f7df7f6",
         "license": "GEL plug-in — freeware",
         "source_url": ""
+      }
+    ],
+    "icddb": [
+      {
+        "filename": "icddb-1999.zip",
+        "version": "1.0",
+        "variant": "Zip original (I-ACDP + GUI.dll)",
+        "year": "1999",
+        "visibility": "clave",
+        "size": "207 KB",
+        "sha256": "e29dfdab6d073aecdd0e2c3d10a65f702787fb22b23e37260d913980d570ca0d",
+        "license": "I-ON Corp. (1998-1999)",
+        "source_url": "http://web.archive.org/web/20030124013645/http://www.i-on.net:80/"
+      },
+      {
+        "filename": "icddb-sitio.oficial.link",
+        "version": "",
+        "variant": "Sitio del fabricante (Wayback, 2003)",
+        "year": "1999",
+        "visibility": "enlace",
+        "size": "1 B",
+        "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+        "license": "I-ON Corp.",
+        "source_url": "http://web.archive.org/web/20030124013645/http://www.i-on.net:80/"
+      }
+    ],
+    "lp-ripper": [
+      {
+        "filename": "lp-ripper-3.1.0.exe",
+        "version": "3.1.0",
+        "variant": "Instalador Windows 3.1 (NE)",
+        "year": "2000",
+        "visibility": "clave",
+        "size": "446 KB",
+        "sha256": "9b4c00651db274582e0718c2589d9b0d348b07bb480210e8c2bf1b2957ce5c11",
+        "license": "Shareware — Mihal Soft (instalador; sin keygen)",
+        "source_url": "https://www.softpedia.com/get/Multimedia/Audio/Audio-Editors-Recorders/LP-Ripper.shtml"
+      },
+      {
+        "filename": "lp-ripper-ficha.oficial.link",
+        "version": "",
+        "variant": "Ficha del producto (Softpedia)",
+        "year": "2000",
+        "visibility": "enlace",
+        "size": "1 B",
+        "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+        "license": "Mihal Soft",
+        "source_url": "https://www.softpedia.com/get/Multimedia/Audio/Audio-Editors-Recorders/LP-Ripper.shtml"
       }
     ],
     "mindmanager": [

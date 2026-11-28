@@ -1,0 +1,28 @@
+{
+  "variorum": "0.1",
+  "id": "urn:variorum:sha256:e29dfdab6d073aecdd0e2c3d10a65f702787fb22b23e37260d913980d570ca0d",
+  "artifact": {
+    "digest": "sha256:e29dfdab6d073aecdd0e2c3d10a65f702787fb22b23e37260d913980d570ca0d",
+    "size": 211492,
+    "mediaType": "application/zip",
+    "name": "icddb-1999.zip"
+  },
+  "scheme": {
+    "name": "custom",
+    "version": "1.0"
+  },
+  "created": "2026-11-27T19:52:45-06:00",
+  "producer": {
+    "name": "software-tools",
+    "kind": "software",
+    "software": {
+      "name": "ops/tools/variorum_record.py",
+      "version": "1.0.0"
+    }
+  },
+  "extensions": {
+    "variorum:conformance": [
+      "core"
+    ]
+  }
+}

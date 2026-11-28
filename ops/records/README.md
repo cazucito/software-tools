@@ -19,6 +19,11 @@ Este directorio guarda un registro por cada artefacto del archivo que se ha podi
 | [`5048db1fc4f3.variorum.json`](5048db1fc4f3.variorum.json) | `Mobilenetswitch2.msi` — Mobile Net Switch 2 (2004) | `custom` 2 | 2 866 688 B |
 | [`f1d0b5f5b1a5.variorum.json`](f1d0b5f5b1a5.variorum.json) | `vnc-visores-2015-2017.zip` — visores RealVNC y TigerVNC | `custom` 2015-2017 | 36 598 629 B |
 | [`6a49f9d05625.variorum.json`](6a49f9d05625.variorum.json) | `audiosphere-2.57.zip` — AudioSphere 2.57 (2001) | `custom` 2.57 | 653 289 B |
+| [`668fd9ae06e8.variorum.json`](668fd9ae06e8.variorum.json) | `bsplayer-1.00.810.exe` — BS.Player 1.00.810 (2003) | `custom` 1.00.810 | 2 295 496 B |
+| [`5b000331d89d.variorum.json`](5b000331d89d.variorum.json) | `cool-edit-pro-2.0-setup.exe` — Cool Edit Pro 2.0 (2002) | `custom` 2.0 | 20 281 344 B |
+| [`24656f4f4fc2.variorum.json`](24656f4f4fc2.variorum.json) | `fractmus-2000.exe` — FractMus 2000 | `custom` 2000 | 913 920 B |
+| [`e29dfdab6d07.variorum.json`](e29dfdab6d07.variorum.json) | `icddb-1999.zip` — ICDDB (I-ACDP) 1.0 | `custom` 1.0 | 211 492 B |
+| [`9b4c00651db2.variorum.json`](9b4c00651db2.variorum.json) | `lp-ripper-3.1.0.exe` — LP Ripper 3.1.0 (2000) | `custom` 3.1.0 | 456 656 B |
 
 ## Cómo se emite
 
