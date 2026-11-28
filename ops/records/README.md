@@ -64,6 +64,27 @@ Este directorio guarda un registro por cada artefacto del archivo que se ha podi
 | [`c62e5b8f8b2b.variorum.json`](c62e5b8f8b2b.variorum.json) | `windvd-platinum-5.0.26.007c.exe` — InterVideo WinDVD Platinum 5.0.26.007C | `custom` 5.0.26.007C | 14 007 808 B |
 | [`afa126c1d19e.variorum.json`](afa126c1d19e.variorum.json) | `zoom-player-3.31-standard.zip` — Zoom Player 3.31 Standard | `custom` 3.31 | 939 047 B |
 | [`3320334c3147.variorum.json`](3320334c3147.variorum.json) | `pae-1.55.exe` — PAE 1.55 (sin identificar) | `custom` 1.55 | 1 257 497 B |
+| [`e0809545d376.variorum.json`](e0809545d376.variorum.json) | `beyond-compare-4.4.0.25886.exe` — Beyond Compare 4.4.0.25886 | `custom` 4.4.0.25886 | 22 663 128 B |
+| [`8991cc98abb3.variorum.json`](8991cc98abb3.variorum.json) | `cdisplay-1.8.exe` — CDisplay 1.8 | `custom` 1.8 | 1 189 345 B |
+| [`dc32d921a280.variorum.json`](dc32d921a280.variorum.json) | `coreldraw-graphics-suite-x8.exe` — CorelDRAW Graphics Suite X8 (instalador de descarga) | `custom` X8 | 12 504 248 B |
+| [`2ba256fcf235.variorum.json`](2ba256fcf235.variorum.json) | `emule-0.44b.exe` — eMule 0.44b | `custom` 0.44b | 4 075 666 B |
+| [`c668888b5ba6.variorum.json`](c668888b5ba6.variorum.json) | `emule-cow-1.0.exe` — eMuleCow 1.0 | `custom` 1.0 | 1 430 528 B |
+| [`a946b982620b.variorum.json`](a946b982620b.variorum.json) | `emule-plus-1.0.exe` — eMule Plus 1.0 | `custom` 1.0 | 2 432 499 B |
+| [`cc00378312e6.variorum.json`](cc00378312e6.variorum.json) | `emule-plus-1.1.exe` — eMule Plus 1.1 | `custom` 1.1 | 2 424 251 B |
+| [`99f933ed080b.variorum.json`](99f933ed080b.variorum.json) | `emule-servers.zip` — Listas de servidores eMule | `custom` varios | 8 721 B |
+| [`d826715406ca.variorum.json`](d826715406ca.variorum.json) | `enchanted-keyfinder-0.1b.zip` — Enchanted Keyfinder 0.1 beta 7 | `custom` 0.1b7 | 426 517 B |
+| [`532abf5de887.variorum.json`](532abf5de887.variorum.json) | `getright-5.1.zip` — GetRight 5.1 + máscaras | `custom` 5.1 | 3 368 079 B |
+| [`fdf70a200e00.variorum.json`](fdf70a200e00.variorum.json) | `hijackthis-1.98.zip` — HijackThis 1.98.0002 | `custom` 1.98.0002 | 183 426 B |
+| [`29239e846675.variorum.json`](29239e846675.variorum.json) | `jd-gui-1.6.6.exe` — JD-GUI 1.6.6 | `custom` 1.6.6 | 1 608 662 B |
+| [`03d7c6043223.variorum.json`](03d7c6043223.variorum.json) | `mirc-6.16.exe` — mIRC 6.16 | `custom` 6.16 | 1 302 528 B |
+| [`877e23b0d537.variorum.json`](877e23b0d537.variorum.json) | `norton-ghost-11.0-portable.zip` — Symantec Ghost 11.0.0.1502 portable | `custom` 11.0.0.1502 | 5 032 672 B |
+| [`12b8cb9c4f16.variorum.json`](12b8cb9c4f16.variorum.json) | `pictures-to-exe-1.6.zip` — PicturesToExe 1.6 | `custom` 1.6 | 1 017 255 B |
+| [`31310090de18.variorum.json`](31310090de18.variorum.json) | `powertoys-xp-1.0.exe` — PowerToys for Windows XP 1.00.0000 | `custom` 1.00.0000 | 962 560 B |
+| [`9c7564fefd71.variorum.json`](9c7564fefd71.variorum.json) | `recuva-1.51.zip` — Recuva 1.51 portable | `custom` 1.51.0.1063 | 4 039 003 B |
+| [`63da74b66d79.variorum.json`](63da74b66d79.variorum.json) | `swish-2.00.exe` — SWiSH 2.00 | `custom` 2.00 | 4 829 184 B |
+| [`e95eca399dfe.variorum.json`](e95eca399dfe.variorum.json) | `truecrypt-7.1a.exe` — TrueCrypt 7.1a | `custom` 7.1a | 3 466 248 B |
+| [`380348df481e.variorum.json`](380348df481e.variorum.json) | `windows-media-player-10.exe` — Windows Media Player 10 (10.00.00.3646) | `custom` 10.00.00.3646 | 12 652 784 B |
+| [`bc98f704c836.variorum.json`](bc98f704c836.variorum.json) | `xara-webstyle-2000.zip` — Xara WebStyle (2000) | `custom` 2000 | 2 544 564 B |
 
 ## Cómo se emite
 

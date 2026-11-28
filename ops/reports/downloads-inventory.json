@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-27T21:30:14",
+  "generated_at": "2026-11-27T22:20:44",
   "base_url": "https://software-tools.pcabrera.com",
   "tools": {
     "audiosphere": [
@@ -177,6 +177,30 @@
         "source_url": "https://web.archive.org/web/20041230114352/http://www.bandwidthmonitorpro.com/"
       }
     ],
+    "beyond-compare": [
+      {
+        "filename": "beyond-compare-4.4.0.25886.exe",
+        "version": "4.4.0.25886",
+        "variant": "Instalador Windows",
+        "year": "2021",
+        "visibility": "clave",
+        "size": "21.6 MB",
+        "sha256": "e0809545d376323f03893dde9bae6db746de385067baca157b2f506d29d17498",
+        "license": "Shareware — Scooter Software",
+        "source_url": "http://web.archive.org/web/20210531190258/https://scootersoftware.com/"
+      },
+      {
+        "filename": "beyond-compare-sitio.oficial.link",
+        "version": "",
+        "variant": "Sitio oficial (Wayback, 2021)",
+        "year": "2021",
+        "visibility": "enlace",
+        "size": "1 B",
+        "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+        "license": "Shareware — Scooter Software",
+        "source_url": "http://web.archive.org/web/20210531190258/https://scootersoftware.com/"
+      }
+    ],
     "brainwave-generator": [
       {
         "filename": "brainwave-generator.oficial.link",
@@ -234,6 +258,30 @@
         "sha256": "668fd9ae06e8d6993a2214f95f1b4019b565a51cb5edb4ac357586e6a90e009d",
         "license": "Freeware — Webteh",
         "source_url": "https://bsplayer.com/"
+      }
+    ],
+    "cdisplay": [
+      {
+        "filename": "cdisplay-1.8.exe",
+        "version": "1.8",
+        "variant": "Instalador Inno Setup",
+        "year": "2003",
+        "visibility": "clave",
+        "size": "1.1 MB",
+        "sha256": "8991cc98abb3908efe61c689023175d3fa143fd7a0c040be3a8c0c379970897f",
+        "license": "Freeware — David Ayton",
+        "source_url": "http://web.archive.org/web/20080914070944/http://cdisplay.software.informer.com:80/"
+      },
+      {
+        "filename": "cdisplay-sitio.oficial.link",
+        "version": "",
+        "variant": "Ficha del autor (Wayback, 2008)",
+        "year": "2003",
+        "visibility": "enlace",
+        "size": "1 B",
+        "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+        "license": "Freeware — David Ayton",
+        "source_url": "http://web.archive.org/web/20080914070944/http://cdisplay.software.informer.com:80/"
       }
     ],
     "clonedvd": [
@@ -363,6 +411,30 @@
         "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
         "license": "Copernic Inc.",
         "source_url": "https://www.copernic.com/"
+      }
+    ],
+    "coreldraw-graphics-suite-x8": [
+      {
+        "filename": "coreldraw-graphics-suite-x8-sitio.oficial.link",
+        "version": "",
+        "variant": "Sitio oficial (Wayback, 2022)",
+        "year": "2016",
+        "visibility": "enlace",
+        "size": "1 B",
+        "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+        "license": "Commercial — Corel Corporation",
+        "source_url": "http://web.archive.org/web/20221120121602/https://www.corel.com/"
+      },
+      {
+        "filename": "coreldraw-graphics-suite-x8.exe",
+        "version": "X8",
+        "variant": "Instalador de descarga",
+        "year": "2016",
+        "visibility": "clave",
+        "size": "11.9 MB",
+        "sha256": "dc32d921a280a53256dc8f57e63c4a5c704dc94281b8940c88b9bf9ce1378862",
+        "license": "Commercial — Corel Corporation",
+        "source_url": "http://web.archive.org/web/20221120121602/https://www.corel.com/"
       }
     ],
     "criptext": [
@@ -555,6 +627,98 @@
         "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
         "license": "Open source — Jean-Luc Pons",
         "source_url": "http://web.archive.org/web/20030603171354/http://www.labdv.com:80/"
+      }
+    ],
+    "emule": [
+      {
+        "filename": "emule-0.44b.exe",
+        "version": "0.44b",
+        "variant": "Instalador (0.44b)",
+        "year": "2004",
+        "visibility": "clave",
+        "size": "3.9 MB",
+        "sha256": "2ba256fcf2355c7c706075cbc2ee15278e5a8a91ee2365f5f871e9c0810e4fd5",
+        "license": "Open source (GPL) — eMule Project",
+        "source_url": "http://web.archive.org/web/20040604191022/http://emule-project.net:80/"
+      },
+      {
+        "filename": "emule-cow-1.0.exe",
+        "version": "1.0",
+        "variant": "Instalador (Cow 1.0)",
+        "year": "2004",
+        "visibility": "clave",
+        "size": "1.4 MB",
+        "sha256": "c668888b5ba6a914d1e15fae914af5bb77c9e1004f0438585e44063f905503c1",
+        "license": "Open source (GPL) — eMule Project",
+        "source_url": "http://web.archive.org/web/20040604191022/http://emule-project.net:80/"
+      },
+      {
+        "filename": "emule-plus-1.0.exe",
+        "version": "1.0",
+        "variant": "Instalador (Plus 1.0)",
+        "year": "2004",
+        "visibility": "clave",
+        "size": "2.3 MB",
+        "sha256": "a946b982620b4734d3930e68494918b0baabde7ebc52f00d69f46de068a73370",
+        "license": "Open source (GPL) — eMule Project",
+        "source_url": "http://web.archive.org/web/20040604191022/http://emule-project.net:80/"
+      },
+      {
+        "filename": "emule-plus-1.1.exe",
+        "version": "1.1",
+        "variant": "Instalador (Plus 1.1)",
+        "year": "2004",
+        "visibility": "clave",
+        "size": "2.3 MB",
+        "sha256": "cc00378312e6537a1dd730a9811d983165579a79e8065ffb5328d90e4b3c0448",
+        "license": "Open source (GPL) — eMule Project",
+        "source_url": "http://web.archive.org/web/20040604191022/http://emule-project.net:80/"
+      },
+      {
+        "filename": "emule-servers.zip",
+        "version": "varios",
+        "variant": "Listas de servidores .met (zip)",
+        "year": "2004",
+        "visibility": "clave",
+        "size": "9 KB",
+        "sha256": "99f933ed080bba0254cf0f0606c93a80c313a0f6b6626acc9b0e684318722c2e",
+        "license": "Open source (GPL) — eMule Project",
+        "source_url": "http://web.archive.org/web/20040604191022/http://emule-project.net:80/"
+      },
+      {
+        "filename": "emule-sitio.oficial.link",
+        "version": "",
+        "variant": "Sitio oficial (Wayback, 2004)",
+        "year": "2004",
+        "visibility": "enlace",
+        "size": "1 B",
+        "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+        "license": "Open source (GPL) — eMule Project",
+        "source_url": "http://web.archive.org/web/20040604191022/http://emule-project.net:80/"
+      }
+    ],
+    "enchanted-keyfinder": [
+      {
+        "filename": "enchanted-keyfinder-0.1b.zip",
+        "version": "0.1 beta 7",
+        "variant": "Portable (zip)",
+        "year": "2008",
+        "visibility": "clave",
+        "size": "417 KB",
+        "sha256": "d826715406ca27e3ede46df04c8323528e88ef360b44eb686245fd1e270a3099",
+        "license": "Open source — Enchanted Keyfinder Project",
+        "source_url": "https://sourceforge.net/projects/enchantedkeyfinder/"
+      },
+      {
+        "filename": "enchanted-keyfinder-sitio.oficial.link",
+        "version": "",
+        "variant": "Sitio oficial (SourceForge)",
+        "year": "2008",
+        "visibility": "enlace",
+        "size": "1 B",
+        "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+        "license": "Open source — Enchanted Keyfinder Project",
+        "source_url": "https://sourceforge.net/projects/enchantedkeyfinder/"
       }
     ],
     "flaskmpeg": [
@@ -805,6 +969,54 @@
         "source_url": ""
       }
     ],
+    "getright": [
+      {
+        "filename": "getright-5.1.zip",
+        "version": "5.1",
+        "variant": "Instalador + máscaras (zip)",
+        "year": "2000",
+        "visibility": "clave",
+        "size": "3.2 MB",
+        "sha256": "532abf5de8878f677ee4d65e7b14e0aa9883fa9d5104e96b70687071b4c7a27b",
+        "license": "Shareware — Headlight Software",
+        "source_url": "http://web.archive.org/web/20000608223906/http://getright.com:80/"
+      },
+      {
+        "filename": "getright-sitio.oficial.link",
+        "version": "",
+        "variant": "Sitio oficial (Wayback, 2000)",
+        "year": "2000",
+        "visibility": "enlace",
+        "size": "1 B",
+        "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+        "license": "Shareware — Headlight Software",
+        "source_url": "http://web.archive.org/web/20000608223906/http://getright.com:80/"
+      }
+    ],
+    "hijackthis": [
+      {
+        "filename": "hijackthis-1.98.zip",
+        "version": "1.98.0002",
+        "variant": "Portable (zip)",
+        "year": "2004",
+        "visibility": "clave",
+        "size": "179 KB",
+        "sha256": "fdf70a200e004fc9ada32a9d880591336dc07fddb4b3d3bc9ef41aabcdf50388",
+        "license": "Freeware — Soeperman Enterprises",
+        "source_url": "http://web.archive.org/web/20040611084043/http://tomcoyote.com:80/hjt/"
+      },
+      {
+        "filename": "hijackthis-sitio.oficial.link",
+        "version": "",
+        "variant": "Sitio del autor (Wayback, 2004)",
+        "year": "2004",
+        "visibility": "enlace",
+        "size": "1 B",
+        "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+        "license": "Freeware — Soeperman Enterprises",
+        "source_url": "http://web.archive.org/web/20040611084043/http://tomcoyote.com:80/hjt/"
+      }
+    ],
     "i-vcdp": [
       {
         "filename": "i-vcdp-1999.exe",
@@ -851,6 +1063,30 @@
         "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
         "license": "I-ON Corp.",
         "source_url": "http://web.archive.org/web/20030124013645/http://www.i-on.net:80/"
+      }
+    ],
+    "jd-gui": [
+      {
+        "filename": "jd-gui-1.6.6.exe",
+        "version": "1.6.6",
+        "variant": "Ejecutable con JAR embebido",
+        "year": "2019",
+        "visibility": "clave",
+        "size": "1.5 MB",
+        "sha256": "29239e846675f6d9b8daf8feee995b9e2d979acf66fde752811f672f4060b896",
+        "license": "Open source — Emmanuel Dupuy",
+        "source_url": "http://web.archive.org/web/20190304053352/http://jd.benow.ca/"
+      },
+      {
+        "filename": "jd-gui-sitio.oficial.link",
+        "version": "",
+        "variant": "Sitio oficial (Wayback, 2019)",
+        "year": "2019",
+        "visibility": "enlace",
+        "size": "1 B",
+        "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+        "license": "Open source — Emmanuel Dupuy",
+        "source_url": "http://web.archive.org/web/20190304053352/http://jd.benow.ca/"
       }
     ],
     "lp-ripper": [
@@ -934,6 +1170,30 @@
         "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
         "license": "Comercial — Corel Corporation",
         "source_url": "https://www.mindmanager.com/"
+      }
+    ],
+    "mirc": [
+      {
+        "filename": "mirc-6.16.exe",
+        "version": "6.16",
+        "variant": "Instalador Windows",
+        "year": "2004",
+        "visibility": "clave",
+        "size": "1.2 MB",
+        "sha256": "03d7c6043223daff4e5d634c0976a92c84ae007b8ad6f4b049883282abdaf967",
+        "license": "Shareware — mIRC Co. Ltd.",
+        "source_url": "http://web.archive.org/web/20040604160829/http://www.mirc.com:80/"
+      },
+      {
+        "filename": "mirc-sitio.oficial.link",
+        "version": "",
+        "variant": "Sitio oficial (Wayback, 2004)",
+        "year": "2004",
+        "visibility": "enlace",
+        "size": "1 B",
+        "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+        "license": "Shareware — mIRC Co. Ltd.",
+        "source_url": "http://web.archive.org/web/20040604160829/http://www.mirc.com:80/"
       }
     ],
     "mobile-net-switch": [
@@ -1492,6 +1752,19 @@
         "source_url": "https://web.archive.org/web/20050108094649/http://www.fastream.com/"
       }
     ],
+    "norton-ghost": [
+      {
+        "filename": "norton-ghost-11.0-portable.zip",
+        "version": "11.0.0.1502",
+        "variant": "Ghost 11.0.0.1502 portable (zip)",
+        "year": "2006",
+        "visibility": "clave",
+        "size": "4.8 MB",
+        "sha256": "877e23b0d537a249463f0288b53a4bbd2d91edb3831ec05be5fe3026574d3f76",
+        "license": "Commercial — Symantec (copia portable)",
+        "source_url": "http://web.archive.org/web/20030601132655/http://www.symantec.com/"
+      }
+    ],
     "pae": [
       {
         "filename": "pae-1.55.exe",
@@ -1641,6 +1914,30 @@
         "source_url": "https://www.thebrain.com/"
       }
     ],
+    "pictures-to-exe": [
+      {
+        "filename": "pictures-to-exe-1.6.zip",
+        "version": "1.6",
+        "variant": "ZIP original sin DIZ",
+        "year": "2000",
+        "visibility": "clave",
+        "size": "993 KB",
+        "sha256": "12b8cb9c4f16dd77160e58f8015f84737302c1a5033a5dd6baf6df572c839a6c",
+        "license": "Shareware — WnSoft",
+        "source_url": "http://web.archive.org/web/20010517230239/http://www.wnsoft.com:80/"
+      },
+      {
+        "filename": "pictures-to-exe-sitio.oficial.link",
+        "version": "",
+        "variant": "Sitio oficial (Wayback, 2001)",
+        "year": "2000",
+        "visibility": "enlace",
+        "size": "1 B",
+        "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+        "license": "Shareware — WnSoft",
+        "source_url": "http://web.archive.org/web/20010517230239/http://www.wnsoft.com:80/"
+      }
+    ],
     "powerdvd": [
       {
         "filename": "powerdvd-6-2.55.zip",
@@ -1663,6 +1960,30 @@
         "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
         "license": "Shareware — CyberLink",
         "source_url": "http://web.archive.org/web/20050511235541/http://www.cyberlink.com:80/"
+      }
+    ],
+    "powertoys-xp": [
+      {
+        "filename": "powertoys-xp-1.0.exe",
+        "version": "1.00.0000",
+        "variant": "Instalador Windows",
+        "year": "2001",
+        "visibility": "clave",
+        "size": "940 KB",
+        "sha256": "31310090de18b3bc010305a522c2e9843297be4bfa100e7442786c6537149652",
+        "license": "Freeware — Microsoft",
+        "source_url": "http://web.archive.org/web/20150602061101/http://www.microsoft.com/windowsxp/downloads/powertoys/"
+      },
+      {
+        "filename": "powertoys-xp-sitio.oficial.link",
+        "version": "",
+        "variant": "Página oficial (Wayback, 2015)",
+        "year": "2001",
+        "visibility": "enlace",
+        "size": "1 B",
+        "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+        "license": "Freeware — Microsoft",
+        "source_url": "http://web.archive.org/web/20150602061101/http://www.microsoft.com/windowsxp/downloads/powertoys/"
       }
     ],
     "program-cc": [
@@ -1724,6 +2045,30 @@
         "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
         "license": "RealNetworks, Inc.",
         "source_url": "http://web.archive.org/web/20031207052137/http://www.real.com:80/realone/"
+      }
+    ],
+    "recuva": [
+      {
+        "filename": "recuva-1.51.zip",
+        "version": "1.51.0.1063",
+        "variant": "Portable 32/64 bits (zip)",
+        "year": "2014",
+        "visibility": "clave",
+        "size": "3.9 MB",
+        "sha256": "9c7564fefd71be1b4a098d22ffc5439ad0fff6c6773edae9fe581d6994c7ee7d",
+        "license": "Freeware — Piriform",
+        "source_url": "https://www.ccleaner.com/recuva"
+      },
+      {
+        "filename": "recuva-sitio.oficial.link",
+        "version": "",
+        "variant": "Sitio oficial",
+        "year": "2014",
+        "visibility": "enlace",
+        "size": "1 B",
+        "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+        "license": "Freeware — Piriform",
+        "source_url": "https://www.ccleaner.com/recuva"
       }
     ],
     "scrivener": [
@@ -1809,6 +2154,30 @@
         "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
         "license": "Open source — SubRip (SourceForge)",
         "source_url": "https://sourceforge.net/projects/subrip/"
+      }
+    ],
+    "swish-2": [
+      {
+        "filename": "swish-2-sitio.oficial.link",
+        "version": "",
+        "variant": "Sitio oficial (Wayback, 2000)",
+        "year": "1999",
+        "visibility": "enlace",
+        "size": "1 B",
+        "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+        "license": "Shareware — Swishzone",
+        "source_url": "http://web.archive.org/web/20000605013515/http://www.swishzone.com:80/"
+      },
+      {
+        "filename": "swish-2.00.exe",
+        "version": "2.00",
+        "variant": "Instalador Windows",
+        "year": "1999",
+        "visibility": "clave",
+        "size": "4.6 MB",
+        "sha256": "63da74b66d79aa03364f3b6016fbd1fa7e45508f6645b95ef0045a63e6d1dcc2",
+        "license": "Shareware — Swishzone",
+        "source_url": "http://web.archive.org/web/20000605013515/http://www.swishzone.com:80/"
       }
     ],
     "system-mechanic": [
@@ -1962,6 +2331,30 @@
         "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
         "license": "Shareware — Pegasys Inc.",
         "source_url": "http://web.archive.org/web/20061104150446/http://tmpgenc.pegasys-inc.com/"
+      }
+    ],
+    "truecrypt": [
+      {
+        "filename": "truecrypt-7.1a.exe",
+        "version": "7.1a",
+        "variant": "Instalador Windows",
+        "year": "2012",
+        "visibility": "clave",
+        "size": "3.3 MB",
+        "sha256": "e95eca399dfe95500c4de569efc4cc77b75e2b66a864d467df37733ec06a0ff2",
+        "license": "Open source — TrueCrypt Foundation",
+        "source_url": "https://sourceforge.net/projects/truecrypt/"
+      },
+      {
+        "filename": "truecrypt-sitio.oficial.link",
+        "version": "",
+        "variant": "Sitio oficial (SourceForge)",
+        "year": "2012",
+        "visibility": "enlace",
+        "size": "1 B",
+        "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+        "license": "Open source — TrueCrypt Foundation",
+        "source_url": "https://sourceforge.net/projects/truecrypt/"
       }
     ],
     "umlet": [
@@ -2174,6 +2567,30 @@
         "source_url": "https://www.realvnc.com/"
       }
     ],
+    "windows-media-player-10": [
+      {
+        "filename": "windows-media-player-10-sitio.oficial.link",
+        "version": "",
+        "variant": "Sitio oficial (Wayback, 2004)",
+        "year": "2004",
+        "visibility": "enlace",
+        "size": "1 B",
+        "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+        "license": "Freeware — Microsoft",
+        "source_url": "http://web.archive.org/web/20040625141129/http://www.microsoft.com/windows/windowsmedia"
+      },
+      {
+        "filename": "windows-media-player-10.exe",
+        "version": "10.00.00.3646",
+        "variant": "Instalador completo",
+        "year": "2004",
+        "visibility": "clave",
+        "size": "12.1 MB",
+        "sha256": "380348df481e1d87e69fd943505c0bb84595602e2ef747aaeade7d5b0a20977d",
+        "license": "Freeware — Microsoft",
+        "source_url": "http://web.archive.org/web/20040625141129/http://www.microsoft.com/windows/windowsmedia"
+      }
+    ],
     "windvd": [
       {
         "filename": "windvd-platinum-5.0.26.007c.exe",
@@ -2255,6 +2672,30 @@
         "sha256": "9cb5f83e0004d808be765fd5749793ca457846070b4077b6214442fb6b002385",
         "license": "Comercial — Ipswitch",
         "source_url": "https://en.wikipedia.org/wiki/WS_FTP"
+      }
+    ],
+    "xara-webstyle": [
+      {
+        "filename": "xara-webstyle-2000.zip",
+        "version": "2000",
+        "variant": "Instalador (zip)",
+        "year": "2000",
+        "visibility": "clave",
+        "size": "2.4 MB",
+        "sha256": "bc98f704c8362f9da96415ff606851ac48738e5325c9de392cb1d574630d018b",
+        "license": "Shareware — Xara",
+        "source_url": "http://web.archive.org/web/20000519225152/http://www.xara.com:80/"
+      },
+      {
+        "filename": "xara-webstyle-sitio.oficial.link",
+        "version": "",
+        "variant": "Sitio oficial (Wayback, 2000)",
+        "year": "2000",
+        "visibility": "enlace",
+        "size": "1 B",
+        "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+        "license": "Shareware — Xara",
+        "source_url": "http://web.archive.org/web/20000519225152/http://www.xara.com:80/"
       }
     ],
     "zoom-player": [

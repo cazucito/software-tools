@@ -1,0 +1,28 @@
+{
+  "variorum": "0.1",
+  "id": "urn:variorum:sha256:fdf70a200e004fc9ada32a9d880591336dc07fddb4b3d3bc9ef41aabcdf50388",
+  "artifact": {
+    "digest": "sha256:fdf70a200e004fc9ada32a9d880591336dc07fddb4b3d3bc9ef41aabcdf50388",
+    "size": 183426,
+    "mediaType": "application/zip",
+    "name": "hijackthis-1.98.zip"
+  },
+  "scheme": {
+    "name": "custom",
+    "version": "1.98.0002"
+  },
+  "created": "2026-11-27T22:18:28-06:00",
+  "producer": {
+    "name": "software-tools",
+    "kind": "software",
+    "software": {
+      "name": "ops/tools/variorum_record.py",
+      "version": "1.0.0"
+    }
+  },
+  "extensions": {
+    "variorum:conformance": [
+      "core"
+    ]
+  }
+}

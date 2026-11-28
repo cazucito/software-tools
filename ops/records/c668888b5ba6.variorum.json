@@ -1,0 +1,28 @@
+{
+  "variorum": "0.1",
+  "id": "urn:variorum:sha256:c668888b5ba6a914d1e15fae914af5bb77c9e1004f0438585e44063f905503c1",
+  "artifact": {
+    "digest": "sha256:c668888b5ba6a914d1e15fae914af5bb77c9e1004f0438585e44063f905503c1",
+    "size": 1430528,
+    "mediaType": "application/vnd.microsoft.portable-executable",
+    "name": "emule-cow-1.0.exe"
+  },
+  "scheme": {
+    "name": "custom",
+    "version": "1.0"
+  },
+  "created": "2026-11-27T22:18:28-06:00",
+  "producer": {
+    "name": "software-tools",
+    "kind": "software",
+    "software": {
+      "name": "ops/tools/variorum_record.py",
+      "version": "1.0.0"
+    }
+  },
+  "extensions": {
+    "variorum:conformance": [
+      "core"
+    ]
+  }
+}

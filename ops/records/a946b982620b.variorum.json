@@ -1,0 +1,28 @@
+{
+  "variorum": "0.1",
+  "id": "urn:variorum:sha256:a946b982620b4734d3930e68494918b0baabde7ebc52f00d69f46de068a73370",
+  "artifact": {
+    "digest": "sha256:a946b982620b4734d3930e68494918b0baabde7ebc52f00d69f46de068a73370",
+    "size": 2432499,
+    "mediaType": "application/vnd.microsoft.portable-executable",
+    "name": "emule-plus-1.0.exe"
+  },
+  "scheme": {
+    "name": "custom",
+    "version": "1.0"
+  },
+  "created": "2026-11-27T22:18:28-06:00",
+  "producer": {
+    "name": "software-tools",
+    "kind": "software",
+    "software": {
+      "name": "ops/tools/variorum_record.py",
+      "version": "1.0.0"
+    }
+  },
+  "extensions": {
+    "variorum:conformance": [
+      "core"
+    ]
+  }
+}

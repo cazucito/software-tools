@@ -1,0 +1,28 @@
+{
+  "variorum": "0.1",
+  "id": "urn:variorum:sha256:29239e846675f6d9b8daf8feee995b9e2d979acf66fde752811f672f4060b896",
+  "artifact": {
+    "digest": "sha256:29239e846675f6d9b8daf8feee995b9e2d979acf66fde752811f672f4060b896",
+    "size": 1608662,
+    "mediaType": "application/vnd.microsoft.portable-executable",
+    "name": "jd-gui-1.6.6.exe"
+  },
+  "scheme": {
+    "name": "custom",
+    "version": "1.6.6"
+  },
+  "created": "2026-11-27T22:18:28-06:00",
+  "producer": {
+    "name": "software-tools",
+    "kind": "software",
+    "software": {
+      "name": "ops/tools/variorum_record.py",
+      "version": "1.0.0"
+    }
+  },
+  "extensions": {
+    "variorum:conformance": [
+      "core"
+    ]
+  }
+}
