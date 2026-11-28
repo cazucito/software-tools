@@ -24,6 +24,16 @@ Este directorio guarda un registro por cada artefacto del archivo que se ha podi
 | [`24656f4f4fc2.variorum.json`](24656f4f4fc2.variorum.json) | `fractmus-2000.exe` — FractMus 2000 | `custom` 2000 | 913 920 B |
 | [`e29dfdab6d07.variorum.json`](e29dfdab6d07.variorum.json) | `icddb-1999.zip` — ICDDB (I-ACDP) 1.0 | `custom` 1.0 | 211 492 B |
 | [`9b4c00651db2.variorum.json`](9b4c00651db2.variorum.json) | `lp-ripper-3.1.0.exe` — LP Ripper 3.1.0 (2000) | `custom` 3.1.0 | 456 656 B |
+| [`a602697719bc.variorum.json`](a602697719bc.variorum.json) | `pdfxchange-pro-5.0.272.exe` — PDF-XChange PRO 2012 | `custom` 5.0.272 | 54 070 112 B |
+| [`d9504e4b2df9.variorum.json`](d9504e4b2df9.variorum.json) | `pdfxchange-lite-5.0.271.exe` — PDF-XChange Lite 2012 | `custom` 5.0.271 | 13 067 512 B |
+| [`8acb6791cb14.variorum.json`](8acb6791cb14.variorum.json) | `pdfxchange-pro-5.0.272-x64.msi` — PDF-XChange PRO 2012 x64 | `custom` 5.0.272 | 51 949 568 B |
+| [`457e75caa74a.variorum.json`](457e75caa74a.variorum.json) | `pdfxchange-editor-3.0.304.exe` — PDF-XChange Editor 3 | `custom` 3.0.304 | 35 993 256 B |
+| [`8d1bc0fa711b.variorum.json`](8d1bc0fa711b.variorum.json) | `pdfxchange-viewer-2.5.207.exe` — PDF-XChange Viewer 2.5.207 | `custom` 2.5.207 | 19 447 048 B |
+| [`1b2bf4dd6c14.variorum.json`](1b2bf4dd6c14.variorum.json) | `pdfxchange-viewer-2.5.321.exe` — PDF-XChange Viewer 2.5.321 | `custom` 2.5.321 | 18 006 000 B |
+| [`4deb946efd07.variorum.json`](4deb946efd07.variorum.json) | `pdfxchange-viewer-portable-ocr-2012-11-01.paf.exe` — Viewer portátil + OCR | `custom` 2.5-2012-11-01 | 13 284 947 B |
+| [`163adb3fdef7.variorum.json`](163adb3fdef7.variorum.json) | `scrivener-1.6.1.exe` — Scrivener 1.6.1 (2011) | `custom` 1.6.1 | 55 621 528 B |
+| [`61e9a861fcfb.variorum.json`](61e9a861fcfb.variorum.json) | `winpdfeditor-2.0.1.exe` — WinPDFEditor 2.0.1 (2013) | `custom` 2.0.1 | 28 391 488 B |
+| [`e6220f497b29.variorum.json`](e6220f497b29.variorum.json) | `criptext.exe` — Criptext (versión sin identificar) | `custom` desconocida | 300 032 B |
 
 ## Cómo se emite
 

@@ -1,0 +1,28 @@
+{
+  "variorum": "0.1",
+  "id": "urn:variorum:sha256:457e75caa74a7ea045e0176e13fb8ef6c0d4b3750cd910bed39a0c82ced4e4ac",
+  "artifact": {
+    "digest": "sha256:457e75caa74a7ea045e0176e13fb8ef6c0d4b3750cd910bed39a0c82ced4e4ac",
+    "size": 35993256,
+    "mediaType": "application/vnd.microsoft.portable-executable",
+    "name": "pdfxchange-editor-3.0.304.exe"
+  },
+  "scheme": {
+    "name": "custom",
+    "version": "3.0.304"
+  },
+  "created": "2026-11-27T20:03:11-06:00",
+  "producer": {
+    "name": "software-tools",
+    "kind": "software",
+    "software": {
+      "name": "ops/tools/variorum_record.py",
+      "version": "1.0.0"
+    }
+  },
+  "extensions": {
+    "variorum:conformance": [
+      "core"
+    ]
+  }
+}

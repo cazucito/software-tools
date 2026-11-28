@@ -2,7 +2,7 @@
 
 ## Proyecto
 
-**software-tools**: archivo personal del software usado por cazucito (**74 fichas, 1991 → hoy**). La **v3** (PHP + SQLite en `software-tools.pcabrera.com`) está **en producción**; su home es el **mapa mental dendrita** y es la única UI ([ADR-012](docs/adr/012-ui-unica-mapa.md)). Las generaciones anteriores del sitio están retiradas: viven en el tag `archive/pre-mapa-2026-10-15`.
+**software-tools**: archivo personal del software usado por cazucito (**78 fichas, 1991 → hoy**). La **v3** (PHP + SQLite en `software-tools.pcabrera.com`) está **en producción**; su home es el **mapa mental dendrita** y es la única UI ([ADR-012](docs/adr/012-ui-unica-mapa.md)). Las generaciones anteriores del sitio están retiradas: viven en el tag `archive/pre-mapa-2026-10-15`.
 
 ## Fuentes de verdad
 

@@ -1,0 +1,28 @@
+{
+  "variorum": "0.1",
+  "id": "urn:variorum:sha256:e6220f497b29d484adfa3bc87d268e172a003c624dc4df37fbbebd5fd43961d2",
+  "artifact": {
+    "digest": "sha256:e6220f497b29d484adfa3bc87d268e172a003c624dc4df37fbbebd5fd43961d2",
+    "size": 300032,
+    "mediaType": "application/vnd.microsoft.portable-executable",
+    "name": "criptext.exe"
+  },
+  "scheme": {
+    "name": "custom",
+    "version": "desconocida"
+  },
+  "created": "2026-11-27T20:03:11-06:00",
+  "producer": {
+    "name": "software-tools",
+    "kind": "software",
+    "software": {
+      "name": "ops/tools/variorum_record.py",
+      "version": "1.0.0"
+    }
+  },
+  "extensions": {
+    "variorum:conformance": [
+      "core"
+    ]
+  }
+}

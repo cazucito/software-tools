@@ -1,0 +1,28 @@
+{
+  "variorum": "0.1",
+  "id": "urn:variorum:sha256:4deb946efd073af5d5e3123680dd202be3e86831ae461da0943ab96ce965eaea",
+  "artifact": {
+    "digest": "sha256:4deb946efd073af5d5e3123680dd202be3e86831ae461da0943ab96ce965eaea",
+    "size": 13284947,
+    "mediaType": "application/vnd.microsoft.portable-executable",
+    "name": "pdfxchange-viewer-portable-ocr-2012-11-01.paf.exe"
+  },
+  "scheme": {
+    "name": "custom",
+    "version": "2.5-2012-11-01"
+  },
+  "created": "2026-11-27T20:03:11-06:00",
+  "producer": {
+    "name": "software-tools",
+    "kind": "software",
+    "software": {
+      "name": "ops/tools/variorum_record.py",
+      "version": "1.0.0"
+    }
+  },
+  "extensions": {
+    "variorum:conformance": [
+      "core"
+    ]
+  }
+}

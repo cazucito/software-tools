@@ -1,0 +1,28 @@
+{
+  "variorum": "0.1",
+  "id": "urn:variorum:sha256:8d1bc0fa711b229992eff2a64541027bd9616cb20317dcc6f82ca9b52f38841e",
+  "artifact": {
+    "digest": "sha256:8d1bc0fa711b229992eff2a64541027bd9616cb20317dcc6f82ca9b52f38841e",
+    "size": 19447048,
+    "mediaType": "application/vnd.microsoft.portable-executable",
+    "name": "pdfxchange-viewer-2.5.207.exe"
+  },
+  "scheme": {
+    "name": "custom",
+    "version": "2.5.207"
+  },
+  "created": "2026-11-27T20:03:11-06:00",
+  "producer": {
+    "name": "software-tools",
+    "kind": "software",
+    "software": {
+      "name": "ops/tools/variorum_record.py",
+      "version": "1.0.0"
+    }
+  },
+  "extensions": {
+    "variorum:conformance": [
+      "core"
+    ]
+  }
+}

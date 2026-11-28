@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-27T19:53:20",
+  "generated_at": "2026-11-27T20:03:49",
   "base_url": "https://software-tools.pcabrera.com",
   "tools": {
     "audiosphere": [
@@ -315,6 +315,19 @@
         "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
         "license": "Copernic Inc.",
         "source_url": "https://www.copernic.com/"
+      }
+    ],
+    "criptext": [
+      {
+        "filename": "criptext.exe",
+        "version": "",
+        "variant": "Ejecutable Windows (UPX)",
+        "year": "2018",
+        "visibility": "clave",
+        "size": "293 KB",
+        "sha256": "e6220f497b29d484adfa3bc87d268e172a003c624dc4df37fbbebd5fd43961d2",
+        "license": "Desconocida — autor sin identificar",
+        "source_url": ""
       }
     ],
     "fractmus": [
@@ -1180,6 +1193,96 @@
         "source_url": "https://web.archive.org/web/20050108094649/http://www.fastream.com/"
       }
     ],
+    "pdf-xchange": [
+      {
+        "filename": "pdf-xchange-sitio.oficial.link",
+        "version": "",
+        "variant": "Sitio oficial",
+        "year": "2012",
+        "visibility": "enlace",
+        "size": "1 B",
+        "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+        "license": "Tracker Software Products",
+        "source_url": "https://www.tracker-software.com/"
+      },
+      {
+        "filename": "pdfxchange-editor-3.0.304.exe",
+        "version": "3.0.304",
+        "variant": "Editor 3 (2013)",
+        "year": "2013",
+        "visibility": "clave",
+        "size": "34.3 MB",
+        "sha256": "457e75caa74a7ea045e0176e13fb8ef6c0d4b3750cd910bed39a0c82ced4e4ac",
+        "license": "Comercial — Tracker Software Products",
+        "source_url": "https://www.tracker-software.com/"
+      },
+      {
+        "filename": "pdfxchange-lite-5.0.271.exe",
+        "version": "5.0.271",
+        "variant": "Lite 2012 (impresora PDF)",
+        "year": "2012",
+        "visibility": "clave",
+        "size": "12.5 MB",
+        "sha256": "d9504e4b2df95cdabac41261eafd76c85dfd8d5929ee4bda418d96dce62a7137",
+        "license": "Freeware — Tracker Software (Lite)",
+        "source_url": "https://www.tracker-software.com/"
+      },
+      {
+        "filename": "pdfxchange-pro-5.0.272-x64.msi",
+        "version": "5.0.272",
+        "variant": "PRO 2012 x64 (MSI)",
+        "year": "2012",
+        "visibility": "clave",
+        "size": "49.5 MB",
+        "sha256": "8acb6791cb14200b7b70f57ff2ced8028f0a00ee9f791ce24b5d24b32e349ac2",
+        "license": "Comercial — Tracker Software Products",
+        "source_url": "https://www.tracker-software.com/"
+      },
+      {
+        "filename": "pdfxchange-pro-5.0.272.exe",
+        "version": "5.0.272",
+        "variant": "PRO 2012 (instalador Inno Setup)",
+        "year": "2012",
+        "visibility": "clave",
+        "size": "51.6 MB",
+        "sha256": "a602697719bc6bc54898691550562a519f7e47cc8f4a7a86f8046ebaf0cbc570",
+        "license": "Comercial — Tracker Software Products",
+        "source_url": "https://www.tracker-software.com/"
+      },
+      {
+        "filename": "pdfxchange-viewer-2.5.207.exe",
+        "version": "2.5.207",
+        "variant": "Viewer 2.5 (2012)",
+        "year": "2012",
+        "visibility": "clave",
+        "size": "18.5 MB",
+        "sha256": "8d1bc0fa711b229992eff2a64541027bd9616cb20317dcc6f82ca9b52f38841e",
+        "license": "Freeware — Tracker Software (Viewer)",
+        "source_url": "https://www.tracker-software.com/"
+      },
+      {
+        "filename": "pdfxchange-viewer-2.5.321.exe",
+        "version": "2.5.321",
+        "variant": "Viewer 2.5.321",
+        "year": "2012",
+        "visibility": "clave",
+        "size": "17.2 MB",
+        "sha256": "1b2bf4dd6c14491f31334f32621d7788b8c416853c86802e88c6eb16b283cd11",
+        "license": "Freeware — Tracker Software (Viewer)",
+        "source_url": "https://www.tracker-software.com/"
+      },
+      {
+        "filename": "pdfxchange-viewer-portable-ocr-2012-11-01.paf.exe",
+        "version": "2.5",
+        "variant": "Viewer portátil + OCR (2012-11-01)",
+        "year": "2012",
+        "visibility": "clave",
+        "size": "12.7 MB",
+        "sha256": "4deb946efd073af5d5e3123680dd202be3e86831ae461da0943ab96ce965eaea",
+        "license": "Freeware — Tracker Software (Viewer Portable)",
+        "source_url": "https://www.tracker-software.com/"
+      }
+    ],
     "personal-brain": [
       {
         "filename": "Personal_Brain_3.02.zip",
@@ -1237,6 +1340,30 @@
         "sha256": "5777eb4d4eb449f5c1a2c896a822c729da6175c58a2050d45aa831c2e750d1cb",
         "license": "Comercial histórico (©1984–85 Peter M. Thompson) — colección privada; redistribución no verificada",
         "source_url": ""
+      }
+    ],
+    "scrivener": [
+      {
+        "filename": "scrivener-1.6.1.exe",
+        "version": "1.6.1",
+        "variant": "Instalador Windows",
+        "year": "2011",
+        "visibility": "clave",
+        "size": "53.0 MB",
+        "sha256": "163adb3fdef74126795308a29b3bc26b0a01eea49dd07458ebbb6704bcc0ea8f",
+        "license": "Comercial — Literature &amp; Latte (prueba de 30 días)",
+        "source_url": "https://www.literatureandlatte.com/scrivener"
+      },
+      {
+        "filename": "scrivener-sitio.oficial.link",
+        "version": "",
+        "variant": "Sitio oficial",
+        "year": "2011",
+        "visibility": "enlace",
+        "size": "1 B",
+        "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+        "license": "Literature &amp; Latte",
+        "source_url": "https://www.literatureandlatte.com/scrivener"
       }
     ],
     "seti-at-home": [
@@ -1447,6 +1574,30 @@
         "sha256": "f1d0b5f5b1a574dc1c9f68e2605d3cfec6bd008f3a7edd8ae013d2865e43c5af",
         "license": "RealVNC (comercial) y TigerVNC (GPLv2)",
         "source_url": "https://www.realvnc.com/"
+      }
+    ],
+    "winpdf-editor": [
+      {
+        "filename": "winpdf-editor-sitio.oficial.link",
+        "version": "",
+        "variant": "Sitio oficial (Wayback, 2014)",
+        "year": "2013",
+        "visibility": "enlace",
+        "size": "1 B",
+        "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+        "license": "WinPDFEditor.com",
+        "source_url": "http://web.archive.org/web/20140102204823/http://winpdfeditor.com/"
+      },
+      {
+        "filename": "winpdfeditor-2.0.1.exe",
+        "version": "2.0.1",
+        "variant": "Instalador Windows (sin clave)",
+        "year": "2013",
+        "visibility": "clave",
+        "size": "27.1 MB",
+        "sha256": "61e9a861fcfb022ee946cb70d224dc3c06eeed3196df3f37c4828cd5691df1ad",
+        "license": "Shareware — WinPDFEditor.com (instalador; sin clave)",
+        "source_url": "http://web.archive.org/web/20140102204823/http://winpdfeditor.com/"
       }
     ],
     "ws-ftp": [
