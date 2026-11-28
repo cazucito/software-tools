@@ -1,0 +1,28 @@
+{
+  "variorum": "0.1",
+  "id": "urn:variorum:sha256:621dbdfc4cd8d77cbcdbe06d106bde64c9d5e9010edf0da47cdd1d7078c9b60b",
+  "artifact": {
+    "digest": "sha256:621dbdfc4cd8d77cbcdbe06d106bde64c9d5e9010edf0da47cdd1d7078c9b60b",
+    "size": 860316,
+    "mediaType": "application/zip",
+    "name": "dvd-region-free-3.62.zip"
+  },
+  "scheme": {
+    "name": "custom",
+    "version": "3.62"
+  },
+  "created": "2026-11-27T21:23:05-06:00",
+  "producer": {
+    "name": "software-tools",
+    "kind": "software",
+    "software": {
+      "name": "ops/tools/variorum_record.py",
+      "version": "1.0.0"
+    }
+  },
+  "extensions": {
+    "variorum:conformance": [
+      "core"
+    ]
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "variorum": "0.1",
+  "id": "urn:variorum:sha256:afa126c1d19e4e33657ff551ab1af4032c1f683af4f098d2bdf78d82008b5002",
+  "artifact": {
+    "digest": "sha256:afa126c1d19e4e33657ff551ab1af4032c1f683af4f098d2bdf78d82008b5002",
+    "size": 939047,
+    "mediaType": "application/zip",
+    "name": "zoom-player-3.31-standard.zip"
+  },
+  "scheme": {
+    "name": "custom",
+    "version": "3.31"
+  },
+  "created": "2026-11-27T21:23:06-06:00",
+  "producer": {
+    "name": "software-tools",
+    "kind": "software",
+    "software": {
+      "name": "ops/tools/variorum_record.py",
+      "version": "1.0.0"
+    }
+  },
+  "extensions": {
+    "variorum:conformance": [
+      "core"
+    ]
+  }
+}

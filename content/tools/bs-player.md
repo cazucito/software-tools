@@ -8,7 +8,7 @@ context: "Reproductor multimedia freeware para Windows; conservo la versión 1.0
 usedUntil: null
 successor: null
 successorSlug: null
-related: []
+related: ["powerdvd", "windvd", "zoom-player"]
 published: true
 ---
 

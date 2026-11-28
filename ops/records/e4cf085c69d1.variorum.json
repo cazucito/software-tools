@@ -1,0 +1,28 @@
+{
+  "variorum": "0.1",
+  "id": "urn:variorum:sha256:e4cf085c69d16325fd649fe708820d14b7e40fcc4963bfce75bf90f37f6cce7e",
+  "artifact": {
+    "digest": "sha256:e4cf085c69d16325fd649fe708820d14b7e40fcc4963bfce75bf90f37f6cce7e",
+    "size": 13292544,
+    "mediaType": "application/vnd.microsoft.portable-executable",
+    "name": "vcdeasy-2.0.1.exe"
+  },
+  "scheme": {
+    "name": "custom",
+    "version": "2.0.1"
+  },
+  "created": "2026-11-27T21:23:06-06:00",
+  "producer": {
+    "name": "software-tools",
+    "kind": "software",
+    "software": {
+      "name": "ops/tools/variorum_record.py",
+      "version": "1.0.0"
+    }
+  },
+  "extensions": {
+    "variorum:conformance": [
+      "core"
+    ]
+  }
+}

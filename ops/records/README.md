@@ -38,6 +38,31 @@ Este directorio guarda un registro por cada artefacto del archivo que se ha podi
 | [`7f75a1eb123b.variorum.json`](7f75a1eb123b.variorum.json) | `realone-player-2-gold.exe` — RealOne Player 2 Gold | `custom` 2-Gold | 8 630 272 B |
 | [`7aefeb29a01c.variorum.json`](7aefeb29a01c.variorum.json) | `viplay-2.09.exe` — ViPlay 2.09 | `custom` 2.09 | 1 037 257 B |
 | [`553d9913bb5f.variorum.json`](553d9913bb5f.variorum.json) | `i-vcdp-1999.exe` — I-VCDP (1999) | `custom` 1999 | 1 234 944 B |
+| [`b46c9032988b.variorum.json`](b46c9032988b.variorum.json) | `avisynth-1.04.zip` — AviSynth 1.04 | `custom` 1.04 | 1 456 566 B |
+| [`373c4f233c1b.variorum.json`](373c4f233c1b.variorum.json) | `clonedvd-2.4.5.4.exe` — Elby CloneDVD 2.4.5.4 | `custom` 2.4.5.4 | 4 704 674 B |
+| [`a1c45f7b44b0.variorum.json`](a1c45f7b44b0.variorum.json) | `dr-divx-1.0.2.exe` — Dr. DivX 1.0.2 | `custom` 1.0.2 | 11 522 048 B |
+| [`abc890a3ab0c.variorum.json`](abc890a3ab0c.variorum.json) | `dvd-maestro-2.9.2915a.zip` — DVD Maestro 2.9.2915a (CD sin ejemplos) | `custom` 2.9.2915a | 65 921 635 B |
+| [`621dbdfc4cd8.variorum.json`](621dbdfc4cd8.variorum.json) | `dvd-region-free-3.62.zip` — DVD Region-Free 3.62 | `custom` 3.62 | 860 316 B |
+| [`eb2b029003e4.variorum.json`](eb2b029003e4.variorum.json) | `dvd-shrink-3.2.exe` — DVD Shrink 3.2 | `custom` 3.2 | 1 117 491 B |
+| [`ee07be65159c.variorum.json`](ee07be65159c.variorum.json) | `dvd-x-copy-platinum-4.0.3.8.exe` — DVD X Copy Platinum 4.0.3.8 | `custom` 4.0.3.8 | 14 246 912 B |
+| [`118c36310220.variorum.json`](118c36310220.variorum.json) | `dvd-x-copy-xpress-3.0.2.exe` — DVD X Copy Xpress 3.0.2 | `custom` 3.0.2 | 3 522 560 B |
+| [`f1fafa8eb637.variorum.json`](f1fafa8eb637.variorum.json) | `dvd2avi-1.82.zip` — DVD2AVI 1.82 | `custom` 1.82 | 103 718 B |
+| [`624dd4374a72.variorum.json`](624dd4374a72.variorum.json) | `dvdx-1.4b.zip` — DVDx 1.4b | `custom` 1.4b | 780 436 B |
+| [`06c62678217f.variorum.json`](06c62678217f.variorum.json) | `flaskmpeg-0.594-px3.zip` — FlaskMPEG 0.594 + px3 | `custom` 0.594-px3 | 770 039 B |
+| [`9bcd234579f1.variorum.json`](9bcd234579f1.variorum.json) | `mainconcept-mpeg-encoder-1.3.1.exe` — MainConcept MPEG Encoder 1.3.1 | `custom` 1.3.1 | 10 084 352 B |
+| [`41c837230ede.variorum.json`](41c837230ede.variorum.json) | `powerdvd-6-2.55.zip` — CyberLink PowerDVD 6 (2.55) | `custom` 6-2.55 | 18 073 764 B |
+| [`73d526e1758d.variorum.json`](73d526e1758d.variorum.json) | `smartripper-2.41.zip` — SmartRipper 2.41 | `custom` 2.41 | 392 694 B |
+| [`bd7a15f103f6.variorum.json`](bd7a15f103f6.variorum.json) | `subrip-1.17.1.zip` — SubRip 1.17.1 + fuente | `custom` 1.17.1 | 843 798 B |
+| [`2a093194d588.variorum.json`](2a093194d588.variorum.json) | `tmpgenc-dvd-author-1.5.20.exe` — TMPGEnc DVD Author 1.5.20 | `custom` 1.5.20 | 13 398 016 B |
+| [`a4416132df62.variorum.json`](a4416132df62.variorum.json) | `tmpgenc-plus-2.59.47.zip` — TMPGEnc Plus 2.59.47.155 | `custom` 2.59.47.155 | 7 244 548 B |
+| [`e4cf085c69d1.variorum.json`](e4cf085c69d1.variorum.json) | `vcdeasy-2.0.1.exe` — VCDEasy 2.0.1 | `custom` 2.0.1 | 13 292 544 B |
+| [`48da7be5c839.variorum.json`](48da7be5c839.variorum.json) | `vcdgear-3.55.zip` — VCDGear 3.55 | `custom` 3.55 | 2 523 950 B |
+| [`6e54fdfae029.variorum.json`](6e54fdfae029.variorum.json) | `virtualdub-1.5.10.zip` — VirtualDub 1.5.10 | `custom` 1.5.10 | 1 433 062 B |
+| [`ab85c2d82c94.variorum.json`](ab85c2d82c94.variorum.json) | `virtualdub-old-versions.rar` — VirtualDub  versiones antiguas | `custom` 1.4.7-1.4c | 3 314 408 B |
+| [`2fb3047fcf0d.variorum.json`](2fb3047fcf0d.variorum.json) | `virtualdub-plugins.zip` — Plugins de VirtualDub | `custom` varios | 1 065 008 B |
+| [`208b69c86b03.variorum.json`](208b69c86b03.variorum.json) | `virtualdubmod-1.5.10.1.zip` — VirtualDubMod 1.5.10.1 | `custom` 1.5.10.1 | 1 656 418 B |
+| [`c62e5b8f8b2b.variorum.json`](c62e5b8f8b2b.variorum.json) | `windvd-platinum-5.0.26.007c.exe` — InterVideo WinDVD Platinum 5.0.26.007C | `custom` 5.0.26.007C | 14 007 808 B |
+| [`afa126c1d19e.variorum.json`](afa126c1d19e.variorum.json) | `zoom-player-3.31-standard.zip` — Zoom Player 3.31 Standard | `custom` 3.31 | 939 047 B |
 | [`3320334c3147.variorum.json`](3320334c3147.variorum.json) | `pae-1.55.exe` — PAE 1.55 (sin identificar) | `custom` 1.55 | 1 257 497 B |
 
 ## Cómo se emite

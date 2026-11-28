@@ -1,0 +1,28 @@
+{
+  "variorum": "0.1",
+  "id": "urn:variorum:sha256:06c62678217f1dd4e3b4a5003ea108d8539af057c1fbc50c31751814d5f7a22e",
+  "artifact": {
+    "digest": "sha256:06c62678217f1dd4e3b4a5003ea108d8539af057c1fbc50c31751814d5f7a22e",
+    "size": 770039,
+    "mediaType": "application/zip",
+    "name": "flaskmpeg-0.594-px3.zip"
+  },
+  "scheme": {
+    "name": "custom",
+    "version": "0.594-px3"
+  },
+  "created": "2026-11-27T21:23:05-06:00",
+  "producer": {
+    "name": "software-tools",
+    "kind": "software",
+    "software": {
+      "name": "ops/tools/variorum_record.py",
+      "version": "1.0.0"
+    }
+  },
+  "extensions": {
+    "variorum:conformance": [
+      "core"
+    ]
+  }
+}

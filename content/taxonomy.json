@@ -36,7 +36,7 @@
       {"slug": "agentes-ia", "label": "Agentes de IA", "tools": ["openclaw"]},
       {"slug": "computo-distribuido", "label": "Cómputo distribuido", "tools": ["seti-at-home"]},
       {"slug": "audio", "label": "Audio", "tools": ["audiosphere", "cool-edit-pro", "fractmus", "icddb", "lp-ripper"]},
-      {"slug": "reproductores", "label": "Reproductores", "tools": ["bs-player", "quicktime", "realone-player", "viplay", "i-vcdp"]},
+      {"slug": "reproductores", "label": "Reproductores", "tools": ["bs-player", "quicktime", "realone-player", "viplay", "i-vcdp", "powerdvd", "windvd", "zoom-player"]},
       {"slug": "multimedia", "label": "Multimedia", "tools": ["pae"]},
       {"slug": "pdf", "label": "PDF", "tools": ["pdf-xchange", "winpdf-editor"]},
       {"slug": "escritura", "label": "Escritura", "tools": ["scrivener"]},
@@ -45,7 +45,16 @@
       {"slug": "estudio-biblico", "label": "Estudio bíblico", "tools": ["codigo-b"]},
       {"slug": "busqueda", "label": "Búsqueda", "tools": ["copernic-2001"]},
       {"slug": "redes", "label": "Redes", "tools": ["bandwidth-monitor-pro", "mobile-net-switch"]},
-      {"slug": "acceso-remoto", "label": "Acceso remoto", "tools": ["vnc"]}
+      {"slug": "acceso-remoto", "label": "Acceso remoto", "tools": ["vnc"]},
+      {"slug": "ripping-y-copia", "label": "Ripping y copia de DVD",
+       "tools": ["dvd-shrink", "dvdx", "smartripper", "dvd-x-copy", "clonedvd", "dvd-region-free"]},
+      {"slug": "conversion-de-video", "label": "Conversión de vídeo",
+       "tools": ["tmpgenc-plus", "mainconcept-mpeg-encoder", "dr-divx", "dvd2avi", "flaskmpeg"]},
+      {"slug": "autoria-dvd", "label": "Autoría de DVD",
+       "tools": ["dvd-maestro", "tmpgenc-dvd-author", "vcdeasy", "vcdgear"]},
+      {"slug": "subtitulos", "label": "Subtítulos", "tools": ["subrip"]},
+      {"slug": "utilidades-de-video", "label": "Utilidades de vídeo",
+       "tools": ["virtualdub", "avisynth"]}
     ],
     "editor": [
       {"slug": "ides", "label": "IDEs",

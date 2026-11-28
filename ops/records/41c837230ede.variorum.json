@@ -1,0 +1,28 @@
+{
+  "variorum": "0.1",
+  "id": "urn:variorum:sha256:41c837230ede33d542a07f279fb88fb8c244bdcc8828169bfabc81a1ebd1c007",
+  "artifact": {
+    "digest": "sha256:41c837230ede33d542a07f279fb88fb8c244bdcc8828169bfabc81a1ebd1c007",
+    "size": 18073764,
+    "mediaType": "application/zip",
+    "name": "powerdvd-6-2.55.zip"
+  },
+  "scheme": {
+    "name": "custom",
+    "version": "6-2.55"
+  },
+  "created": "2026-11-27T21:23:06-06:00",
+  "producer": {
+    "name": "software-tools",
+    "kind": "software",
+    "software": {
+      "name": "ops/tools/variorum_record.py",
+      "version": "1.0.0"
+    }
+  },
+  "extensions": {
+    "variorum:conformance": [
+      "core"
+    ]
+  }
+}

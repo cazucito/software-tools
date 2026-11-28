@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-27T20:15:33",
+  "generated_at": "2026-11-27T21:30:14",
   "base_url": "https://software-tools.pcabrera.com",
   "tools": {
     "audiosphere": [
@@ -24,6 +24,30 @@
         "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
         "license": "Svet-Soft",
         "source_url": "http://web.archive.org/web/20020202024534/http://www.svet-soft.com:80/audio.html"
+      }
+    ],
+    "avisynth": [
+      {
+        "filename": "avisynth-1.04.zip",
+        "version": "1.04",
+        "variant": "Instalador + DLL + VSFilter (zip)",
+        "year": "2003",
+        "visibility": "clave",
+        "size": "1.4 MB",
+        "sha256": "b46c9032988b2ae9fb94b66052ec08844fe27b687e3184bd4e427b1b8876e24a",
+        "license": "Open source (GPL) — AviSynth",
+        "source_url": "http://web.archive.org/web/20030608095639/http://www.avisynth.org:80/"
+      },
+      {
+        "filename": "avisynth-sitio.oficial.link",
+        "version": "",
+        "variant": "Sitio oficial (Wayback, 2003)",
+        "year": "2003",
+        "visibility": "enlace",
+        "size": "1 B",
+        "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+        "license": "Open source (GPL) — AviSynth",
+        "source_url": "http://web.archive.org/web/20030608095639/http://www.avisynth.org:80/"
       }
     ],
     "axon-idea-processor": [
@@ -212,6 +236,30 @@
         "source_url": "https://bsplayer.com/"
       }
     ],
+    "clonedvd": [
+      {
+        "filename": "clonedvd-2.4.5.4.exe",
+        "version": "2.4.5.4",
+        "variant": "Instalador Windows",
+        "year": "2004",
+        "visibility": "clave",
+        "size": "4.5 MB",
+        "sha256": "373c4f233c1b1e5ebd8ed771d7825614ed52d2e461bbe3e0625f51a795caface",
+        "license": "Shareware — Elby / SlySoft",
+        "source_url": "http://web.archive.org/web/20031015192022/http://www.slysoft.com:80/"
+      },
+      {
+        "filename": "clonedvd-sitio.oficial.link",
+        "version": "",
+        "variant": "Sitio oficial (Wayback, 2003)",
+        "year": "2004",
+        "visibility": "enlace",
+        "size": "1 B",
+        "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+        "license": "Shareware — Elby / SlySoft",
+        "source_url": "http://web.archive.org/web/20031015192022/http://www.slysoft.com:80/"
+      }
+    ],
     "codigo-b": [
       {
         "filename": "codigo-b-3.0-2003.zip",
@@ -328,6 +376,209 @@
         "sha256": "e6220f497b29d484adfa3bc87d268e172a003c624dc4df37fbbebd5fd43961d2",
         "license": "Desconocida — autor sin identificar",
         "source_url": ""
+      }
+    ],
+    "dr-divx": [
+      {
+        "filename": "dr-divx-1.0.2.exe",
+        "version": "1.0.2",
+        "variant": "Instalador Windows",
+        "year": "2003",
+        "visibility": "clave",
+        "size": "11.0 MB",
+        "sha256": "a1c45f7b44b040f59970d3bf10a3c566f096285422943cf9f958a5577cdeea99",
+        "license": "Shareware — DivXNetworks",
+        "source_url": "http://web.archive.org/web/20030529211950/http://www2.divx.com:80/"
+      },
+      {
+        "filename": "dr-divx-sitio.oficial.link",
+        "version": "",
+        "variant": "Sitio oficial (Wayback, 2003)",
+        "year": "2003",
+        "visibility": "enlace",
+        "size": "1 B",
+        "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+        "license": "Shareware — DivXNetworks",
+        "source_url": "http://web.archive.org/web/20030529211950/http://www2.divx.com:80/"
+      }
+    ],
+    "dvd-maestro": [
+      {
+        "filename": "dvd-maestro-2.9.2915a.zip",
+        "version": "2.9.2915a",
+        "variant": "CD de instalación + manuales (zip; sin ejemplos)",
+        "year": "2002",
+        "visibility": "clave",
+        "size": "62.9 MB",
+        "sha256": "abc890a3ab0c071b55d878fb8c81f77c20da28c3cd141f5abc202036bb707090",
+        "license": "Commercial — Spruce Technologies (adquirida por Apple en 2001)",
+        "source_url": "http://web.archive.org/web/20020530093153/http://spruce-tech.com:80/"
+      },
+      {
+        "filename": "dvd-maestro-sitio.oficial.link",
+        "version": "",
+        "variant": "Sitio oficial (Wayback, 2002)",
+        "year": "2002",
+        "visibility": "enlace",
+        "size": "1 B",
+        "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+        "license": "Commercial — Spruce Technologies (adquirida por Apple en 2001)",
+        "source_url": "http://web.archive.org/web/20020530093153/http://spruce-tech.com:80/"
+      }
+    ],
+    "dvd-region-free": [
+      {
+        "filename": "dvd-region-free-3.62.zip",
+        "version": "3.62",
+        "variant": "Dos ejecutables (zip)",
+        "year": "2004",
+        "visibility": "clave",
+        "size": "840 KB",
+        "sha256": "621dbdfc4cd8d77cbcdbe06d106bde64c9d5e9010edf0da47cdd1d7078c9b60b",
+        "license": "Shareware — Fengtao Software",
+        "source_url": "http://web.archive.org/web/20050602031444/http://www.dvdidle.com:80/"
+      },
+      {
+        "filename": "dvd-region-free-sitio.oficial.link",
+        "version": "",
+        "variant": "Sitio oficial (Wayback, 2005)",
+        "year": "2004",
+        "visibility": "enlace",
+        "size": "1 B",
+        "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+        "license": "Shareware — Fengtao Software",
+        "source_url": "http://web.archive.org/web/20050602031444/http://www.dvdidle.com:80/"
+      }
+    ],
+    "dvd-shrink": [
+      {
+        "filename": "dvd-shrink-3.2.exe",
+        "version": "3.2",
+        "variant": "Instalador Windows (autoextraíble)",
+        "year": "2004",
+        "visibility": "clave",
+        "size": "1.1 MB",
+        "sha256": "eb2b029003e4b600a4204fc72d896195835b3337d32eabcaece481722cb5379a",
+        "license": "Freeware — DVD Shrink (autor no firma)",
+        "source_url": "http://web.archive.org/web/20040607004858/http://www.dvdshrink.org:80/"
+      },
+      {
+        "filename": "dvd-shrink-sitio.oficial.link",
+        "version": "",
+        "variant": "Sitio oficial (Wayback, 2004)",
+        "year": "2004",
+        "visibility": "enlace",
+        "size": "1 B",
+        "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+        "license": "Freeware — DVD Shrink (autor no firma)",
+        "source_url": "http://web.archive.org/web/20040607004858/http://www.dvdshrink.org:80/"
+      }
+    ],
+    "dvd-x-copy": [
+      {
+        "filename": "dvd-x-copy-platinum-4.0.3.8.exe",
+        "version": "4.0.3.8",
+        "variant": "Instalador Windows (Platinum)",
+        "year": "2003",
+        "visibility": "clave",
+        "size": "13.6 MB",
+        "sha256": "ee07be65159c422ef56a59e16d96c2f3da71d1c85ba657227c9a2d221d75b9e3",
+        "license": "Shareware — 321 Studios (cerrada en 2004)",
+        "source_url": "http://web.archive.org/web/20040607042959/http://www.321studios.com:80/"
+      },
+      {
+        "filename": "dvd-x-copy-sitio.oficial.link",
+        "version": "",
+        "variant": "Sitio oficial (Wayback, 2004)",
+        "year": "2003",
+        "visibility": "enlace",
+        "size": "1 B",
+        "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+        "license": "Shareware — 321 Studios (cerrada en 2004)",
+        "source_url": "http://web.archive.org/web/20040607042959/http://www.321studios.com:80/"
+      },
+      {
+        "filename": "dvd-x-copy-xpress-3.0.2.exe",
+        "version": "3.0.2",
+        "variant": "Instalador Windows (Xpress)",
+        "year": "2003",
+        "visibility": "clave",
+        "size": "3.4 MB",
+        "sha256": "118c36310220e357a9d7e0e531f501a78aab60da66825df05a804a1d0498954b",
+        "license": "Shareware — 321 Studios (cerrada en 2004)",
+        "source_url": "http://web.archive.org/web/20040607042959/http://www.321studios.com:80/"
+      }
+    ],
+    "dvd2avi": [
+      {
+        "filename": "dvd2avi-1.82.zip",
+        "version": "1.82",
+        "variant": "Portable (zip)",
+        "year": "2001",
+        "visibility": "clave",
+        "size": "101 KB",
+        "sha256": "f1fafa8eb6371fd4c6c4e9bdbf5f16d17475634eff2dc960fbb27c9da64b12c7",
+        "license": "Open source — DVD2AVI",
+        "source_url": "http://web.archive.org/web/20010517225122/http://www.dvd2avi.com:80/"
+      },
+      {
+        "filename": "dvd2avi-sitio.oficial.link",
+        "version": "",
+        "variant": "Sitio oficial (Wayback, 2001)",
+        "year": "2001",
+        "visibility": "enlace",
+        "size": "1 B",
+        "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+        "license": "Open source — DVD2AVI",
+        "source_url": "http://web.archive.org/web/20010517225122/http://www.dvd2avi.com:80/"
+      }
+    ],
+    "dvdx": [
+      {
+        "filename": "dvdx-1.4b.zip",
+        "version": "1.4b",
+        "variant": "Portable (zip)",
+        "year": "2001",
+        "visibility": "clave",
+        "size": "762 KB",
+        "sha256": "624dd4374a72f8f5df73f13ad15074a6b45c705acc57007ae80e2489e663ff7c",
+        "license": "Open source — Jean-Luc Pons",
+        "source_url": "http://web.archive.org/web/20030603171354/http://www.labdv.com:80/"
+      },
+      {
+        "filename": "dvdx-sitio.oficial.link",
+        "version": "",
+        "variant": "Sitio oficial (Wayback, 2003)",
+        "year": "2001",
+        "visibility": "enlace",
+        "size": "1 B",
+        "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+        "license": "Open source — Jean-Luc Pons",
+        "source_url": "http://web.archive.org/web/20030603171354/http://www.labdv.com:80/"
+      }
+    ],
+    "flaskmpeg": [
+      {
+        "filename": "flaskmpeg-0.594-px3.zip",
+        "version": "0.594-px3",
+        "variant": "Portable (zip)",
+        "year": "2000",
+        "visibility": "clave",
+        "size": "752 KB",
+        "sha256": "06c62678217f1dd4e3b4a5003ea108d8539af057c1fbc50c31751814d5f7a22e",
+        "license": "Open source (GPL) — FlaskMPEG",
+        "source_url": "http://web.archive.org/web/20010515202914/http://flaskmpeg.sourceforge.net:80/"
+      },
+      {
+        "filename": "flaskmpeg-sitio.oficial.link",
+        "version": "",
+        "variant": "Sitio oficial (Wayback, 2001)",
+        "year": "2000",
+        "visibility": "enlace",
+        "size": "1 B",
+        "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+        "license": "Open source (GPL) — FlaskMPEG",
+        "source_url": "http://web.archive.org/web/20010515202914/http://flaskmpeg.sourceforge.net:80/"
       }
     ],
     "fractmus": [
@@ -624,6 +875,30 @@
         "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
         "license": "Mihal Soft",
         "source_url": "https://www.softpedia.com/get/Multimedia/Audio/Audio-Editors-Recorders/LP-Ripper.shtml"
+      }
+    ],
+    "mainconcept-mpeg-encoder": [
+      {
+        "filename": "mainconcept-mpeg-encoder-1.3.1.exe",
+        "version": "1.3.1",
+        "variant": "Instalador Windows",
+        "year": "2002",
+        "visibility": "clave",
+        "size": "9.6 MB",
+        "sha256": "9bcd234579f1d889b0398b30ceab8a759f82dc20302e09ba03a441014e6099df",
+        "license": "Shareware — MainConcept AG",
+        "source_url": "http://web.archive.org/web/20030531155447/http://www.mainconcept.com:80/"
+      },
+      {
+        "filename": "mainconcept-mpeg-encoder-sitio.oficial.link",
+        "version": "",
+        "variant": "Sitio oficial (Wayback, 2003)",
+        "year": "2002",
+        "visibility": "enlace",
+        "size": "1 B",
+        "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+        "license": "Shareware — MainConcept AG",
+        "source_url": "http://web.archive.org/web/20030531155447/http://www.mainconcept.com:80/"
       }
     ],
     "mindmanager": [
@@ -1366,6 +1641,30 @@
         "source_url": "https://www.thebrain.com/"
       }
     ],
+    "powerdvd": [
+      {
+        "filename": "powerdvd-6-2.55.zip",
+        "version": "6-2.55",
+        "variant": "Instalador InstallShield (zip)",
+        "year": "2004",
+        "visibility": "clave",
+        "size": "17.2 MB",
+        "sha256": "41c837230ede33d542a07f279fb88fb8c244bdcc8828169bfabc81a1ebd1c007",
+        "license": "Shareware — CyberLink",
+        "source_url": "http://web.archive.org/web/20050511235541/http://www.cyberlink.com:80/"
+      },
+      {
+        "filename": "powerdvd-sitio.oficial.link",
+        "version": "",
+        "variant": "Sitio oficial (Wayback, 2005)",
+        "year": "2004",
+        "visibility": "enlace",
+        "size": "1 B",
+        "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+        "license": "Shareware — CyberLink",
+        "source_url": "http://web.archive.org/web/20050511235541/http://www.cyberlink.com:80/"
+      }
+    ],
     "program-cc": [
       {
         "filename": "cc.zip",
@@ -1475,6 +1774,43 @@
         "source_url": "https://setiathome.berkeley.edu/"
       }
     ],
+    "smartripper": [
+      {
+        "filename": "smartripper-2.41.zip",
+        "version": "2.41",
+        "variant": "Portable (zip)",
+        "year": "2001",
+        "visibility": "clave",
+        "size": "383 KB",
+        "sha256": "73d526e1758dab2f8ca861b9a7615474526dfbce021bdb218702cb6a80564110",
+        "license": "Freeware — SmartRipper (sin sitio oficial)",
+        "source_url": ""
+      }
+    ],
+    "subrip": [
+      {
+        "filename": "subrip-1.17.1.zip",
+        "version": "1.17.1",
+        "variant": "Instalador + código fuente (zip)",
+        "year": "2003",
+        "visibility": "clave",
+        "size": "824 KB",
+        "sha256": "bd7a15f103f6eb98637b4141b17ed724173e08fda5ad588ec0c0b2060e5f5257",
+        "license": "Open source — SubRip (SourceForge)",
+        "source_url": "https://sourceforge.net/projects/subrip/"
+      },
+      {
+        "filename": "subrip-sitio.oficial.link",
+        "version": "",
+        "variant": "Sitio oficial (SourceForge)",
+        "year": "2003",
+        "visibility": "enlace",
+        "size": "1 B",
+        "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+        "license": "Open source — SubRip (SourceForge)",
+        "source_url": "https://sourceforge.net/projects/subrip/"
+      }
+    ],
     "system-mechanic": [
       {
         "filename": "System_Mechanic_3.2d_-_Feb_8_00.exe",
@@ -1580,6 +1916,54 @@
         "source_url": "https://www.thebrain.com/"
       }
     ],
+    "tmpgenc-dvd-author": [
+      {
+        "filename": "tmpgenc-dvd-author-1.5.20.exe",
+        "version": "1.5.20",
+        "variant": "Instalador Windows",
+        "year": "2003",
+        "visibility": "clave",
+        "size": "12.8 MB",
+        "sha256": "2a093194d588481b435702722827d8cfd37d96a5105f88e9bd23464992d78ac0",
+        "license": "Shareware — Pegasys Inc.",
+        "source_url": "http://web.archive.org/web/20031215175451/http://tmpg.pegasys-inc.com:80/"
+      },
+      {
+        "filename": "tmpgenc-dvd-author-sitio.oficial.link",
+        "version": "",
+        "variant": "Sitio oficial (Wayback, 2003)",
+        "year": "2003",
+        "visibility": "enlace",
+        "size": "1 B",
+        "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+        "license": "Shareware — Pegasys Inc.",
+        "source_url": "http://web.archive.org/web/20031215175451/http://tmpg.pegasys-inc.com:80/"
+      }
+    ],
+    "tmpgenc-plus": [
+      {
+        "filename": "tmpgenc-plus-2.59.47.zip",
+        "version": "2.59.47.155",
+        "variant": "Instalador + plantillas (zip)",
+        "year": "2002",
+        "visibility": "clave",
+        "size": "6.9 MB",
+        "sha256": "a4416132df62678624842ddf1a39ab1b5d95ffc9a803fa5167d720460fad7adf",
+        "license": "Shareware — Pegasys Inc.",
+        "source_url": "http://web.archive.org/web/20061104150446/http://tmpgenc.pegasys-inc.com/"
+      },
+      {
+        "filename": "tmpgenc-plus-sitio.oficial.link",
+        "version": "",
+        "variant": "Sitio oficial (Wayback, 2006)",
+        "year": "2002",
+        "visibility": "enlace",
+        "size": "1 B",
+        "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+        "license": "Shareware — Pegasys Inc.",
+        "source_url": "http://web.archive.org/web/20061104150446/http://tmpgenc.pegasys-inc.com/"
+      }
+    ],
     "umlet": [
       {
         "filename": "umlet-14.2.oficial.link",
@@ -1626,6 +2010,54 @@
         "source_url": ""
       }
     ],
+    "vcdeasy": [
+      {
+        "filename": "vcdeasy-2.0.1.exe",
+        "version": "2.0.1",
+        "variant": "Instalador Windows",
+        "year": "2003",
+        "visibility": "clave",
+        "size": "12.7 MB",
+        "sha256": "e4cf085c69d16325fd649fe708820d14b7e40fcc4963bfce75bf90f37f6cce7e",
+        "license": "Shareware — Delphi Stuff (VCDEasy)",
+        "source_url": "http://web.archive.org/web/20030527215017/http://www.vcdeasy.org:80/"
+      },
+      {
+        "filename": "vcdeasy-sitio.oficial.link",
+        "version": "",
+        "variant": "Sitio oficial (Wayback, 2003)",
+        "year": "2003",
+        "visibility": "enlace",
+        "size": "1 B",
+        "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+        "license": "Shareware — Delphi Stuff (VCDEasy)",
+        "source_url": "http://web.archive.org/web/20030527215017/http://www.vcdeasy.org:80/"
+      }
+    ],
+    "vcdgear": [
+      {
+        "filename": "vcdgear-3.55.zip",
+        "version": "3.55",
+        "variant": "Portable (zip)",
+        "year": "2003",
+        "visibility": "clave",
+        "size": "2.4 MB",
+        "sha256": "48da7be5c8398b8045c7a75d0941c139c4fd88471a59ac937d41c85330b8887d",
+        "license": "Freeware — VCDGear",
+        "source_url": "http://web.archive.org/web/20030530171011/http://www.vcdgear.com:80/"
+      },
+      {
+        "filename": "vcdgear-sitio.oficial.link",
+        "version": "",
+        "variant": "Sitio oficial (Wayback, 2003)",
+        "year": "2003",
+        "visibility": "enlace",
+        "size": "1 B",
+        "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+        "license": "Freeware — VCDGear",
+        "source_url": "http://web.archive.org/web/20030530171011/http://www.vcdgear.com:80/"
+      }
+    ],
     "viplay": [
       {
         "filename": "viplay-2.09.exe",
@@ -1648,6 +2080,63 @@
         "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
         "license": "URUWorks",
         "source_url": "https://www.uruworks.net/"
+      }
+    ],
+    "virtualdub": [
+      {
+        "filename": "virtualdub-1.5.10.zip",
+        "version": "1.5.10",
+        "variant": "Programa completo (zip)",
+        "year": "2003",
+        "visibility": "clave",
+        "size": "1.4 MB",
+        "sha256": "6e54fdfae029421e6996e7cb3301e9e528a00132c7bd353a2297d7e81c2f8318",
+        "license": "Open source (GPL) — Avery Lee",
+        "source_url": "http://web.archive.org/web/20030601132655/http://www.virtualdub.org:80/"
+      },
+      {
+        "filename": "virtualdub-old-versions.rar",
+        "version": "1.4.7-1.4c",
+        "variant": "Versiones antiguas (rar)",
+        "year": "2003",
+        "visibility": "clave",
+        "size": "3.2 MB",
+        "sha256": "ab85c2d82c9492399b319e4e76d9ef4fc43276b26b63d762bb9edbdc8b7f8043",
+        "license": "Open source (GPL) — Avery Lee",
+        "source_url": "http://web.archive.org/web/20030601132655/http://www.virtualdub.org:80/"
+      },
+      {
+        "filename": "virtualdub-plugins.zip",
+        "version": "varios",
+        "variant": "Plugins (zip)",
+        "year": "2003",
+        "visibility": "clave",
+        "size": "1.0 MB",
+        "sha256": "2fb3047fcf0d29763e465b68ff6683724ac056ca3436aa5c6a1dc0ae309c36b1",
+        "license": "Open source (GPL) — Avery Lee",
+        "source_url": "http://web.archive.org/web/20030601132655/http://www.virtualdub.org:80/"
+      },
+      {
+        "filename": "virtualdub-sitio.oficial.link",
+        "version": "",
+        "variant": "Sitio oficial (Wayback, 2003)",
+        "year": "2003",
+        "visibility": "enlace",
+        "size": "1 B",
+        "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+        "license": "Open source (GPL) — Avery Lee",
+        "source_url": "http://web.archive.org/web/20030601132655/http://www.virtualdub.org:80/"
+      },
+      {
+        "filename": "virtualdubmod-1.5.10.1.zip",
+        "version": "1.5.10.1",
+        "variant": "Bifurcación VirtualDubMod (zip)",
+        "year": "2003",
+        "visibility": "clave",
+        "size": "1.6 MB",
+        "sha256": "208b69c86b037939c99a17ac6c62f62e581c817c9b91ab3cd10fd22a6f1b090b",
+        "license": "Open source (GPL) — Avery Lee",
+        "source_url": "http://web.archive.org/web/20030601132655/http://www.virtualdub.org:80/"
       }
     ],
     "vnc": [
@@ -1683,6 +2172,30 @@
         "sha256": "f1d0b5f5b1a574dc1c9f68e2605d3cfec6bd008f3a7edd8ae013d2865e43c5af",
         "license": "RealVNC (comercial) y TigerVNC (GPLv2)",
         "source_url": "https://www.realvnc.com/"
+      }
+    ],
+    "windvd": [
+      {
+        "filename": "windvd-platinum-5.0.26.007c.exe",
+        "version": "5.0.26.007C",
+        "variant": "Instalador Windows",
+        "year": "2004",
+        "visibility": "clave",
+        "size": "13.4 MB",
+        "sha256": "c62e5b8f8b2b0da803940c7b8dc46c777545b0a79a89cebc1cb238c0cb165474",
+        "license": "Shareware — InterVideo",
+        "source_url": "http://web.archive.org/web/20010331005335/http://www.intervideo.com:80/"
+      },
+      {
+        "filename": "windvd-sitio.oficial.link",
+        "version": "",
+        "variant": "Sitio oficial (Wayback, 2001)",
+        "year": "2004",
+        "visibility": "enlace",
+        "size": "1 B",
+        "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+        "license": "Shareware — InterVideo",
+        "source_url": "http://web.archive.org/web/20010331005335/http://www.intervideo.com:80/"
       }
     ],
     "winpdf-editor": [
@@ -1742,6 +2255,30 @@
         "sha256": "9cb5f83e0004d808be765fd5749793ca457846070b4077b6214442fb6b002385",
         "license": "Comercial — Ipswitch",
         "source_url": "https://en.wikipedia.org/wiki/WS_FTP"
+      }
+    ],
+    "zoom-player": [
+      {
+        "filename": "zoom-player-3.31-standard.zip",
+        "version": "3.31",
+        "variant": "Reproductor Standard (zip)",
+        "year": "2004",
+        "visibility": "clave",
+        "size": "917 KB",
+        "sha256": "afa126c1d19e4e33657ff551ab1af4032c1f683af4f098d2bdf78d82008b5002",
+        "license": "Shareware — InMatrix",
+        "source_url": "http://web.archive.org/web/20040608134735/http://www.inmatrix.com:80/"
+      },
+      {
+        "filename": "zoom-player-sitio.oficial.link",
+        "version": "",
+        "variant": "Sitio oficial (Wayback, 2004)",
+        "year": "2004",
+        "visibility": "enlace",
+        "size": "1 B",
+        "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+        "license": "Shareware — InMatrix",
+        "source_url": "http://web.archive.org/web/20040608134735/http://www.inmatrix.com:80/"
       }
     ]
   }

@@ -1,0 +1,28 @@
+{
+  "variorum": "0.1",
+  "id": "urn:variorum:sha256:eb2b029003e4b600a4204fc72d896195835b3337d32eabcaece481722cb5379a",
+  "artifact": {
+    "digest": "sha256:eb2b029003e4b600a4204fc72d896195835b3337d32eabcaece481722cb5379a",
+    "size": 1117491,
+    "mediaType": "application/vnd.microsoft.portable-executable",
+    "name": "dvd-shrink-3.2.exe"
+  },
+  "scheme": {
+    "name": "custom",
+    "version": "3.2"
+  },
+  "created": "2026-11-27T21:23:09-06:00",
+  "producer": {
+    "name": "software-tools",
+    "kind": "software",
+    "software": {
+      "name": "ops/tools/variorum_record.py",
+      "version": "1.0.0"
+    }
+  },
+  "extensions": {
+    "variorum:conformance": [
+      "core"
+    ]
+  }
+}
