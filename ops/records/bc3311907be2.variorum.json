@@ -1,0 +1,28 @@
+{
+  "variorum": "0.1",
+  "id": "urn:variorum:sha256:bc3311907be20d8e736da56e08916cb4de9d6fed4c6dfa36a4db0fe165c603e6",
+  "artifact": {
+    "digest": "sha256:bc3311907be20d8e736da56e08916cb4de9d6fed4c6dfa36a4db0fe165c603e6",
+    "size": 31641600,
+    "mediaType": "application/vnd.microsoft.portable-executable",
+    "name": "paint-shop-pro-7.04.exe"
+  },
+  "scheme": {
+    "name": "custom",
+    "version": "7.04"
+  },
+  "created": "2026-11-27T22:46:52-06:00",
+  "producer": {
+    "name": "software-tools",
+    "kind": "software",
+    "software": {
+      "name": "ops/tools/variorum_record.py",
+      "version": "1.0.0"
+    }
+  },
+  "extensions": {
+    "variorum:conformance": [
+      "core"
+    ]
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "variorum": "0.1",
+  "id": "urn:variorum:sha256:58bfa9163ba687c5e597d9b6f6f3fc65a7d3fec9d221a664b2818e95e8f9b1e4",
+  "artifact": {
+    "digest": "sha256:58bfa9163ba687c5e597d9b6f6f3fc65a7d3fec9d221a664b2818e95e8f9b1e4",
+    "size": 182262984,
+    "mediaType": "application/zip",
+    "name": "adobe-photoshop-cs-8.0.zip"
+  },
+  "scheme": {
+    "name": "custom",
+    "version": "8.0-CS"
+  },
+  "created": "2026-11-27T22:46:52-06:00",
+  "producer": {
+    "name": "software-tools",
+    "kind": "software",
+    "software": {
+      "name": "ops/tools/variorum_record.py",
+      "version": "1.0.0"
+    }
+  },
+  "extensions": {
+    "variorum:conformance": [
+      "core"
+    ]
+  }
+}

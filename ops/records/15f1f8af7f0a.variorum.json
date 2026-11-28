@@ -1,0 +1,28 @@
+{
+  "variorum": "0.1",
+  "id": "urn:variorum:sha256:15f1f8af7f0ad370b1a9072b5e921c0d52666e1eec88edb155b7703f36fce378",
+  "artifact": {
+    "digest": "sha256:15f1f8af7f0ad370b1a9072b5e921c0d52666e1eec88edb155b7703f36fce378",
+    "size": 11833319,
+    "mediaType": "application/zip",
+    "name": "photoshop-plugin-pack.zip"
+  },
+  "scheme": {
+    "name": "custom",
+    "version": "varios"
+  },
+  "created": "2026-11-27T22:46:53-06:00",
+  "producer": {
+    "name": "software-tools",
+    "kind": "software",
+    "software": {
+      "name": "ops/tools/variorum_record.py",
+      "version": "1.0.0"
+    }
+  },
+  "extensions": {
+    "variorum:conformance": [
+      "core"
+    ]
+  }
+}

@@ -1,7 +1,55 @@
 {
-  "generated_at": "2026-11-27T22:20:44",
+  "generated_at": "2026-11-27T22:49:12",
   "base_url": "https://software-tools.pcabrera.com",
   "tools": {
+    "adobe-imagestyler": [
+      {
+        "filename": "adobe-imagestyler-1.0.exe",
+        "version": "1.0.0.36",
+        "variant": "Tryout original",
+        "year": "1999",
+        "visibility": "clave",
+        "size": "14.7 MB",
+        "sha256": "1e1318719d1c824ba4b79640090a2121b66ae300f5b6793f1d44840d8a8fa650",
+        "license": "Commercial — Adobe Systems (tryout)",
+        "source_url": "http://web.archive.org/web/20000818031354/http://www.adobe.com:80/products/imagestyler/"
+      },
+      {
+        "filename": "adobe-imagestyler-sitio.oficial.link",
+        "version": "",
+        "variant": "Sitio oficial (Wayback, 2000)",
+        "year": "1999",
+        "visibility": "enlace",
+        "size": "1 B",
+        "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+        "license": "Commercial — Adobe Systems (tryout)",
+        "source_url": "http://web.archive.org/web/20000818031354/http://www.adobe.com:80/products/imagestyler/"
+      }
+    ],
+    "adobe-photoshop-cs": [
+      {
+        "filename": "adobe-photoshop-cs-8.0.zip",
+        "version": "8.0 (CS)",
+        "variant": "Instalador InstallShield (sin clave)",
+        "year": "2003",
+        "visibility": "clave",
+        "size": "173.8 MB",
+        "sha256": "58bfa9163ba687c5e597d9b6f6f3fc65a7d3fec9d221a664b2818e95e8f9b1e4",
+        "license": "Commercial — Adobe Systems",
+        "source_url": "http://web.archive.org/web/20030603213815/http://www.adobe.com:80/products/photoshop/"
+      },
+      {
+        "filename": "adobe-photoshop-cs-sitio.oficial.link",
+        "version": "",
+        "variant": "Sitio oficial (Wayback, 2003)",
+        "year": "2003",
+        "visibility": "enlace",
+        "size": "1 B",
+        "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+        "license": "Commercial — Adobe Systems",
+        "source_url": "http://web.archive.org/web/20030603213815/http://www.adobe.com:80/products/photoshop/"
+      }
+    ],
     "audiosphere": [
       {
         "filename": "audiosphere-2.57.zip",
@@ -719,6 +767,54 @@
         "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
         "license": "Open source — Enchanted Keyfinder Project",
         "source_url": "https://sourceforge.net/projects/enchantedkeyfinder/"
+      }
+    ],
+    "extensis-plugins": [
+      {
+        "filename": "extensis-plugins-sitio.oficial.link",
+        "version": "",
+        "variant": "Sitio oficial (Wayback, 2000)",
+        "year": "2000",
+        "visibility": "enlace",
+        "size": "1 B",
+        "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+        "license": "Commercial — Extensis",
+        "source_url": "http://web.archive.org/web/20000520065754/http://extensis.com:80/"
+      },
+      {
+        "filename": "extensis-plugins.zip",
+        "version": "varios",
+        "variant": "Cinco instaladores (zip)",
+        "year": "2000",
+        "visibility": "clave",
+        "size": "21.3 MB",
+        "sha256": "d5a0e5ed89e7dc9451b7f092736d30336bc9655c98fe578017b285110b090f1f",
+        "license": "Commercial — Extensis",
+        "source_url": "http://web.archive.org/web/20000520065754/http://extensis.com:80/"
+      }
+    ],
+    "eye-candy-4000": [
+      {
+        "filename": "eye-candy-4000-sitio.oficial.link",
+        "version": "",
+        "variant": "Sitio oficial (Wayback, 2001)",
+        "year": "2001",
+        "visibility": "enlace",
+        "size": "1 B",
+        "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+        "license": "Shareware — Alien Skin",
+        "source_url": "http://web.archive.org/web/20010616185435/http://www.alienskin.com:80/"
+      },
+      {
+        "filename": "eye-candy-4000.exe",
+        "version": "4000",
+        "variant": "Instalador de plugins",
+        "year": "2001",
+        "visibility": "clave",
+        "size": "999 KB",
+        "sha256": "2b4a50fb60ee47676bcfaa310be4a009ce670dabfe6186689a4829017abcd6bb",
+        "license": "Shareware — Alien Skin",
+        "source_url": "http://web.archive.org/web/20010616185435/http://www.alienskin.com:80/"
       }
     ],
     "flaskmpeg": [
@@ -1778,6 +1874,52 @@
         "source_url": ""
       }
     ],
+    "paint-shop-pro-7": [
+      {
+        "filename": "paint-shop-pro-7-sitio.oficial.link",
+        "version": "",
+        "variant": "Sitio oficial (Wayback, 2001)",
+        "year": "2001",
+        "visibility": "enlace",
+        "size": "1 B",
+        "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+        "license": "Shareware — Jasc Software",
+        "source_url": "http://web.archive.org/web/20010603073327/http://www.jasc.com:80/"
+      },
+      {
+        "filename": "paint-shop-pro-7.04.exe",
+        "version": "7.04",
+        "variant": "Instalador Windows",
+        "year": "2001",
+        "visibility": "clave",
+        "size": "30.2 MB",
+        "sha256": "bc3311907be20d8e736da56e08916cb4de9d6fed4c6dfa36a4db0fe165c603e6",
+        "license": "Shareware — Jasc Software",
+        "source_url": "http://web.archive.org/web/20010603073327/http://www.jasc.com:80/"
+      },
+      {
+        "filename": "paint-shop-pro-tubes.zip",
+        "version": "7.x",
+        "variant": "Picture tubes (zip)",
+        "year": "2001",
+        "visibility": "clave",
+        "size": "31.1 MB",
+        "sha256": "5e898a13536879ff81be93bfc0556fe8dc59b4772b69ed826bf73a92b305b3b3",
+        "license": "Shareware — Jasc Software",
+        "source_url": "http://web.archive.org/web/20010603073327/http://www.jasc.com:80/"
+      },
+      {
+        "filename": "psp-content-packs.zip",
+        "version": "7.x",
+        "variant": "Packs de contenido Jasc (zip)",
+        "year": "2001",
+        "visibility": "clave",
+        "size": "60.7 MB",
+        "sha256": "8c56352b318e8a2e1962e3e10d71517408c5ee954e6427c92ac28b75676e28c9",
+        "license": "Shareware — Jasc Software",
+        "source_url": "http://web.archive.org/web/20010603073327/http://www.jasc.com:80/"
+      }
+    ],
     "pdf-xchange": [
       {
         "filename": "pdf-xchange-sitio.oficial.link",
@@ -1912,6 +2054,43 @@
         "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
         "license": "Comercial — TheBrain Technologies",
         "source_url": "https://www.thebrain.com/"
+      }
+    ],
+    "photoshop-plugin-pack": [
+      {
+        "filename": "photoshop-plugin-pack.zip",
+        "version": "varios",
+        "variant": "237 filtros .8bf + PICO (zip)",
+        "year": "2000",
+        "visibility": "clave",
+        "size": "11.3 MB",
+        "sha256": "15f1f8af7f0ad370b1a9072b5e921c0d52666e1eec88edb155b7703f36fce378",
+        "license": "Freeware/shareware — autores varios",
+        "source_url": ""
+      }
+    ],
+    "picaview": [
+      {
+        "filename": "picaview-2.zip",
+        "version": "2",
+        "variant": "Instalador + documentación (zip)",
+        "year": "2001",
+        "visibility": "clave",
+        "size": "5.2 MB",
+        "sha256": "5821ef45a5693651437ac302795326378e701b9cb626c5f4fe229535141db998",
+        "license": "Shareware — ACD Systems",
+        "source_url": "http://web.archive.org/web/20010302174653/http://www.acdsystems.com:80"
+      },
+      {
+        "filename": "picaview-sitio.oficial.link",
+        "version": "",
+        "variant": "Sitio oficial (Wayback, 2001)",
+        "year": "2001",
+        "visibility": "enlace",
+        "size": "1 B",
+        "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+        "license": "Shareware — ACD Systems",
+        "source_url": "http://web.archive.org/web/20010302174653/http://www.acdsystems.com:80"
       }
     ],
     "pictures-to-exe": [
@@ -2696,6 +2875,30 @@
         "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
         "license": "Shareware — Xara",
         "source_url": "http://web.archive.org/web/20000519225152/http://www.xara.com:80/"
+      }
+    ],
+    "xenofex": [
+      {
+        "filename": "xenofex-sitio.oficial.link",
+        "version": "",
+        "variant": "Sitio oficial (Wayback, 2000)",
+        "year": "2000",
+        "visibility": "enlace",
+        "size": "1 B",
+        "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+        "license": "Shareware — Alien Skin",
+        "source_url": "http://web.archive.org/web/20000511181255/http://www.alienskin.com:80/"
+      },
+      {
+        "filename": "xenofex.exe",
+        "version": "1.x",
+        "variant": "Instalador de plugins",
+        "year": "2000",
+        "visibility": "clave",
+        "size": "576 KB",
+        "sha256": "bfb10d998ae9c7879d92dd71988df9d1afe00db8b3c4f1479e84a8645f4e633f",
+        "license": "Shareware — Alien Skin",
+        "source_url": "http://web.archive.org/web/20000511181255/http://www.alienskin.com:80/"
       }
     ],
     "zoom-player": [

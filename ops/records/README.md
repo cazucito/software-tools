@@ -85,6 +85,16 @@ Este directorio guarda un registro por cada artefacto del archivo que se ha podi
 | [`e95eca399dfe.variorum.json`](e95eca399dfe.variorum.json) | `truecrypt-7.1a.exe` — TrueCrypt 7.1a | `custom` 7.1a | 3 466 248 B |
 | [`380348df481e.variorum.json`](380348df481e.variorum.json) | `windows-media-player-10.exe` — Windows Media Player 10 (10.00.00.3646) | `custom` 10.00.00.3646 | 12 652 784 B |
 | [`bc98f704c836.variorum.json`](bc98f704c836.variorum.json) | `xara-webstyle-2000.zip` — Xara WebStyle (2000) | `custom` 2000 | 2 544 564 B |
+| [`1e1318719d1c.variorum.json`](1e1318719d1c.variorum.json) | `adobe-imagestyler-1.0.exe` — Adobe ImageStyler 1.0 (tryout) | `custom` 1.0.0.36 | 15 410 065 B |
+| [`58bfa9163ba6.variorum.json`](58bfa9163ba6.variorum.json) | `adobe-photoshop-cs-8.0.zip` — Adobe Photoshop CS 8.0 | `custom` 8.0-CS | 182 262 984 B |
+| [`d5a0e5ed89e7.variorum.json`](d5a0e5ed89e7.variorum.json) | `extensis-plugins.zip` — Suite de plugins Extensis | `custom` varios | 22 333 220 B |
+| [`2b4a50fb60ee.variorum.json`](2b4a50fb60ee.variorum.json) | `eye-candy-4000.exe` — Eye Candy 4000 | `custom` 4000 | 1 023 143 B |
+| [`bc3311907be2.variorum.json`](bc3311907be2.variorum.json) | `paint-shop-pro-7.04.exe` — Paint Shop Pro 7.04 | `custom` 7.04 | 31 641 600 B |
+| [`5e898a135368.variorum.json`](5e898a135368.variorum.json) | `paint-shop-pro-tubes.zip` — Picture tubes de PSP | `custom` 7.x | 32 572 890 B |
+| [`15f1f8af7f0a.variorum.json`](15f1f8af7f0a.variorum.json) | `photoshop-plugin-pack.zip` — Colección de plugins .8bf + PICO | `custom` varios | 11 833 319 B |
+| [`5821ef45a569.variorum.json`](5821ef45a569.variorum.json) | `picaview-2.zip` — PicaView 2 | `custom` 2 | 5 434 127 B |
+| [`8c56352b318e.variorum.json`](8c56352b318e.variorum.json) | `psp-content-packs.zip` — Packs de contenido de PSP 7 | `custom` 7.x | 63 643 352 B |
+| [`bfb10d998ae9.variorum.json`](bfb10d998ae9.variorum.json) | `xenofex.exe` — Xenofex | `custom` 1.x | 589 381 B |
 
 ## Cómo se emite
 

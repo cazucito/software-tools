@@ -55,7 +55,7 @@
       {"slug": "subtitulos", "label": "Subtítulos", "tools": ["subrip"]},
       {"slug": "utilidades-de-video", "label": "Utilidades de vídeo",
        "tools": ["virtualdub", "avisynth"]},
-      {"slug": "diseno-grafico", "label": "Diseño gráfico", "tools": ["coreldraw-graphics-suite-x8"]},
+      {"slug": "diseno-grafico", "label": "Diseño gráfico", "tools": ["coreldraw-graphics-suite-x8", "adobe-photoshop-cs", "adobe-imagestyler", "paint-shop-pro-7", "picaview"]},
       {"slug": "diseno-web", "label": "Diseño web", "tools": ["xara-webstyle"]},
       {"slug": "animacion-web", "label": "Animación web", "tools": ["swish-2"]},
       {"slug": "java", "label": "Java", "tools": ["jd-gui"]},
@@ -63,7 +63,8 @@
       {"slug": "lectores", "label": "Lectores", "tools": ["cdisplay"]},
       {"slug": "presentaciones", "label": "Presentaciones", "tools": ["pictures-to-exe"]},
       {"slug": "descargas", "label": "Descargas", "tools": ["getright"]},
-      {"slug": "p2p", "label": "P2P", "tools": ["emule"]}
+      {"slug": "p2p", "label": "P2P", "tools": ["emule"]},
+      {"slug": "plugins", "label": "Plugins", "tools": ["eye-candy-4000", "xenofex", "extensis-plugins", "photoshop-plugin-pack"]}
     ],
     "editor": [
       {"slug": "ides", "label": "IDEs",
