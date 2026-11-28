@@ -1,0 +1,28 @@
+{
+  "variorum": "0.1",
+  "id": "urn:variorum:sha256:b248b52eafc211f6b2ad52bf590360f4957b5019665bcde6941c4cd329a9c6d6",
+  "artifact": {
+    "digest": "sha256:b248b52eafc211f6b2ad52bf590360f4957b5019665bcde6941c4cd329a9c6d6",
+    "size": 355729,
+    "mediaType": "application/zip",
+    "name": "helpy-1.0.zip"
+  },
+  "scheme": {
+    "name": "custom",
+    "version": "1.0"
+  },
+  "created": "2026-11-28T03:46:35-06:00",
+  "producer": {
+    "name": "software-tools",
+    "kind": "software",
+    "software": {
+      "name": "ops/tools/variorum_record.py",
+      "version": "1.0.0"
+    }
+  },
+  "extensions": {
+    "variorum:conformance": [
+      "core"
+    ]
+  }
+}

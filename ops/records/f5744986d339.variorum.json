@@ -1,0 +1,28 @@
+{
+  "variorum": "0.1",
+  "id": "urn:variorum:sha256:f5744986d33950b7ec3300bd7714674db5b9f28b27924d03da333c2f5a11f385",
+  "artifact": {
+    "digest": "sha256:f5744986d33950b7ec3300bd7714674db5b9f28b27924d03da333c2f5a11f385",
+    "size": 14696329,
+    "mediaType": "application/zip",
+    "name": "ultra-hal-4.5.zip"
+  },
+  "scheme": {
+    "name": "custom",
+    "version": "4.5"
+  },
+  "created": "2026-11-28T03:46:35-06:00",
+  "producer": {
+    "name": "software-tools",
+    "kind": "software",
+    "software": {
+      "name": "ops/tools/variorum_record.py",
+      "version": "1.0.0"
+    }
+  },
+  "extensions": {
+    "variorum:conformance": [
+      "core"
+    ]
+  }
+}

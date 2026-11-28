@@ -1,0 +1,28 @@
+{
+  "variorum": "0.1",
+  "id": "urn:variorum:sha256:b3c9218af940c1ffd421d4f48263b87bbfb629f137d0dbc9b1feb5977d8a31d6",
+  "artifact": {
+    "digest": "sha256:b3c9218af940c1ffd421d4f48263b87bbfb629f137d0dbc9b1feb5977d8a31d6",
+    "size": 5030943,
+    "mediaType": "application/vnd.microsoft.portable-executable",
+    "name": "cd-storage-master-3.5-demo.exe"
+  },
+  "scheme": {
+    "name": "custom",
+    "version": "3.5demo"
+  },
+  "created": "2026-11-28T03:46:34-06:00",
+  "producer": {
+    "name": "software-tools",
+    "kind": "software",
+    "software": {
+      "name": "ops/tools/variorum_record.py",
+      "version": "1.0.0"
+    }
+  },
+  "extensions": {
+    "variorum:conformance": [
+      "core"
+    ]
+  }
+}

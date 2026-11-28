@@ -1,0 +1,28 @@
+{
+  "variorum": "0.1",
+  "id": "urn:variorum:sha256:709d824cd04ddb068e59263b5032e2e3d8342b74c032e6aecf410537a0d6988d",
+  "artifact": {
+    "digest": "sha256:709d824cd04ddb068e59263b5032e2e3d8342b74c032e6aecf410537a0d6988d",
+    "size": 7873559,
+    "mediaType": "application/zip",
+    "name": "starstrider-2.6.zip"
+  },
+  "scheme": {
+    "name": "custom",
+    "version": "2.6"
+  },
+  "created": "2026-11-28T03:46:35-06:00",
+  "producer": {
+    "name": "software-tools",
+    "kind": "software",
+    "software": {
+      "name": "ops/tools/variorum_record.py",
+      "version": "1.0.0"
+    }
+  },
+  "extensions": {
+    "variorum:conformance": [
+      "core"
+    ]
+  }
+}

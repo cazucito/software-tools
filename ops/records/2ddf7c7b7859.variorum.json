@@ -1,0 +1,28 @@
+{
+  "variorum": "0.1",
+  "id": "urn:variorum:sha256:2ddf7c7b7859035f4f4daea3fcb6798c613ada6c1ebc23a8ebcba9a3815f949c",
+  "artifact": {
+    "digest": "sha256:2ddf7c7b7859035f4f4daea3fcb6798c613ada6c1ebc23a8ebcba9a3815f949c",
+    "size": 232448,
+    "mediaType": "application/vnd.microsoft.portable-executable",
+    "name": "playtext-1.0.exe"
+  },
+  "scheme": {
+    "name": "custom",
+    "version": "1.00"
+  },
+  "created": "2026-11-28T03:46:35-06:00",
+  "producer": {
+    "name": "software-tools",
+    "kind": "software",
+    "software": {
+      "name": "ops/tools/variorum_record.py",
+      "version": "1.0.0"
+    }
+  },
+  "extensions": {
+    "variorum:conformance": [
+      "core"
+    ]
+  }
+}

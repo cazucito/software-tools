@@ -1,0 +1,28 @@
+{
+  "variorum": "0.1",
+  "id": "urn:variorum:sha256:fe6a17684f1c1d588c38a6594482b95840b0b6a2fd5727ae0dbe434a111ece09",
+  "artifact": {
+    "digest": "sha256:fe6a17684f1c1d588c38a6594482b95840b0b6a2fd5727ae0dbe434a111ece09",
+    "size": 2955776,
+    "mediaType": "application/vnd.microsoft.portable-executable",
+    "name": "linkman-6.5.exe"
+  },
+  "scheme": {
+    "name": "custom",
+    "version": "6.5"
+  },
+  "created": "2026-11-28T03:46:35-06:00",
+  "producer": {
+    "name": "software-tools",
+    "kind": "software",
+    "software": {
+      "name": "ops/tools/variorum_record.py",
+      "version": "1.0.0"
+    }
+  },
+  "extensions": {
+    "variorum:conformance": [
+      "core"
+    ]
+  }
+}

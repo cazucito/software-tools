@@ -1,0 +1,28 @@
+{
+  "variorum": "0.1",
+  "id": "urn:variorum:sha256:e882810416b6fb149c85fa6ab0c180c91819e7541e717f99523d24a0cd84f485",
+  "artifact": {
+    "digest": "sha256:e882810416b6fb149c85fa6ab0c180c91819e7541e717f99523d24a0cd84f485",
+    "size": 774504,
+    "mediaType": "application/zip",
+    "name": "lcd-smartie-5.1.zip"
+  },
+  "scheme": {
+    "name": "custom",
+    "version": "5.1"
+  },
+  "created": "2026-11-28T03:46:35-06:00",
+  "producer": {
+    "name": "software-tools",
+    "kind": "software",
+    "software": {
+      "name": "ops/tools/variorum_record.py",
+      "version": "1.0.0"
+    }
+  },
+  "extensions": {
+    "variorum:conformance": [
+      "core"
+    ]
+  }
+}

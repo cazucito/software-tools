@@ -95,6 +95,22 @@ Este directorio guarda un registro por cada artefacto del archivo que se ha podi
 | [`5821ef45a569.variorum.json`](5821ef45a569.variorum.json) | `picaview-2.zip` — PicaView 2 | `custom` 2 | 5 434 127 B |
 | [`8c56352b318e.variorum.json`](8c56352b318e.variorum.json) | `psp-content-packs.zip` — Packs de contenido de PSP 7 | `custom` 7.x | 63 643 352 B |
 | [`bfb10d998ae9.variorum.json`](bfb10d998ae9.variorum.json) | `xenofex.exe` — Xenofex | `custom` 1.x | 589 381 B |
+| [`0d5a5ddbe3a4.variorum.json`](0d5a5ddbe3a4.variorum.json) | `ascii-table.exe` — ASCII Table 2.0.1.1 | `custom` 2.0.1.1 | 31 744 B |
+| [`b3c9218af940.variorum.json`](b3c9218af940.variorum.json) | `cd-storage-master-3.5-demo.exe` — CD Storage Master 3.5 (demo) | `custom` 3.5demo | 5 030 943 B |
+| [`74cd96c7e182.variorum.json`](74cd96c7e182.variorum.json) | `celestia-1.3.1.exe` — Celestia 1.3.1 | `custom` 1.3.1 | 12 137 472 B |
+| [`f3e8c05e7df1.variorum.json`](f3e8c05e7df1.variorum.json) | `country-codes.exe` — CountryCodes 1.10 | `custom` 1.10 | 163 328 B |
+| [`c05a1531e4c2.variorum.json`](c05a1531e4c2.variorum.json) | `cybersky-3.1.zip` — CyberSky 3.1 | `custom` 3.1 | 982 971 B |
+| [`cce1664e545b.variorum.json`](cce1664e545b.variorum.json) | `diskeeper-pro-8.exe` — Diskeeper 8.0.478 | `custom` 8.0.478 | 20 048 360 B |
+| [`b248b52eafc2.variorum.json`](b248b52eafc2.variorum.json) | `helpy-1.0.zip` — K/oS Helpy 1.0 | `custom` 1.0 | 355 729 B |
+| [`70580955746a.variorum.json`](70580955746a.variorum.json) | `hex-workshop-3.11.exe` — Hex Workshop 3.11 | `custom` 3.11 | 1 836 032 B |
+| [`e882810416b6.variorum.json`](e882810416b6.variorum.json) | `lcd-smartie-5.1.zip` — LCD Smartie 5.1 | `custom` 5.1 | 774 504 B |
+| [`fe6a17684f1c.variorum.json`](fe6a17684f1c.variorum.json) | `linkman-6.5.exe` — Linkman 6.5 | `custom` 6.5 | 2 955 776 B |
+| [`afca3347f021.variorum.json`](afca3347f021.variorum.json) | `mecanox.zip` — Mecanox (1997) | `custom` 1997 | 2 071 683 B |
+| [`52a408ca639b.variorum.json`](52a408ca639b.variorum.json) | `personal-brain-3.02.exe` — Personal Brain 3.02 | `custom` 3.02 | 2 768 513 B |
+| [`2ddf7c7b7859.variorum.json`](2ddf7c7b7859.variorum.json) | `playtext-1.0.exe` — PlayText 1.00 | `custom` 1.00 | 232 448 B |
+| [`f936c5ebb51e.variorum.json`](f936c5ebb51e.variorum.json) | `post-it-software-notes-3-lite.exe` — 3M Post-it Software Notes 3 Lite | `custom` 3Lite | 2 502 144 B |
+| [`709d824cd04d.variorum.json`](709d824cd04d.variorum.json) | `starstrider-2.6.zip` — StarStrider 2.6 | `custom` 2.6 | 7 873 559 B |
+| [`f5744986d339.variorum.json`](f5744986d339.variorum.json) | `ultra-hal-4.5.zip` — Ultra Hal Assistant 4.5 | `custom` 4.5 | 14 696 329 B |
 
 ## Cómo se emite
 

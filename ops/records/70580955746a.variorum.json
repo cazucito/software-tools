@@ -1,0 +1,28 @@
+{
+  "variorum": "0.1",
+  "id": "urn:variorum:sha256:70580955746aac02c17771d69b72323b69a113b65e91b82d6aa4975b1d9396c1",
+  "artifact": {
+    "digest": "sha256:70580955746aac02c17771d69b72323b69a113b65e91b82d6aa4975b1d9396c1",
+    "size": 1836032,
+    "mediaType": "application/vnd.microsoft.portable-executable",
+    "name": "hex-workshop-3.11.exe"
+  },
+  "scheme": {
+    "name": "custom",
+    "version": "3.11"
+  },
+  "created": "2026-11-28T03:46:35-06:00",
+  "producer": {
+    "name": "software-tools",
+    "kind": "software",
+    "software": {
+      "name": "ops/tools/variorum_record.py",
+      "version": "1.0.0"
+    }
+  },
+  "extensions": {
+    "variorum:conformance": [
+      "core"
+    ]
+  }
+}
