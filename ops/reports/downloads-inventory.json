@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-27T18:25:19",
+  "generated_at": "2026-11-27T18:46:56",
   "base_url": "https://software-tools.pcabrera.com",
   "tools": {
     "axon-idea-processor": [
@@ -173,6 +173,41 @@
         "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
         "license": "Freeware — autores originales",
         "source_url": "https://archive.org/details/codigo-b-sinresolver.com"
+      }
+    ],
+    "copernic-2001": [
+      {
+        "filename": "copernic-2001-pro-5.0.zip",
+        "version": "5.0",
+        "variant": "Instalador Windows (Pro, con 16 pieles)",
+        "year": "2001",
+        "visibility": "clave",
+        "size": "5.4 MB",
+        "sha256": "4938757855a828b0dccc15c99fe259ad129f539bbed81cdb7f5f45dbae3f8563",
+        "license": "Comercial — Copernic Technologies Inc. (copia registrada; clave excluida del archivo)",
+        "source_url": "https://web.archive.org/web/20011021140405/http://copernic.com/products/copernic/index.html"
+      },
+      {
+        "filename": "copernic-2001.oficial.link",
+        "version": "",
+        "variant": "Página de producto (Wayback, 2001)",
+        "year": "2001",
+        "visibility": "enlace",
+        "size": "1 B",
+        "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+        "license": "Copernic Technologies Inc.",
+        "source_url": "https://web.archive.org/web/20011021140405/http://copernic.com/products/copernic/index.html"
+      },
+      {
+        "filename": "copernic-sitio.oficial.link",
+        "version": "",
+        "variant": "Sitio oficial (actual)",
+        "year": "2001",
+        "visibility": "enlace",
+        "size": "1 B",
+        "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+        "license": "Copernic Inc.",
+        "source_url": "https://www.copernic.com/"
       }
     ],
     "gel": [

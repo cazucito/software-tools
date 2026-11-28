@@ -36,7 +36,8 @@
       {"slug": "agentes-ia", "label": "Agentes de IA", "tools": ["openclaw"]},
       {"slug": "computo-distribuido", "label": "Cómputo distribuido", "tools": ["seti-at-home"]},
       {"slug": "audio-y-bienestar", "label": "Audio y bienestar", "tools": ["brainwave-generator"]},
-      {"slug": "estudio-biblico", "label": "Estudio bíblico", "tools": ["codigo-b"]}
+      {"slug": "estudio-biblico", "label": "Estudio bíblico", "tools": ["codigo-b"]},
+      {"slug": "busqueda", "label": "Búsqueda", "tools": ["copernic-2001"]}
     ],
     "editor": [
       {"slug": "ides", "label": "IDEs",

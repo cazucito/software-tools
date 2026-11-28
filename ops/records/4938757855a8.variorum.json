@@ -1,0 +1,28 @@
+{
+  "variorum": "0.1",
+  "id": "urn:variorum:sha256:4938757855a828b0dccc15c99fe259ad129f539bbed81cdb7f5f45dbae3f8563",
+  "artifact": {
+    "digest": "sha256:4938757855a828b0dccc15c99fe259ad129f539bbed81cdb7f5f45dbae3f8563",
+    "size": 5676809,
+    "mediaType": "application/zip",
+    "name": "copernic-2001-pro-5.0.zip"
+  },
+  "scheme": {
+    "name": "custom",
+    "version": "5.0"
+  },
+  "created": "2026-11-27T18:46:22-06:00",
+  "producer": {
+    "name": "software-tools",
+    "kind": "software",
+    "software": {
+      "name": "ops/tools/variorum_record.py",
+      "version": "1.0.0"
+    }
+  },
+  "extensions": {
+    "variorum:conformance": [
+      "core"
+    ]
+  }
+}
