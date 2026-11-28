@@ -1,0 +1,28 @@
+{
+  "variorum": "0.1",
+  "id": "urn:variorum:sha256:24eaaae5f625f49b32038f2c3bb96d617ccb415ab77c7b5a225a747a0e7b2e67",
+  "artifact": {
+    "digest": "sha256:24eaaae5f625f49b32038f2c3bb96d617ccb415ab77c7b5a225a747a0e7b2e67",
+    "size": 491601,
+    "mediaType": "application/zip",
+    "name": "graphedit.zip"
+  },
+  "scheme": {
+    "name": "custom",
+    "version": "sin versión"
+  },
+  "created": "2026-11-28T14:30:54-06:00",
+  "producer": {
+    "name": "software-tools",
+    "kind": "software",
+    "software": {
+      "name": "ops/tools/variorum_record.py",
+      "version": "1.0.0"
+    }
+  },
+  "extensions": {
+    "variorum:conformance": [
+      "core"
+    ]
+  }
+}

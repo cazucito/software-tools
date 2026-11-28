@@ -111,6 +111,54 @@ Este directorio guarda un registro por cada artefacto del archivo que se ha podi
 | [`f936c5ebb51e.variorum.json`](f936c5ebb51e.variorum.json) | `post-it-software-notes-3-lite.exe` — 3M Post-it Software Notes 3 Lite | `custom` 3Lite | 2 502 144 B |
 | [`709d824cd04d.variorum.json`](709d824cd04d.variorum.json) | `starstrider-2.6.zip` — StarStrider 2.6 | `custom` 2.6 | 7 873 559 B |
 | [`f5744986d339.variorum.json`](f5744986d339.variorum.json) | `ultra-hal-4.5.zip` — Ultra Hal Assistant 4.5 | `custom` 4.5 | 14 696 329 B |
+| [`26c8841a4e70.variorum.json`](26c8841a4e70.variorum.json) | `winamp-2.02.exe` — Winamp 2.02 | `custom` 2.02 | 536 064 B |
+| [`8e8d887f3d8f.variorum.json`](8e8d887f3d8f.variorum.json) | `winamp-2.24.exe` — Winamp 2.24 | `custom` 2.24 | 1 216 512 B |
+| [`bf1333003ee2.variorum.json`](bf1333003ee2.variorum.json) | `winamp-2.5c.exe` — Winamp 2.5c | `custom` 2.5c | 1 863 680 B |
+| [`c4e1ad9d470b.variorum.json`](c4e1ad9d470b.variorum.json) | `winamp-3.0.exe` — Winamp 3.0 | `custom` 3.0 | 3 468 800 B |
+| [`25363a74c9b7.variorum.json`](25363a74c9b7.variorum.json) | `winamp-5.05.exe` — Winamp 5.05 | `custom` 5.05 | 9 038 408 B |
+| [`e3af9838c904.variorum.json`](e3af9838c904.variorum.json) | `sonique-1.8.08.exe` — Sonique 1.8.08 | `custom` 1.8.08 | 2 351 104 B |
+| [`918055e6effd.variorum.json`](918055e6effd.variorum.json) | `musicmatch-jukebox-2.50.005.exe` — MusicMatch Jukebox 2.50.005 | `custom` 2.50.005 | 6 654 976 B |
+| [`ee19ea6900ee.variorum.json`](ee19ea6900ee.variorum.json) | `jet-audio-3.0.exe` — Jet-Audio 3.0 | `custom` 3.0 | 3 204 855 B |
+| [`c65fcec58d51.variorum.json`](c65fcec58d51.variorum.json) | `yamaha-soundvq-2.50.exe` — Yamaha SoundVQ 2.50 | `custom` 2.50 | 1 474 958 B |
+| [`a1a7cc505e9b.variorum.json`](a1a7cc505e9b.variorum.json) | `yamaha-soundvq-2.51.exe` — Yamaha SoundVQ 2.51 | `custom` 2.51 | 1 466 685 B |
+| [`c6d92a119d9d.variorum.json`](c6d92a119d9d.variorum.json) | `yamaha-soundvq-2.52.exe` — Yamaha SoundVQ 2.52 | `custom` 2.52 | 1 492 027 B |
+| [`1b85400871ee.variorum.json`](1b85400871ee.variorum.json) | `k-jofol-0.32.zip` — K-Jöfol 0.32 | `custom` 0.32 | 666 636 B |
+| [`7d1b993611dc.variorum.json`](7d1b993611dc.variorum.json) | `k-jofol-0.42-skins.zip` — K-Jöfol 0.42 | `custom` 0.42 | 226 300 B |
+| [`7d1e98662bee.variorum.json`](7d1e98662bee.variorum.json) | `k-jofol-2000-beta2.exe` — K-Jöfol 2000 beta 2 | `custom` 2000 beta 2 | 1 816 064 B |
+| [`225a6ef5f64a.variorum.json`](225a6ef5f64a.variorum.json) | `c-4-0.95.zip` — C-4 0.95 | `custom` 0.95 | 387 325 B |
+| [`daf9e5f3fdf0.variorum.json`](daf9e5f3fdf0.variorum.json) | `c-4-2.03.zip` — C-4 2.03 | `custom` 2.03 | 585 125 B |
+| [`f0a33324f491.variorum.json`](f0a33324f491.variorum.json) | `c-4-2.3.exe` — C-4 2.3 Build 1 | `custom` 2.3 Build 1 | 1 178 624 B |
+| [`39279c3cbd8a.variorum.json`](39279c3cbd8a.variorum.json) | `soritong-english-1998.exe` — SoriTong Inglés 1998 | `custom` Inglés 1998 | 848 896 B |
+| [`f05df5fe3bfc.variorum.json`](f05df5fe3bfc.variorum.json) | `soritong-1.0.zip` — SoriTong 1.0 | `custom` 1.0 | 1 837 490 B |
+| [`fc9a1c2f8e9b.variorum.json`](fc9a1c2f8e9b.variorum.json) | `coolplayer-1.0-beta-99.exe` — CoolPlayer 1.0 beta (build 99) | `custom` 1.0 beta (build 99) | 356 352 B |
+| [`7c5e1464e417.variorum.json`](7c5e1464e417.variorum.json) | `dice-vqf-1.4.exe` — Dice VQF Player 1.4 | `custom` 1.4 | 1 101 824 B |
+| [`2a9263f462b4.variorum.json`](2a9263f462b4.variorum.json) | `funplayer-0.6.04.zip` — CODIs FunPlayer 0.6.04 | `custom` 0.6.04 | 461 204 B |
+| [`d8df3f49a2b7.variorum.json`](d8df3f49a2b7.variorum.json) | `jlgui-1.0.zip` — jlGui 1.0 | `custom` 1.0 | 674 161 B |
+| [`957d95eb12ba.variorum.json`](957d95eb12ba.variorum.json) | `mp3box-1.2.0.2.zip` — Mp3Box 1.2.0.2 | `custom` 1.2.0.2 | 2 218 336 B |
+| [`903f2c3014c2.variorum.json`](903f2c3014c2.variorum.json) | `mp3pro-audio-player-1.1.0.exe` — mp3PRO Audio Player 1.1.0 | `custom` 1.1.0 | 1 155 072 B |
+| [`2e0bef7fd542.variorum.json`](2e0bef7fd542.variorum.json) | `mpxplay-1.0.0.1.zip` — MPxPlay 1.0.0.1 | `custom` 1.0.0.1 | 230 543 B |
+| [`c676e579ee1a.variorum.json`](c676e579ee1a.variorum.json) | `singit-0.6e.zip` — SingIT 0.6e | `custom` 0.6e | 57 913 B |
+| [`dcf4f0ea2721.variorum.json`](dcf4f0ea2721.variorum.json) | `wplay-1.70.zip` — WPlay 1.70 | `custom` 1.70 | 488 970 B |
+| [`73b13879d941.variorum.json`](73b13879d941.variorum.json) | `xmp-3.30a.exe` — XMP 3.30a | `custom` 3.30a | 1 613 607 B |
+| [`873740f86738.variorum.json`](873740f86738.variorum.json) | `yamp-3.0.zip` — Yamp 3.0 | `custom` 3.0 | 1 121 356 B |
+| [`a1e07e0aae47.variorum.json`](a1e07e0aae47.variorum.json) | `dvd-audio-ripper.exe` — DVD Audio Ripper sin identificar | `custom` sin identificar | 2 110 371 B |
+| [`6c6343d21bf4.variorum.json`](6c6343d21bf4.variorum.json) | `dvd-speed-ripper-1.1.zip` — Drink or Die DVD Speed Ripper 1.1 | `custom` 1.1 | 273 700 B |
+| [`20edab7c7723.variorum.json`](20edab7c7723.variorum.json) | `avi2mpg2.zip` — AVI2MPG2 (bbMPEG) sin versión | `custom` sin versión | 847 168 B |
+| [`f6e6456cc0a5.variorum.json`](f6e6456cc0a5.variorum.json) | `avi2vcd-1.4.2.zip` — avi2vcd 1.4.2 | `custom` 1.4.2 | 278 465 B |
+| [`13ce6947034a.variorum.json`](13ce6947034a.variorum.json) | `avi2vcd-pro-4.10.exe` — AVI2VCD DVD MPG Converter Pro 4.10 | `custom` 4.10 | 3 385 344 B |
+| [`f1f1870fe7c1.variorum.json`](f1f1870fe7c1.variorum.json) | `aare-converter-5.exe` — Aare AVI to VCD DVD SVCD MPEG Converter 5 | `custom` 5 | 3 078 656 B |
+| [`821e9818e7a3.variorum.json`](821e9818e7a3.variorum.json) | `dvdtoogm-1.41-beta.exe` — DVDtoOGM 1.41 beta | `custom` 1.41 beta | 7 074 818 B |
+| [`f853c2a1450e.variorum.json`](f853c2a1450e.variorum.json) | `easympeg-3.1.2.zip` — EasyMPEG 3.1.2 | `custom` 3.1.2 | 1 035 103 B |
+| [`3d217ab62cd1.variorum.json`](3d217ab62cd1.variorum.json) | `tok-0.0.5.3.zip` — ToK (KVCD) 0.0.5.3 alpha | `custom` 0.0.5.3 alpha | 333 958 B |
+| [`bcea6ddb5e4a.variorum.json`](bcea6ddb5e4a.variorum.json) | `wcreator-2.zip` — WCreator 2 | `custom` 2 | 103 136 668 B |
+| [`036ea47ce9fb.variorum.json`](036ea47ce9fb.variorum.json) | `vivo-player.exe` — Vivo Player sin identificar | `custom` sin identificar | 1 171 456 B |
+| [`70f3241d44d8.variorum.json`](70f3241d44d8.variorum.json) | `srt-to-ssa.zip` — SRTtoSSA 1.0.0.0 | `custom` 1.0.0.0 | 337 103 B |
+| [`53292c649b12.variorum.json`](53292c649b12.variorum.json) | `subadjust-1.56.zip` — SubAdjust 1.56 | `custom` 1.56 | 257 319 B |
+| [`a7e31fd7b5fb.variorum.json`](a7e31fd7b5fb.variorum.json) | `subtit-ds-1.4.0.0.exe` — SubTitDS 1.4.0.0 | `custom` 1.4.0.0 | 273 759 B |
+| [`2aa5680284d3.variorum.json`](2aa5680284d3.variorum.json) | `winsubmux-0.2.0.2.zip` — WinSubMux 0.2.0.2 | `custom` 0.2.0.2 | 446 263 B |
+| [`24eaaae5f625.variorum.json`](24eaaae5f625.variorum.json) | `graphedit.zip` — GraphEdit + filtros DirectShow sin versión | `custom` sin versión | 491 601 B |
+| [`0482805e84f3.variorum.json`](0482805e84f3.variorum.json) | `oggds-0.9.9.5.exe` — OggDS 0.9.9.5 | `custom` 0.9.9.5 | 475 844 B |
+| [`63d352c2a5ac.variorum.json`](63d352c2a5ac.variorum.json) | `subrip-suelto.exe` — SubRip (ejecutable suelto) sin identificar | `custom` sin identificar | 714 752 B |
 
 ## Cómo se emite
 

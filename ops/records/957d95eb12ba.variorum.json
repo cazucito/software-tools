@@ -1,0 +1,28 @@
+{
+  "variorum": "0.1",
+  "id": "urn:variorum:sha256:957d95eb12baca2b67613b088b374bbaf7c23bc87b7a447ef45ce9d8bdaf778d",
+  "artifact": {
+    "digest": "sha256:957d95eb12baca2b67613b088b374bbaf7c23bc87b7a447ef45ce9d8bdaf778d",
+    "size": 2218336,
+    "mediaType": "application/zip",
+    "name": "mp3box-1.2.0.2.zip"
+  },
+  "scheme": {
+    "name": "custom",
+    "version": "1.2.0.2"
+  },
+  "created": "2026-11-28T14:03:32-06:00",
+  "producer": {
+    "name": "software-tools",
+    "kind": "software",
+    "software": {
+      "name": "ops/tools/variorum_record.py",
+      "version": "1.0.0"
+    }
+  },
+  "extensions": {
+    "variorum:conformance": [
+      "core"
+    ]
+  }
+}

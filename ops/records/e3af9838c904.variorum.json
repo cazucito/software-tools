@@ -1,0 +1,28 @@
+{
+  "variorum": "0.1",
+  "id": "urn:variorum:sha256:e3af9838c904e8c914d726943c92a1df8f262b7f0abbce8ba4c917cad11162ca",
+  "artifact": {
+    "digest": "sha256:e3af9838c904e8c914d726943c92a1df8f262b7f0abbce8ba4c917cad11162ca",
+    "size": 2351104,
+    "mediaType": "application/x-msdownload",
+    "name": "sonique-1.8.08.exe"
+  },
+  "scheme": {
+    "name": "custom",
+    "version": "1.8.08"
+  },
+  "created": "2026-11-28T14:03:32-06:00",
+  "producer": {
+    "name": "software-tools",
+    "kind": "software",
+    "software": {
+      "name": "ops/tools/variorum_record.py",
+      "version": "1.0.0"
+    }
+  },
+  "extensions": {
+    "variorum:conformance": [
+      "core"
+    ]
+  }
+}

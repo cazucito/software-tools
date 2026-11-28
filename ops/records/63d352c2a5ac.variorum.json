@@ -1,0 +1,28 @@
+{
+  "variorum": "0.1",
+  "id": "urn:variorum:sha256:63d352c2a5ac64a8d0ddaaa009041b1616bc6b0e99b7933648a0d338c70e69b2",
+  "artifact": {
+    "digest": "sha256:63d352c2a5ac64a8d0ddaaa009041b1616bc6b0e99b7933648a0d338c70e69b2",
+    "size": 714752,
+    "mediaType": "application/x-msdownload",
+    "name": "subrip-suelto.exe"
+  },
+  "scheme": {
+    "name": "custom",
+    "version": "sin identificar"
+  },
+  "created": "2026-11-28T14:30:54-06:00",
+  "producer": {
+    "name": "software-tools",
+    "kind": "software",
+    "software": {
+      "name": "ops/tools/variorum_record.py",
+      "version": "1.0.0"
+    }
+  },
+  "extensions": {
+    "variorum:conformance": [
+      "core"
+    ]
+  }
+}

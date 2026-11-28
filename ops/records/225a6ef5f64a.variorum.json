@@ -1,0 +1,28 @@
+{
+  "variorum": "0.1",
+  "id": "urn:variorum:sha256:225a6ef5f64a48b558ac293bbb6243d2b786dd3e830f4f31cd1ed537752a56f2",
+  "artifact": {
+    "digest": "sha256:225a6ef5f64a48b558ac293bbb6243d2b786dd3e830f4f31cd1ed537752a56f2",
+    "size": 387325,
+    "mediaType": "application/zip",
+    "name": "c-4-0.95.zip"
+  },
+  "scheme": {
+    "name": "custom",
+    "version": "0.95"
+  },
+  "created": "2026-11-28T14:03:32-06:00",
+  "producer": {
+    "name": "software-tools",
+    "kind": "software",
+    "software": {
+      "name": "ops/tools/variorum_record.py",
+      "version": "1.0.0"
+    }
+  },
+  "extensions": {
+    "variorum:conformance": [
+      "core"
+    ]
+  }
+}

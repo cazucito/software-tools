@@ -1,0 +1,28 @@
+{
+  "variorum": "0.1",
+  "id": "urn:variorum:sha256:13ce6947034a9796255c29c71de67f78b3f5747db1c3e47e2804016b0578311e",
+  "artifact": {
+    "digest": "sha256:13ce6947034a9796255c29c71de67f78b3f5747db1c3e47e2804016b0578311e",
+    "size": 3385344,
+    "mediaType": "application/x-msdownload",
+    "name": "avi2vcd-pro-4.10.exe"
+  },
+  "scheme": {
+    "name": "custom",
+    "version": "4.10"
+  },
+  "created": "2026-11-28T14:30:53-06:00",
+  "producer": {
+    "name": "software-tools",
+    "kind": "software",
+    "software": {
+      "name": "ops/tools/variorum_record.py",
+      "version": "1.0.0"
+    }
+  },
+  "extensions": {
+    "variorum:conformance": [
+      "core"
+    ]
+  }
+}

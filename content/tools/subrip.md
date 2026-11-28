@@ -26,7 +26,7 @@ Era la única forma práctica de recuperar los subtítulos de un DVD sin transcr
 
 ## La copia conservada
 
-Se conserva el instalador `SubRip_1.17.1.exe` (**707 047 B**, sello PE del **26 de mayo de 2003**) y el archivo `SubRip_1.17.1_source.rar` con el **código fuente completo** (65 archivos, Delphi). El ZIP publicado son **843 798 B**.
+Se conserva el instalador `SubRip_1.17.1.exe` (**707 047 B**, sello PE del **26 de mayo de 2003**) y el archivo `SubRip_1.17.1_source.rar` con el **código fuente completo** (65 archivos, Delphi). El ZIP publicado son **843 798 B**. Además se conserva `subrip-suelto.exe` (**714 752 B**), un ejecutable suelto de otra compilación, sin versión legible; va como variante separada.
 
 ## Uso personal
 

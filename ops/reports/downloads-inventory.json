@@ -1,7 +1,20 @@
 {
-  "generated_at": "2026-11-28T03:48:35",
+  "generated_at": "2026-11-28T14:34:38",
   "base_url": "https://software-tools.pcabrera.com",
   "tools": {
+    "aare-converter": [
+      {
+        "filename": "aare-converter-5.exe",
+        "version": "5",
+        "variant": "5",
+        "year": "2005",
+        "visibility": "clave",
+        "size": "2.9 MB",
+        "sha256": "f1f1870fe7c10dd34eeabcb534d4de7ce73c328ebade4e37b53e823da51fef13",
+        "license": "Software comercial histórico; instalador.",
+        "source_url": ""
+      }
+    ],
     "adobe-imagestyler": [
       {
         "filename": "adobe-imagestyler-1.0.exe",
@@ -85,6 +98,45 @@
         "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
         "license": "Svet-Soft",
         "source_url": "http://web.archive.org/web/20020202024534/http://www.svet-soft.com:80/audio.html"
+      }
+    ],
+    "avi2mpg2": [
+      {
+        "filename": "avi2mpg2.zip",
+        "version": "sin versión",
+        "variant": "sin versión",
+        "year": "2001",
+        "visibility": "clave",
+        "size": "827 KB",
+        "sha256": "20edab7c77231e3faa2543d9017dc31d69550de6dfa2db6d05a14087f159f17c",
+        "license": "Freeware (bbMPEG); portable.",
+        "source_url": "http://www.bbmpeg.com/"
+      }
+    ],
+    "avi2vcd": [
+      {
+        "filename": "avi2vcd-1.4.2.zip",
+        "version": "1.4.2",
+        "variant": "1.4.2",
+        "year": "2002",
+        "visibility": "clave",
+        "size": "272 KB",
+        "sha256": "f6e6456cc0a59ff2e1b5717b52bc042a6a68a4908edad6976beaa75d3ed846e1",
+        "license": "Freeware; portable.",
+        "source_url": ""
+      }
+    ],
+    "avi2vcd-pro": [
+      {
+        "filename": "avi2vcd-pro-4.10.exe",
+        "version": "4.10",
+        "variant": "4.10",
+        "year": "2004",
+        "visibility": "clave",
+        "size": "3.2 MB",
+        "sha256": "13ce6947034a9796255c29c71de67f78b3f5747db1c3e47e2804016b0578311e",
+        "license": "Software comercial histórico; instalador sin clave.",
+        "source_url": ""
       }
     ],
     "avisynth": [
@@ -321,6 +373,41 @@
         "source_url": "https://bsplayer.com/"
       }
     ],
+    "c-4": [
+      {
+        "filename": "c-4-0.95.zip",
+        "version": "0.95",
+        "variant": "0.95",
+        "year": "1999",
+        "visibility": "clave",
+        "size": "378 KB",
+        "sha256": "225a6ef5f64a48b558ac293bbb6243d2b786dd3e830f4f31cd1ed537752a56f2",
+        "license": "Freeware (Imaginality Productions).",
+        "source_url": "https://www.softpedia.com/get/Multimedia/Audio/Audio-Players/C-4-Multimedia-Player.shtml"
+      },
+      {
+        "filename": "c-4-2.03.zip",
+        "version": "2.03",
+        "variant": "2.03",
+        "year": "1999",
+        "visibility": "clave",
+        "size": "571 KB",
+        "sha256": "daf9e5f3fdf0e1732b23981b54cfaec2ed3a8819a4ad4a18759a6f4f92b0e8e2",
+        "license": "Freeware (Imaginality Productions).",
+        "source_url": "https://www.softpedia.com/get/Multimedia/Audio/Audio-Players/C-4-Multimedia-Player.shtml"
+      },
+      {
+        "filename": "c-4-2.3.exe",
+        "version": "2.3 Build 1",
+        "variant": "2.3 Build 1",
+        "year": "1999",
+        "visibility": "clave",
+        "size": "1.1 MB",
+        "sha256": "f0a33324f4915be0659389330492b03a85f3161071275b262fb1490e5d42988e",
+        "license": "Freeware (Imaginality Productions).",
+        "source_url": "https://www.softpedia.com/get/Multimedia/Audio/Audio-Players/C-4-Multimedia-Player.shtml"
+      }
+    ],
     "cd-storage-master": [
       {
         "filename": "cd-storage-master-3.5-demo.exe",
@@ -487,6 +574,19 @@
         "source_url": "http://web.archive.org/web/20021205232433/http://www.syntrillium.com:80/cooledit/"
       }
     ],
+    "coolplayer": [
+      {
+        "filename": "coolplayer-1.0-beta-99.exe",
+        "version": "1.0 beta (build 99)",
+        "variant": "1.0 beta (build 99)",
+        "year": "2000",
+        "visibility": "clave",
+        "size": "348 KB",
+        "sha256": "fc9a1c2f8e9b2a669ff316eabf8907b48d4ee99fe51923ab4e66b3bcc3a13c51",
+        "license": "Freeware (Niek Albers).",
+        "source_url": "https://web.archive.org/web/20040220085743/http://coolplayer.net/"
+      }
+    ],
     "copernic-2001": [
       {
         "filename": "copernic-2001-pro-5.0.zip",
@@ -596,6 +696,19 @@
         "source_url": "http://web.archive.org/web/20010702112738/http://www.cybersky.com:80/"
       }
     ],
+    "dice-vqf": [
+      {
+        "filename": "dice-vqf-1.4.exe",
+        "version": "1.4",
+        "variant": "1.4",
+        "year": "2000",
+        "visibility": "clave",
+        "size": "1.1 MB",
+        "sha256": "7c5e1464e417825f8e277b29f5e1d3b4c55e0cb73f854b54ec23c2b6ff97059c",
+        "license": "Freeware (Softuarium).",
+        "source_url": "http://web.archive.org/web/20010210173840/http://www.softuarium.com/dicevqf.htm"
+      }
+    ],
     "diskeeper": [
       {
         "filename": "diskeeper-pro-8.exe",
@@ -642,6 +755,19 @@
         "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
         "license": "Shareware — DivXNetworks",
         "source_url": "http://web.archive.org/web/20030529211950/http://www2.divx.com:80/"
+      }
+    ],
+    "dvd-audio-ripper": [
+      {
+        "filename": "dvd-audio-ripper.exe",
+        "version": "sin identificar",
+        "variant": "sin identificar",
+        "year": "2004",
+        "visibility": "clave",
+        "size": "2.0 MB",
+        "sha256": "a1e07e0aae47e1ada79759c6b12fdace1a54864a200f9dc6171b299b4eaf8f28",
+        "license": "Shareware histórico; instalador sin serial.",
+        "source_url": ""
       }
     ],
     "dvd-maestro": [
@@ -716,6 +842,19 @@
         "source_url": "http://web.archive.org/web/20040607004858/http://www.dvdshrink.org:80/"
       }
     ],
+    "dvd-speed-ripper": [
+      {
+        "filename": "dvd-speed-ripper-1.1.zip",
+        "version": "1.1",
+        "variant": "1.1",
+        "year": "1999",
+        "visibility": "clave",
+        "size": "267 KB",
+        "sha256": "6c6343d21bf4978cf8036fdb4a408e698b4d97f0f82a4493a9f4216e9dc9e89f",
+        "license": "Freeware histórico; release de escena sin serial.",
+        "source_url": ""
+      }
+    ],
     "dvd-x-copy": [
       {
         "filename": "dvd-x-copy-platinum-4.0.3.8.exe",
@@ -775,6 +914,19 @@
         "source_url": "http://web.archive.org/web/20010517225122/http://www.dvd2avi.com:80/"
       }
     ],
+    "dvdtoogm": [
+      {
+        "filename": "dvdtoogm-1.41-beta.exe",
+        "version": "1.41 beta",
+        "variant": "1.41 beta",
+        "year": "2002",
+        "visibility": "clave",
+        "size": "6.7 MB",
+        "sha256": "821e9818e7a34a612c3cd122663ef995c4cce53b5706dce5a2bdbfdbf31cb3ba",
+        "license": "Freeware; instalador completo.",
+        "source_url": ""
+      }
+    ],
     "dvdx": [
       {
         "filename": "dvdx-1.4b.zip",
@@ -797,6 +949,19 @@
         "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
         "license": "Open source — Jean-Luc Pons",
         "source_url": "http://web.archive.org/web/20030603171354/http://www.labdv.com:80/"
+      }
+    ],
+    "easympeg": [
+      {
+        "filename": "easympeg-3.1.2.zip",
+        "version": "3.1.2",
+        "variant": "3.1.2",
+        "year": "2004",
+        "visibility": "clave",
+        "size": "1011 KB",
+        "sha256": "f853c2a1450e9d8a541fc13e2e3cf84d7b4859755128ac6c41bf77cf285d4df4",
+        "license": "Shareware histórico; portable sin clave.",
+        "source_url": ""
       }
     ],
     "emule": [
@@ -985,6 +1150,19 @@
         "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
         "license": "Gustavo Díaz-Jerez",
         "source_url": "https://fractmus.com/"
+      }
+    ],
+    "funplayer": [
+      {
+        "filename": "funplayer-0.6.04.zip",
+        "version": "0.6.04",
+        "variant": "0.6.04",
+        "year": "1999",
+        "visibility": "clave",
+        "size": "450 KB",
+        "sha256": "2a9263f462b406394bbbbd8dc75c5b7ffdc43c37aea7153ad6fb74a9420d3848",
+        "license": "Freeware (CODI).",
+        "source_url": "https://web.archive.org/web/20010301201206/http://www.funplayer.de/"
       }
     ],
     "gel": [
@@ -1211,6 +1389,19 @@
         "source_url": "http://web.archive.org/web/20000608223906/http://getright.com:80/"
       }
     ],
+    "graphedit": [
+      {
+        "filename": "graphedit.zip",
+        "version": "sin versión",
+        "variant": "sin versión",
+        "year": "2001",
+        "visibility": "clave",
+        "size": "480 KB",
+        "sha256": "24eaaae5f625f49b32038f2c3bb96d617ccb415ab77c7b5a225a747a0e7b2e67",
+        "license": "Utilidad Microsoft/DirectX SDK; archivo.",
+        "source_url": "https://learn.microsoft.com/en-us/windows/win32/directshow/graph-edit"
+      }
+    ],
     "helpy": [
       {
         "filename": "helpy-1.0.zip",
@@ -1342,6 +1533,67 @@
         "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
         "license": "Open source — Emmanuel Dupuy",
         "source_url": "http://web.archive.org/web/20190304053352/http://jd.benow.ca/"
+      }
+    ],
+    "jet-audio": [
+      {
+        "filename": "jet-audio-3.0.exe",
+        "version": "3.0",
+        "variant": "3.0",
+        "year": "1998",
+        "visibility": "clave",
+        "size": "3.1 MB",
+        "sha256": "ee19ea6900ee0e786c59d20a3f142c4c189c234df350349c4fedbac8f011db05",
+        "license": "Freeware (COWON); instalador histórico.",
+        "source_url": "https://www.jetaudio.com/"
+      }
+    ],
+    "jlgui": [
+      {
+        "filename": "jlgui-1.0.zip",
+        "version": "1.0",
+        "variant": "1.0",
+        "year": "2000",
+        "visibility": "clave",
+        "size": "658 KB",
+        "sha256": "d8df3f49a2b7a6c29addd860d58d6d4bd2def142c42f28f73ab6f1c357bb53ba",
+        "license": "Open source (JavaZOOM).",
+        "source_url": "https://web.archive.org/web/20031016181011/http://jlgui.sourceforge.net/"
+      }
+    ],
+    "k-jofol": [
+      {
+        "filename": "k-jofol-0.32.zip",
+        "version": "0.32",
+        "variant": "0.32",
+        "year": "1998",
+        "visibility": "clave",
+        "size": "651 KB",
+        "sha256": "1b85400871ee8383219030ffeeeca3a70bad353814202f24ff9b574a613dc95a",
+        "license": "Freeware (aEGiS/Christophe Thibault).",
+        "source_url": "https://web.archive.org/web/20030130104517/http://kjofol.com/"
+      },
+      {
+        "filename": "k-jofol-0.42-skins.zip",
+        "version": "0.42",
+        "variant": "0.42 (pieles)",
+        "year": "1998",
+        "visibility": "clave",
+        "size": "221 KB",
+        "sha256": "7d1b993611dcdd1509920777d9908d4fe6eda1752562c78bbd3d6812f541ee08",
+        "license": "Freeware (aEGiS/Christophe Thibault).",
+        "source_url": "https://web.archive.org/web/20030130104517/http://kjofol.com/"
+      },
+      {
+        "filename": "k-jofol-2000-beta2.exe",
+        "version": "2000 beta 2",
+        "variant": "2000 beta 2",
+        "year": "2000",
+        "visibility": "clave",
+        "size": "1.7 MB",
+        "sha256": "7d1e98662bee17e6f80b1853097a48fe5eb75c4c9ba716b7671e43825259cae1",
+        "license": "Freeware (aEGiS/Christophe Thibault).",
+        "source_url": "https://web.archive.org/web/20030130104517/http://kjofol.com/"
       }
     ],
     "lcd-smartie": [
@@ -1534,6 +1786,58 @@
         "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
         "license": "Mobile Net Switch",
         "source_url": "https://web.archive.org/web/20050101011039/http://www.mobilenetswitch.com/"
+      }
+    ],
+    "mp3box": [
+      {
+        "filename": "mp3box-1.2.0.2.zip",
+        "version": "1.2.0.2",
+        "variant": "1.2.0.2",
+        "year": "1998",
+        "visibility": "clave",
+        "size": "2.1 MB",
+        "sha256": "957d95eb12baca2b67613b088b374bbaf7c23bc87b7a447ef45ce9d8bdaf778d",
+        "license": "Freeware; instalador histórico.",
+        "source_url": "https://web.archive.org/web/20021127105435/http://www.mp3box.com/"
+      }
+    ],
+    "mp3pro-audio-player": [
+      {
+        "filename": "mp3pro-audio-player-1.1.0.exe",
+        "version": "1.1.0",
+        "variant": "1.1.0",
+        "year": "2001",
+        "visibility": "clave",
+        "size": "1.1 MB",
+        "sha256": "903f2c3014c2fc29fd2ad709c063e2df2daa5cd3f87c4045c9b1e418cbc841b3",
+        "license": "Freeware (Thomson/Coding Technologies); formato propietario.",
+        "source_url": "https://web.archive.org/web/20030201211522/http://www.mp3prozone.com/"
+      }
+    ],
+    "mpxplay": [
+      {
+        "filename": "mpxplay-1.0.0.1.zip",
+        "version": "1.0.0.1",
+        "variant": "1.0.0.1",
+        "year": "1998",
+        "visibility": "clave",
+        "size": "225 KB",
+        "sha256": "2e0bef7fd54225a3ca4732545e47d197a674c0183bdc86d97c1cbe19ab81c53b",
+        "license": "Software libre (GPL).",
+        "source_url": "https://web.archive.org/web/20050505161521/http://mpxplay.sourceforge.net/"
+      }
+    ],
+    "musicmatch-jukebox": [
+      {
+        "filename": "musicmatch-jukebox-2.50.005.exe",
+        "version": "2.50.005",
+        "variant": "2.50.005",
+        "year": "1998",
+        "visibility": "clave",
+        "size": "6.3 MB",
+        "sha256": "918055e6effdef3e329dc61451e1806e8fdadf3879d2f77d308d3d1948ba7344",
+        "license": "Freeware (MusicMatch); instalador histórico.",
+        "source_url": "https://web.archive.org/web/20021202104031/http://www.musicmatch.com/"
       }
     ],
     "netbeans": [
@@ -2081,6 +2385,19 @@
         "source_url": "http://web.archive.org/web/20030601132655/http://www.symantec.com/"
       }
     ],
+    "oggds": [
+      {
+        "filename": "oggds-0.9.9.5.exe",
+        "version": "0.9.9.5",
+        "variant": "0.9.9.5",
+        "year": "2002",
+        "visibility": "clave",
+        "size": "465 KB",
+        "sha256": "0482805e84f3b0ef9a64ba78ccbdb0a997c5510e10f9cc43b6db9a5effcaaf19",
+        "license": "Freeware (filtro DirectShow).",
+        "source_url": ""
+      }
+    ],
     "pae": [
       {
         "filename": "pae-1.55.exe",
@@ -2555,6 +2872,19 @@
         "source_url": "https://setiathome.berkeley.edu/"
       }
     ],
+    "singit": [
+      {
+        "filename": "singit-0.6e.zip",
+        "version": "0.6e",
+        "variant": "0.6e",
+        "year": "1998",
+        "visibility": "clave",
+        "size": "57 KB",
+        "sha256": "c676e579ee1ad2e1e3a05071c82bce39413ab28128d058295397e9c7031360cb",
+        "license": "Freeware (IT! Software).",
+        "source_url": "https://web.archive.org/web/19990430042759/http://www.altern.org/analogue"
+      }
+    ],
     "smartripper": [
       {
         "filename": "smartripper-2.41.zip",
@@ -2565,6 +2895,56 @@
         "size": "383 KB",
         "sha256": "73d526e1758dab2f8ca861b9a7615474526dfbce021bdb218702cb6a80564110",
         "license": "Freeware — SmartRipper (sin sitio oficial)",
+        "source_url": ""
+      }
+    ],
+    "sonique": [
+      {
+        "filename": "sonique-1.8.08.exe",
+        "version": "1.8.08",
+        "variant": "1.8.08",
+        "year": "2000",
+        "visibility": "clave",
+        "size": "2.2 MB",
+        "sha256": "e3af9838c904e8c914d726943c92a1df8f262b7f0abbce8ba4c917cad11162ca",
+        "license": "Freeware; instalador histórico.",
+        "source_url": "https://web.archive.org/web/20010405032713/http://www.sonique.com/"
+      }
+    ],
+    "soritong": [
+      {
+        "filename": "soritong-1.0.zip",
+        "version": "1.0",
+        "variant": "1.0",
+        "year": "1999",
+        "visibility": "clave",
+        "size": "1.8 MB",
+        "sha256": "f05df5fe3bfc7041fae0ad841117b5e6086ac07097b7ca530c1c19414f298cb7",
+        "license": "Freeware (Sorinara).",
+        "source_url": "https://web.archive.org/web/20030122035335/http://www.soritong.com/"
+      },
+      {
+        "filename": "soritong-english-1998.exe",
+        "version": "Inglés 1998",
+        "variant": "Instalador inglés (1998)",
+        "year": "1998",
+        "visibility": "clave",
+        "size": "829 KB",
+        "sha256": "39279c3cbd8a21e3a08397a18f132f89de11069899d53c5476149e9ae6f9642e",
+        "license": "Freeware (Sorinara).",
+        "source_url": "https://web.archive.org/web/20030122035335/http://www.soritong.com/"
+      }
+    ],
+    "srt-to-ssa": [
+      {
+        "filename": "srt-to-ssa.zip",
+        "version": "1.0.0.0",
+        "variant": "sin versión",
+        "year": "2001",
+        "visibility": "clave",
+        "size": "329 KB",
+        "sha256": "70f3241d44d8b54e20668414842119d9130b1b341dc35ec936559dcc6987a2cb",
+        "license": "Freeware; portable en español.",
         "source_url": ""
       }
     ],
@@ -2592,6 +2972,19 @@
         "source_url": "http://web.archive.org/web/20040606021116/http://www.fmjsoft.com:80/"
       }
     ],
+    "subadjust": [
+      {
+        "filename": "subadjust-1.56.zip",
+        "version": "1.56",
+        "variant": "1.56",
+        "year": "2004",
+        "visibility": "clave",
+        "size": "251 KB",
+        "sha256": "53292c649b12d7e538b99ee3a545882ad9b70aa5131d6c2a458615eccc338c60",
+        "license": "Freeware; portable.",
+        "source_url": ""
+      }
+    ],
     "subrip": [
       {
         "filename": "subrip-1.17.1.zip",
@@ -2614,6 +3007,30 @@
         "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
         "license": "Open source — SubRip (SourceForge)",
         "source_url": "https://sourceforge.net/projects/subrip/"
+      },
+      {
+        "filename": "subrip-suelto.exe",
+        "version": "sin identificar",
+        "variant": "Ejecutable suelto (versión distinta)",
+        "year": "2003",
+        "visibility": "clave",
+        "size": "698 KB",
+        "sha256": "63d352c2a5ac64a8d0ddaaa009041b1616bc6b0e99b7933648a0d338c70e69b2",
+        "license": "Open source — SubRip (SourceForge)",
+        "source_url": "https://sourceforge.net/projects/subrip/"
+      }
+    ],
+    "subtit-ds": [
+      {
+        "filename": "subtit-ds-1.4.0.0.exe",
+        "version": "1.4.0.0",
+        "variant": "1.4.0.0",
+        "year": "2002",
+        "visibility": "clave",
+        "size": "267 KB",
+        "sha256": "a7e31fd7b5fb1afc305be9287114791e39be0f179742ceafdf27fb52e725e377",
+        "license": "Freeware histórico; instalador.",
+        "source_url": ""
       }
     ],
     "swish-2": [
@@ -2791,6 +3208,19 @@
         "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
         "license": "Shareware — Pegasys Inc.",
         "source_url": "http://web.archive.org/web/20061104150446/http://tmpgenc.pegasys-inc.com/"
+      }
+    ],
+    "tok": [
+      {
+        "filename": "tok-0.0.5.3.zip",
+        "version": "0.0.5.3 alpha",
+        "variant": "0.0.5.3 alpha",
+        "year": "2003",
+        "visibility": "clave",
+        "size": "326 KB",
+        "sha256": "3d217ab62cd1c611bf012cab7b384bb39f10193b2d40d1808ca9643f058a6d87",
+        "license": "Freeware (alpha); portable.",
+        "source_url": "http://www.kvcd.net/"
       }
     ],
     "truecrypt": [
@@ -3016,6 +3446,19 @@
         "source_url": "http://web.archive.org/web/20030601132655/http://www.virtualdub.org:80/"
       }
     ],
+    "vivo-player": [
+      {
+        "filename": "vivo-player.exe",
+        "version": "sin identificar",
+        "variant": "sin identificar",
+        "year": "1999",
+        "visibility": "clave",
+        "size": "1.1 MB",
+        "sha256": "036ea47ce9fb2dd8012d4e4613d41ff378b6ef770f9789bc347eee8ee87ea44b",
+        "license": "Freeware histórico; ejecutable suelto.",
+        "source_url": ""
+      }
+    ],
     "vnc": [
       {
         "filename": "vnc-realvnc.oficial.link",
@@ -3049,6 +3492,76 @@
         "sha256": "f1d0b5f5b1a574dc1c9f68e2605d3cfec6bd008f3a7edd8ae013d2865e43c5af",
         "license": "RealVNC (comercial) y TigerVNC (GPLv2)",
         "source_url": "https://www.realvnc.com/"
+      }
+    ],
+    "wcreator": [
+      {
+        "filename": "wcreator-2.zip",
+        "version": "2",
+        "variant": "2",
+        "year": "2003",
+        "visibility": "clave",
+        "size": "98.4 MB",
+        "sha256": "bcea6ddb5e4aa83c239a020496abb4473d7d93efb42640847730bcbf8ecfb944",
+        "license": "Software comercial histórico; instalador sin clave.",
+        "source_url": ""
+      }
+    ],
+    "winamp": [
+      {
+        "filename": "winamp-2.02.exe",
+        "version": "2.02",
+        "variant": "2.02",
+        "year": "1997",
+        "visibility": "clave",
+        "size": "524 KB",
+        "sha256": "26c8841a4e70cb3561145eddb465f2cf50c2f6db767ba57c3317ae9e69adddda",
+        "license": "Freeware (Nullsoft); instalador histórico.",
+        "source_url": "https://www.winamp.com/"
+      },
+      {
+        "filename": "winamp-2.24.exe",
+        "version": "2.24",
+        "variant": "2.24",
+        "year": "1999",
+        "visibility": "clave",
+        "size": "1.2 MB",
+        "sha256": "8e8d887f3d8f009801f7a083410b83d9aabe3ab482de964ebba9de81f0601a89",
+        "license": "Freeware (Nullsoft); instalador histórico.",
+        "source_url": "https://www.winamp.com/"
+      },
+      {
+        "filename": "winamp-2.5c.exe",
+        "version": "2.5c",
+        "variant": "2.5c",
+        "year": "1999",
+        "visibility": "clave",
+        "size": "1.8 MB",
+        "sha256": "bf1333003ee27572c26d22faee5bca2bb5fcbbd5a77bd5bb638b2e7681b4a702",
+        "license": "Freeware (Nullsoft); instalador histórico.",
+        "source_url": "https://www.winamp.com/"
+      },
+      {
+        "filename": "winamp-3.0.exe",
+        "version": "3.0",
+        "variant": "3.0",
+        "year": "2002",
+        "visibility": "clave",
+        "size": "3.3 MB",
+        "sha256": "c4e1ad9d470b28298f730b96cd3f8c6389572de21353eb3e54ec23d7b11e0196",
+        "license": "Freeware (Nullsoft); instalador histórico.",
+        "source_url": "https://www.winamp.com/"
+      },
+      {
+        "filename": "winamp-5.05.exe",
+        "version": "5.05",
+        "variant": "5.05",
+        "year": "2004",
+        "visibility": "clave",
+        "size": "8.6 MB",
+        "sha256": "25363a74c9b7692fd8971b0961a11d51b3c90a72ae05cf1144a33c32e34138fd",
+        "license": "Freeware (Nullsoft); instalador histórico.",
+        "source_url": "https://www.winamp.com/"
       }
     ],
     "windows-media-player-10": [
@@ -3121,6 +3634,32 @@
         "sha256": "61e9a861fcfb022ee946cb70d224dc3c06eeed3196df3f37c4828cd5691df1ad",
         "license": "Shareware — WinPDFEditor.com (instalador; sin clave)",
         "source_url": "http://web.archive.org/web/20140102204823/http://winpdfeditor.com/"
+      }
+    ],
+    "winsubmux": [
+      {
+        "filename": "winsubmux-0.2.0.2.zip",
+        "version": "0.2.0.2",
+        "variant": "0.2.0.2",
+        "year": "2002",
+        "visibility": "clave",
+        "size": "436 KB",
+        "sha256": "2aa5680284d3cbecd6c6e64f4f9a16701946b901a218f4e6a5a5957bd95913c9",
+        "license": "Freeware; portable.",
+        "source_url": ""
+      }
+    ],
+    "wplay": [
+      {
+        "filename": "wplay-1.70.zip",
+        "version": "1.70",
+        "variant": "1.70",
+        "year": "1999",
+        "visibility": "clave",
+        "size": "478 KB",
+        "sha256": "dcf4f0ea272129155db10f2be4f3193848a59729e1e213de684e64a86397ece3",
+        "license": "Freeware (Thomas Lenart).",
+        "source_url": "https://web.archive.org/web/20010202163400/http://www.xaudio.com/wplay"
       }
     ],
     "ws-ftp": [
@@ -3204,6 +3743,67 @@
         "sha256": "bfb10d998ae9c7879d92dd71988df9d1afe00db8b3c4f1479e84a8645f4e633f",
         "license": "Shareware — Alien Skin",
         "source_url": "http://web.archive.org/web/20000511181255/http://www.alienskin.com:80/"
+      }
+    ],
+    "xmp": [
+      {
+        "filename": "xmp-3.30a.exe",
+        "version": "3.30a",
+        "variant": "3.30a",
+        "year": "1998",
+        "visibility": "clave",
+        "size": "1.5 MB",
+        "sha256": "73b13879d941689a8c90cf6bd15020243a48be33ace44d7b93fbc207a646b576",
+        "license": "Software libre (proyecto XMP).",
+        "source_url": "https://web.archive.org/web/20030126021302/http://xmp.sourceforge.net/"
+      }
+    ],
+    "yamaha-soundvq": [
+      {
+        "filename": "yamaha-soundvq-2.50.exe",
+        "version": "2.50",
+        "variant": "2.50",
+        "year": "1997",
+        "visibility": "clave",
+        "size": "1.4 MB",
+        "sha256": "c65fcec58d51a546c24f2778c9f167778bbd2683992bde74774c38e31e6b15c7",
+        "license": "Freeware (Yamaha); reproductor y plug-in, sin codificador.",
+        "source_url": "https://web.archive.org/web/20011211125041/http://www.yamaha-xg.com/soundvq/index.html"
+      },
+      {
+        "filename": "yamaha-soundvq-2.51.exe",
+        "version": "2.51",
+        "variant": "2.51",
+        "year": "1998",
+        "visibility": "clave",
+        "size": "1.4 MB",
+        "sha256": "a1a7cc505e9b50160f16636f365b28bd89c98a53db54a94ac7654245962fd7be",
+        "license": "Freeware (Yamaha); reproductor y plug-in, sin codificador.",
+        "source_url": "https://web.archive.org/web/20011211125041/http://www.yamaha-xg.com/soundvq/index.html"
+      },
+      {
+        "filename": "yamaha-soundvq-2.52.exe",
+        "version": "2.52",
+        "variant": "2.52",
+        "year": "1998",
+        "visibility": "clave",
+        "size": "1.4 MB",
+        "sha256": "c6d92a119d9d971a487dde30492532f3487a588ddc9470cc7f5955c2dd7e3140",
+        "license": "Freeware (Yamaha); reproductor y plug-in, sin codificador.",
+        "source_url": "https://web.archive.org/web/20011211125041/http://www.yamaha-xg.com/soundvq/index.html"
+      }
+    ],
+    "yamp": [
+      {
+        "filename": "yamp-3.0.zip",
+        "version": "3.0",
+        "variant": "3.0",
+        "year": "1997",
+        "visibility": "clave",
+        "size": "1.1 MB",
+        "sha256": "873740f86738e00362a5497f3daa6455f268c86502554f2b8c46b2a98ec57d31",
+        "license": "Freeware (André Karwath).",
+        "source_url": "https://web.archive.org/web/20021129130159/http://www.yamp.com/"
       }
     ],
     "zoom-player": [

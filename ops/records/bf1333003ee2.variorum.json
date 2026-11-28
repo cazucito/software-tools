@@ -1,0 +1,28 @@
+{
+  "variorum": "0.1",
+  "id": "urn:variorum:sha256:bf1333003ee27572c26d22faee5bca2bb5fcbbd5a77bd5bb638b2e7681b4a702",
+  "artifact": {
+    "digest": "sha256:bf1333003ee27572c26d22faee5bca2bb5fcbbd5a77bd5bb638b2e7681b4a702",
+    "size": 1863680,
+    "mediaType": "application/x-msdownload",
+    "name": "winamp-2.5c.exe"
+  },
+  "scheme": {
+    "name": "custom",
+    "version": "2.5c"
+  },
+  "created": "2026-11-28T14:03:31-06:00",
+  "producer": {
+    "name": "software-tools",
+    "kind": "software",
+    "software": {
+      "name": "ops/tools/variorum_record.py",
+      "version": "1.0.0"
+    }
+  },
+  "extensions": {
+    "variorum:conformance": [
+      "core"
+    ]
+  }
+}

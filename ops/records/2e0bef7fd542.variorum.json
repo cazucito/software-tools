@@ -1,0 +1,28 @@
+{
+  "variorum": "0.1",
+  "id": "urn:variorum:sha256:2e0bef7fd54225a3ca4732545e47d197a674c0183bdc86d97c1cbe19ab81c53b",
+  "artifact": {
+    "digest": "sha256:2e0bef7fd54225a3ca4732545e47d197a674c0183bdc86d97c1cbe19ab81c53b",
+    "size": 230543,
+    "mediaType": "application/zip",
+    "name": "mpxplay-1.0.0.1.zip"
+  },
+  "scheme": {
+    "name": "custom",
+    "version": "1.0.0.1"
+  },
+  "created": "2026-11-28T14:03:32-06:00",
+  "producer": {
+    "name": "software-tools",
+    "kind": "software",
+    "software": {
+      "name": "ops/tools/variorum_record.py",
+      "version": "1.0.0"
+    }
+  },
+  "extensions": {
+    "variorum:conformance": [
+      "core"
+    ]
+  }
+}

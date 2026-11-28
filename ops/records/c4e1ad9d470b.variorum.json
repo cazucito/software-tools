@@ -1,0 +1,28 @@
+{
+  "variorum": "0.1",
+  "id": "urn:variorum:sha256:c4e1ad9d470b28298f730b96cd3f8c6389572de21353eb3e54ec23d7b11e0196",
+  "artifact": {
+    "digest": "sha256:c4e1ad9d470b28298f730b96cd3f8c6389572de21353eb3e54ec23d7b11e0196",
+    "size": 3468800,
+    "mediaType": "application/x-msdownload",
+    "name": "winamp-3.0.exe"
+  },
+  "scheme": {
+    "name": "custom",
+    "version": "3.0"
+  },
+  "created": "2026-11-28T14:03:31-06:00",
+  "producer": {
+    "name": "software-tools",
+    "kind": "software",
+    "software": {
+      "name": "ops/tools/variorum_record.py",
+      "version": "1.0.0"
+    }
+  },
+  "extensions": {
+    "variorum:conformance": [
+      "core"
+    ]
+  }
+}

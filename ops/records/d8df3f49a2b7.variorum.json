@@ -1,0 +1,28 @@
+{
+  "variorum": "0.1",
+  "id": "urn:variorum:sha256:d8df3f49a2b7a6c29addd860d58d6d4bd2def142c42f28f73ab6f1c357bb53ba",
+  "artifact": {
+    "digest": "sha256:d8df3f49a2b7a6c29addd860d58d6d4bd2def142c42f28f73ab6f1c357bb53ba",
+    "size": 674161,
+    "mediaType": "application/zip",
+    "name": "jlgui-1.0.zip"
+  },
+  "scheme": {
+    "name": "custom",
+    "version": "1.0"
+  },
+  "created": "2026-11-28T14:03:32-06:00",
+  "producer": {
+    "name": "software-tools",
+    "kind": "software",
+    "software": {
+      "name": "ops/tools/variorum_record.py",
+      "version": "1.0.0"
+    }
+  },
+  "extensions": {
+    "variorum:conformance": [
+      "core"
+    ]
+  }
+}

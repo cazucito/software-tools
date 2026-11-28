@@ -1,0 +1,28 @@
+{
+  "variorum": "0.1",
+  "id": "urn:variorum:sha256:39279c3cbd8a21e3a08397a18f132f89de11069899d53c5476149e9ae6f9642e",
+  "artifact": {
+    "digest": "sha256:39279c3cbd8a21e3a08397a18f132f89de11069899d53c5476149e9ae6f9642e",
+    "size": 848896,
+    "mediaType": "application/x-msdownload",
+    "name": "soritong-english-1998.exe"
+  },
+  "scheme": {
+    "name": "custom",
+    "version": "Inglés 1998"
+  },
+  "created": "2026-11-28T14:03:32-06:00",
+  "producer": {
+    "name": "software-tools",
+    "kind": "software",
+    "software": {
+      "name": "ops/tools/variorum_record.py",
+      "version": "1.0.0"
+    }
+  },
+  "extensions": {
+    "variorum:conformance": [
+      "core"
+    ]
+  }
+}

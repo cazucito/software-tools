@@ -1,0 +1,28 @@
+{
+  "variorum": "0.1",
+  "id": "urn:variorum:sha256:918055e6effdef3e329dc61451e1806e8fdadf3879d2f77d308d3d1948ba7344",
+  "artifact": {
+    "digest": "sha256:918055e6effdef3e329dc61451e1806e8fdadf3879d2f77d308d3d1948ba7344",
+    "size": 6654976,
+    "mediaType": "application/x-msdownload",
+    "name": "musicmatch-jukebox-2.50.005.exe"
+  },
+  "scheme": {
+    "name": "custom",
+    "version": "2.50.005"
+  },
+  "created": "2026-11-28T14:03:32-06:00",
+  "producer": {
+    "name": "software-tools",
+    "kind": "software",
+    "software": {
+      "name": "ops/tools/variorum_record.py",
+      "version": "1.0.0"
+    }
+  },
+  "extensions": {
+    "variorum:conformance": [
+      "core"
+    ]
+  }
+}
