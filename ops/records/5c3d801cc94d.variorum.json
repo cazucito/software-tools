@@ -1,0 +1,28 @@
+{
+  "variorum": "0.1",
+  "id": "urn:variorum:sha256:5c3d801cc94dfb89371ec78f3eaa1ba0c0705cc10c4bf37cead159a7f85a8ea5",
+  "artifact": {
+    "digest": "sha256:5c3d801cc94dfb89371ec78f3eaa1ba0c0705cc10c4bf37cead159a7f85a8ea5",
+    "size": 359661568,
+    "mediaType": "application/octet-stream",
+    "name": "V46138-01.iso"
+  },
+  "scheme": {
+    "name": "custom",
+    "version": "Oracle Linux 7.0"
+  },
+  "created": "2026-12-06T12:12:18-06:00",
+  "producer": {
+    "name": "software-tools",
+    "kind": "software",
+    "software": {
+      "name": "ops/tools/variorum_record.py",
+      "version": "1.0.0"
+    }
+  },
+  "extensions": {
+    "variorum:conformance": [
+      "core"
+    ]
+  }
+}

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T10:05:55",
+  "generated_at": "2026-12-06T12:21:03",
   "base_url": "https://software-tools.pcabrera.com",
   "tools": {
     "aare-converter": [
@@ -12,6 +12,19 @@
         "size": "2.9 MB",
         "sha256": "f1f1870fe7c10dd34eeabcb534d4de7ce73c328ebade4e37b53e823da51fef13",
         "license": "Software comercial histórico; instalador.",
+        "source_url": ""
+      }
+    ],
+    "abagui-builder": [
+      {
+        "filename": "abaguibuilder-1.8.1.exe",
+        "version": "ABA GUI Builder 1.8.1",
+        "variant": "Windows x86",
+        "year": "2005",
+        "visibility": "clave",
+        "size": "7.9 MB",
+        "sha256": "84e7e33837f4c379177d1a5924297c329386ba669dde62342e4f22744a167e6c",
+        "license": "Abacus Research AG: propietario; distribución de evaluación. Archivo personal.",
         "source_url": ""
       }
     ],
@@ -73,6 +86,19 @@
         "size": "31 KB",
         "sha256": "0d5a5ddbe3a40780743eac50bbbdb59ea75abaa2a6af264c53fde3beecd5e9bd",
         "license": "Freeware — Rob Warner",
+        "source_url": ""
+      }
+    ],
+    "atom": [
+      {
+        "filename": "AtomSetup-x64.exe",
+        "version": "1.29.0",
+        "variant": "Windows x64",
+        "year": "2018",
+        "visibility": "clave",
+        "size": "136.7 MB",
+        "sha256": "32ae3dee6c79eda7130fb653cd98ea6443042a7d7355622d5bc0f78441111d1b",
+        "license": "GitHub: MIT. Archivo personal.",
         "source_url": ""
       }
     ],
@@ -312,6 +338,32 @@
         "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
         "license": "Shareware — Scooter Software",
         "source_url": "http://web.archive.org/web/20210531190258/https://scootersoftware.com/"
+      }
+    ],
+    "bluej": [
+      {
+        "filename": "bluej-310.msi",
+        "version": "BlueJ 3.1.0",
+        "variant": "Windows (MSI)",
+        "year": "2010",
+        "visibility": "clave",
+        "size": "7.5 MB",
+        "sha256": "19f4fbff0f5e6a4d39a99f42a212b06c49fbcf23a1cbaac47a54bb140be61fa6",
+        "license": "BlueJ: GPL con Classpath Exception. Archivo personal.",
+        "source_url": ""
+      }
+    ],
+    "bluetooth-suite": [
+      {
+        "filename": "bluetooth-suite-8.0.1.316-x64.exe",
+        "version": "Bluetooth Suite 8.0.1.316",
+        "variant": "Windows x64 (Windows 8/8.1)",
+        "year": "2013",
+        "visibility": "clave",
+        "size": "94.8 MB",
+        "sha256": "2b76fd8019175eff2684050607f39001ea3e9c6b8bcf43e669d971d86a1070d5",
+        "license": "IVT Corporation: propietario; paquete OEM de la época. Archivo personal.",
+        "source_url": ""
       }
     ],
     "brainwave-generator": [
@@ -964,6 +1016,30 @@
         "source_url": ""
       }
     ],
+    "eclipse": [
+      {
+        "filename": "eclipse-inst-jre-win64.exe",
+        "version": "Installer 2021-06",
+        "variant": "Windows x64 (instalador)",
+        "year": "2021",
+        "visibility": "clave",
+        "size": "110.8 MB",
+        "sha256": "610dae235b28f9f1eed6b77d287d128992a76831279376ff8a1c4665d9f16e79",
+        "license": "Eclipse Foundation: EPL. Archivo personal.",
+        "source_url": ""
+      },
+      {
+        "filename": "eclipse-jee-galileo-win32.zip",
+        "version": "Galileo 3.5 (JEE)",
+        "variant": "Windows x86 (ZIP)",
+        "year": "2009",
+        "visibility": "clave",
+        "size": "189.3 MB",
+        "sha256": "83696b771f508a172600560641c67a5400bc3ec8c86868df4288096187f65d76",
+        "license": "Eclipse Foundation: EPL. Archivo personal.",
+        "source_url": ""
+      }
+    ],
     "emule": [
       {
         "filename": "emule-0.44b.exe",
@@ -1056,6 +1132,19 @@
         "source_url": "https://sourceforge.net/projects/enchantedkeyfinder/"
       }
     ],
+    "enterprise-architect": [
+      {
+        "filename": "easetup-6.1.791.exe",
+        "version": "Enterprise Architect 6.1.791",
+        "variant": "Windows x86 (trial 30 días)",
+        "year": "2006",
+        "visibility": "clave",
+        "size": "25.2 MB",
+        "sha256": "2aabba19cf3e240a2c5d61c81366132a894dda8372fdf413282f2ddd8baee91b",
+        "license": "Sparx Systems: propietario; instalador de evaluación de 30 días. Archivo personal.",
+        "source_url": ""
+      }
+    ],
     "extensis-plugins": [
       {
         "filename": "extensis-plugins-sitio.oficial.link",
@@ -1128,6 +1217,19 @@
         "source_url": "http://web.archive.org/web/20010515202914/http://flaskmpeg.sourceforge.net:80/"
       }
     ],
+    "forte-for-java": [
+      {
+        "filename": "ffj_ce_win32.exe",
+        "version": "Forte for Java Community Edition",
+        "variant": "Windows x86",
+        "year": "2000",
+        "visibility": "clave",
+        "size": "40.0 MB",
+        "sha256": "efbef47aa77eac7852a2f807859c2742e6d128e65bee957c5431a5644d5a320c",
+        "license": "Sun Microsystems: propietario, distribución gratuita de la época. Archivo personal.",
+        "source_url": ""
+      }
+    ],
     "fractmus": [
       {
         "filename": "fractmus-2000.exe",
@@ -1150,6 +1252,19 @@
         "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
         "license": "Gustavo Díaz-Jerez",
         "source_url": "https://fractmus.com/"
+      }
+    ],
+    "fujaba": [
+      {
+        "filename": "fujaba-toolsuite-4.3.1-tree.zip",
+        "version": "Fujaba Tool Suite 4.3.1",
+        "variant": "Árbol completo (instalador, plugins, docs, ejemplo)",
+        "year": "2005",
+        "visibility": "clave",
+        "size": "26.2 MB",
+        "sha256": "47dba190bef0d5ccca7c3d7b93a743a02dbb21d65559c3910a2d34dcc42da35b",
+        "license": "Universidad de Paderborn: distribución académica gratuita. Archivo personal.",
+        "source_url": ""
       }
     ],
     "funplayer": [
@@ -1509,6 +1624,19 @@
         "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
         "license": "I-ON Corp.",
         "source_url": "http://web.archive.org/web/20030124013645/http://www.i-on.net:80/"
+      }
+    ],
+    "jakarta-struts": [
+      {
+        "filename": "jakarta-struts-1.1.zip",
+        "version": "Jakarta Struts 1.1",
+        "variant": "Distribución completa (ZIP)",
+        "year": "2003",
+        "visibility": "clave",
+        "size": "16.0 MB",
+        "sha256": "8bfc38181d6c3c4d41f382bd9a972818706f718a4258bfcc2fa1ca6333fe0861",
+        "license": "Apache Software Foundation: Apache License. Archivo personal.",
+        "source_url": ""
       }
     ],
     "java-ee": [
@@ -2441,6 +2569,30 @@
         "source_url": ""
       }
     ],
+    "jcreator": [
+      {
+        "filename": "JCreator-3.10-setup.exe",
+        "version": "JCreator Pro 3.10",
+        "variant": "Windows x86",
+        "year": "2003",
+        "visibility": "clave",
+        "size": "3.5 MB",
+        "sha256": "e14aab7c0f007d72a8fe3de58cdff0979a01777e3c4c64e933e61a5b1b89e51f",
+        "license": "Xinox Software: propietario, edición Pro de la época. Archivo personal.",
+        "source_url": ""
+      },
+      {
+        "filename": "jcreator-pro-2.5.zip",
+        "version": "JCreator Pro 2.5",
+        "variant": "Windows x86 (zip limpio, sin KEY.exe)",
+        "year": "2001",
+        "visibility": "clave",
+        "size": "2.0 MB",
+        "sha256": "9edb20f8cc51304f1a767e37d7acc5e22cdc542e5d9bf59beabd9f3210ee1047",
+        "license": "Xinox Software: propietario. Copia limpia sin el ejecutable de clave ni el DIZ del release.",
+        "source_url": ""
+      }
+    ],
     "jd-gui": [
       {
         "filename": "jd-gui-1.6.6.exe",
@@ -2463,6 +2615,30 @@
         "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
         "license": "Open source — Emmanuel Dupuy",
         "source_url": "http://web.archive.org/web/20190304053352/http://jd.benow.ca/"
+      }
+    ],
+    "jdeveloper": [
+      {
+        "filename": "jdev_suite_122130_linux64-2.zip",
+        "version": "Oracle JDeveloper 12.2.1.3",
+        "variant": "Linux x64 (.zip)",
+        "year": "2017",
+        "visibility": "clave",
+        "size": "412.1 MB",
+        "sha256": "194db8c0817313ccb6541f2e1982e072248fd087943fbe7f4f9ec03af5ab1fa3",
+        "license": "Oracle: propietario, licencia OTN de desarrollo gratuito. Archivo personal.",
+        "source_url": ""
+      },
+      {
+        "filename": "jdev_suite_122130_linux64.bin",
+        "version": "Oracle JDeveloper 12.2.1.3",
+        "variant": "Linux x64 (instalador .bin)",
+        "year": "2017",
+        "visibility": "clave",
+        "size": "1950.7 MB",
+        "sha256": "1d1a1f96153e8d5b7c2d60224674de43691b5ccfa6314db6f97a00b77d09dd4f",
+        "license": "Oracle: propietario, licencia OTN de desarrollo gratuito. Archivo personal.",
+        "source_url": ""
       }
     ],
     "jet-audio": [
@@ -2596,6 +2772,30 @@
         "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
         "license": "Mihal Soft",
         "source_url": "https://www.softpedia.com/get/Multimedia/Audio/Audio-Editors-Recorders/LP-Ripper.shtml"
+      }
+    ],
+    "magicdraw": [
+      {
+        "filename": "MD_UML_155_CE_no_install.zip",
+        "version": "MagicDraw 15.5 CE",
+        "variant": "Distribución sin instalador (zip)",
+        "year": "2007",
+        "visibility": "clave",
+        "size": "97.8 MB",
+        "sha256": "6515421f1f633891cfad42b65fc44cd2e070e2d8c77ecd8e0978e88a5bc5539e",
+        "license": "No Magic: propietario; Community Edition gratuita. Archivo personal.",
+        "source_url": ""
+      },
+      {
+        "filename": "MD_UML_155_CE_win.exe",
+        "version": "MagicDraw 15.5 CE",
+        "variant": "Windows x86",
+        "year": "2007",
+        "visibility": "clave",
+        "size": "134.1 MB",
+        "sha256": "c121ae61d00376e7d4eba2999eb3482c839435c0c9aaf70f7885def1afe294cf",
+        "license": "No Magic: propietario; Community Edition gratuita de la época. Archivo personal.",
+        "source_url": ""
       }
     ],
     "mainconcept-mpeg-encoder": [
@@ -3315,6 +3515,43 @@
         "source_url": "http://web.archive.org/web/20030601132655/http://www.symantec.com/"
       }
     ],
+    "nvu": [
+      {
+        "filename": "nvu-1.0-win32-installer-full.exe",
+        "version": "Nvu 1.0",
+        "variant": "Windows x86 (instalador completo)",
+        "year": "2005",
+        "visibility": "clave",
+        "size": "6.6 MB",
+        "sha256": "110b1029d69fd32af4bf0d230603cb97e44f0c0409ee953a16c70dc5dbef5cb0",
+        "license": "Linspire/Mozilla: software libre (MPL/GPL/LGPL). Archivo personal.",
+        "source_url": ""
+      }
+    ],
+    "oepe": [
+      {
+        "filename": "oepe-12.1.2.3-kepler-distro-win32-x86_64.zip",
+        "version": "OEPE 12.1.2.3",
+        "variant": "Windows x64 (Eclipse Kepler)",
+        "year": "2014",
+        "visibility": "clave",
+        "size": "463.0 MB",
+        "sha256": "bbc3f0fe58bb02295a8674b9a7d7d3247e89302db7d809c17ad1294296948139",
+        "license": "Oracle: propietario, distribución gratuita para desarrollo. Archivo personal.",
+        "source_url": ""
+      },
+      {
+        "filename": "oepe-12.2.1.8-oxygen-distro-linux-gtk-x86_64.zip",
+        "version": "OEPE 12.2.1.8",
+        "variant": "Linux GTK x64 (Eclipse Oxygen)",
+        "year": "2016",
+        "visibility": "clave",
+        "size": "1245.7 MB",
+        "sha256": "cc3b8663e934955afdeff5911b5239c801425982ecd40da856b17478d771c9ec",
+        "license": "Oracle: propietario, distribución gratuita para desarrollo. Archivo personal.",
+        "source_url": ""
+      }
+    ],
     "oggds": [
       {
         "filename": "oggds-0.9.9.5.exe",
@@ -3325,6 +3562,30 @@
         "size": "465 KB",
         "sha256": "0482805e84f3b0ef9a64ba78ccbdb0a997c5510e10f9cc43b6db9a5effcaaf19",
         "license": "Freeware (filtro DirectShow).",
+        "source_url": ""
+      }
+    ],
+    "oracle-linux": [
+      {
+        "filename": "V46135-01.iso",
+        "version": "Oracle Linux 7.0 Server",
+        "variant": "x86_64 (ISO de instalación)",
+        "year": "2014",
+        "visibility": "clave",
+        "size": "3979.0 MB",
+        "sha256": "14107114f3eece76d16e5ec3fee5f524b09f9829b0ac38474ee676ddd4d2b9c2",
+        "license": "Oracle Linux: software libre (GPL y licencias de cada paquete); distribución gratuita.",
+        "source_url": ""
+      },
+      {
+        "filename": "V46138-01.iso",
+        "version": "Oracle Linux 7.0",
+        "variant": "x86_64 (ISO de instalación reducida)",
+        "year": "2014",
+        "visibility": "clave",
+        "size": "343.0 MB",
+        "sha256": "5c3d801cc94dfb89371ec78f3eaa1ba0c0705cc10c4bf37cead159a7f85a8ea5",
+        "license": "Oracle Linux: software libre; distribución gratuita.",
         "source_url": ""
       }
     ],
@@ -3608,6 +3869,19 @@
         "source_url": ""
       }
     ],
+    "poseidon": [
+      {
+        "filename": "PoseidonCE_2_5_0_Installer.exe",
+        "version": "Poseidon for UML 2.5 CE",
+        "variant": "Windows x86",
+        "year": "2004",
+        "visibility": "clave",
+        "size": "27.0 MB",
+        "sha256": "a25ab8f289a5b0e786bcb46305ed872bc751d957d2eb65ea76841e6ab4b83251",
+        "license": "Gentleware: propietario; Community Edition gratuita. Archivo personal.",
+        "source_url": ""
+      }
+    ],
     "post-it-software-notes": [
       {
         "filename": "post-it-software-notes-3-lite.exe",
@@ -3754,6 +4028,43 @@
         "source_url": "https://www.ccleaner.com/recuva"
       }
     ],
+    "savvion-process-modeler": [
+      {
+        "filename": "savvion-process-modeler-2003.zip",
+        "version": "Savvion Process Modeler",
+        "variant": "Windows (ZIP con modelador e introducción)",
+        "year": "2003",
+        "visibility": "clave",
+        "size": "43.7 MB",
+        "sha256": "d6e3b8018c8e5f378f0fff7561fbea56f11acbe562bd0afb06f84697ac3ce137",
+        "license": "Savvion/Progress: propietario. Archivo personal.",
+        "source_url": ""
+      }
+    ],
+    "scene-builder": [
+      {
+        "filename": "javafx_scenebuilder-1_1-windows.msi",
+        "version": "Scene Builder 1.1",
+        "variant": "Windows (MSI)",
+        "year": "2013",
+        "visibility": "clave",
+        "size": "51.1 MB",
+        "sha256": "106b1b51bfc975bf9c23311de12a98bca2a0798b2f5e0961aff4b742666bcf24",
+        "license": "Oracle: propietario, distribución gratuita de la época. Archivo personal.",
+        "source_url": ""
+      },
+      {
+        "filename": "javafx_scenebuilder-2_0-windows.msi",
+        "version": "Scene Builder 2.0",
+        "variant": "Windows (MSI)",
+        "year": "2014",
+        "visibility": "clave",
+        "size": "56.1 MB",
+        "sha256": "f258438a3b5bfe5d0c596ee0c1c7b22fd70aeb734a575f9cadae453ee9864f37",
+        "license": "Oracle: propietario, distribución gratuita de la época. Archivo personal.",
+        "source_url": ""
+      }
+    ],
     "scrivener": [
       {
         "filename": "scrivener-1.6.1.exe",
@@ -3828,6 +4139,19 @@
         "source_url": ""
       }
     ],
+    "soapui": [
+      {
+        "filename": "SoapUI-x64-5.4.0.sh",
+        "version": "SoapUI 5.4.0",
+        "variant": "Linux x64",
+        "year": "2017",
+        "visibility": "clave",
+        "size": "141.5 MB",
+        "sha256": "c983203901506408177b58318363afc4270cf133fab6406674d781c58fb5397e",
+        "license": "SmartBear/Eviware: licencia LGPL de la edición open source. Archivo personal.",
+        "source_url": ""
+      }
+    ],
     "sonique": [
       {
         "filename": "sonique-1.8.08.exe",
@@ -3863,6 +4187,19 @@
         "sha256": "39279c3cbd8a21e3a08397a18f132f89de11069899d53c5476149e9ae6f9642e",
         "license": "Freeware (Sorinara).",
         "source_url": "https://web.archive.org/web/20030122035335/http://www.soritong.com/"
+      }
+    ],
+    "spring-tool-suite": [
+      {
+        "filename": "spring-tool-suite-3.9.11.RELEASE-e4.12.0-win32-x86_64.zip",
+        "version": "Spring Tool Suite 3.9.11",
+        "variant": "Windows x64 (Eclipse 4.12)",
+        "year": "2019",
+        "visibility": "clave",
+        "size": "408.7 MB",
+        "sha256": "d4d0f3d30ac8fe715c1b4889080f218547755c2618ac4e5e17f090dbb943aa11",
+        "license": "Spring/Pivotal: EPL. Archivo personal.",
+        "source_url": ""
       }
     ],
     "srt-to-ssa": [
@@ -3960,6 +4297,32 @@
         "size": "267 KB",
         "sha256": "a7e31fd7b5fb1afc305be9287114791e39be0f179742ceafdf27fb52e725e377",
         "license": "Freeware histórico; instalador.",
+        "source_url": ""
+      }
+    ],
+    "sun-java-studio-creator": [
+      {
+        "filename": "creator-2_1-windows-ml.exe",
+        "version": "Sun Java Studio Creator 2 Update 1",
+        "variant": "Windows x86 (multilenguaje)",
+        "year": "2006",
+        "visibility": "clave",
+        "size": "254.1 MB",
+        "sha256": "085f1efe96b4e2307fe10f92259d53c50f2552a4523e2c295c85065bc8755268",
+        "license": "Sun Microsystems: propietario, distribución gratuita de la época. Archivo personal.",
+        "source_url": ""
+      }
+    ],
+    "sun-one-studio": [
+      {
+        "filename": "s1s5u1se-win-en.exe",
+        "version": "Sun ONE Studio 5 Update 1 (SE)",
+        "variant": "Windows x86 (inglés)",
+        "year": "2003",
+        "visibility": "clave",
+        "size": "190.2 MB",
+        "sha256": "9da50d557180cc074ff80389b70cf68b6964c603047c71c7b0f63d0712067949",
+        "license": "Sun Microsystems: propietario, distribución gratuita de la época. Archivo personal.",
         "source_url": ""
       }
     ],
@@ -4138,6 +4501,19 @@
         "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
         "license": "Shareware — Pegasys Inc.",
         "source_url": "http://web.archive.org/web/20061104150446/http://tmpgenc.pegasys-inc.com/"
+      }
+    ],
+    "together-architect": [
+      {
+        "filename": "tga_setup.exe",
+        "version": "Borland Together Architect 1.0",
+        "variant": "Windows x86",
+        "year": "2002",
+        "visibility": "clave",
+        "size": "135.9 MB",
+        "sha256": "20e071db026f8d173e198ff9640fef80ed6ed08f3840dd5c20547dfa50fed092",
+        "license": "Borland: propietario. Archivo personal; el keygen del lote queda en cuarentena.",
+        "source_url": ""
       }
     ],
     "tok": [
@@ -4374,6 +4750,32 @@
         "sha256": "208b69c86b037939c99a17ac6c62f62e581c817c9b91ab3cd10fd22a6f1b090b",
         "license": "Open source (GPL) — Avery Lee",
         "source_url": "http://web.archive.org/web/20030601132655/http://www.virtualdub.org:80/"
+      }
+    ],
+    "visual-paradigm": [
+      {
+        "filename": "vpumlse_20040705.exe",
+        "version": "Visual Paradigm for UML SE 2004",
+        "variant": "Windows x86",
+        "year": "2004",
+        "visibility": "clave",
+        "size": "77.0 MB",
+        "sha256": "4324ec5ba9b6e8c177c67d9323aebe89256eabeccfcf8bbad936e9d196e43c0b",
+        "license": "Visual Paradigm: propietario; Standard Edition gratuita de la época. Archivo personal.",
+        "source_url": ""
+      }
+    ],
+    "visual-studio": [
+      {
+        "filename": "VS2012_ULT_esn.iso",
+        "version": "2012 Ultimate (esn)",
+        "variant": "Imagen ISO (español)",
+        "year": "2012",
+        "visibility": "clave",
+        "size": "1570.8 MB",
+        "sha256": "38f20269efc75e8d0cb8f49618f8c0d8e40260cbe869eae6a85a79378f37bc68",
+        "license": "Microsoft: propietario; imagen original de MSDN/Imagine. Colección privada.",
+        "source_url": ""
       }
     ],
     "vivo-player": [

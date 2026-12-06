@@ -1,0 +1,28 @@
+{
+  "variorum": "0.1",
+  "id": "urn:variorum:sha256:c983203901506408177b58318363afc4270cf133fab6406674d781c58fb5397e",
+  "artifact": {
+    "digest": "sha256:c983203901506408177b58318363afc4270cf133fab6406674d781c58fb5397e",
+    "size": 148354437,
+    "mediaType": "application/octet-stream",
+    "name": "SoapUI-x64-5.4.0.sh"
+  },
+  "scheme": {
+    "name": "custom",
+    "version": "SoapUI 5.4.0"
+  },
+  "created": "2026-12-06T12:04:30-06:00",
+  "producer": {
+    "name": "software-tools",
+    "kind": "software",
+    "software": {
+      "name": "ops/tools/variorum_record.py",
+      "version": "1.0.0"
+    }
+  },
+  "extensions": {
+    "variorum:conformance": [
+      "core"
+    ]
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "variorum": "0.1",
+  "id": "urn:variorum:sha256:085f1efe96b4e2307fe10f92259d53c50f2552a4523e2c295c85065bc8755268",
+  "artifact": {
+    "digest": "sha256:085f1efe96b4e2307fe10f92259d53c50f2552a4523e2c295c85065bc8755268",
+    "size": 266420944,
+    "mediaType": "application/x-msdownload",
+    "name": "creator-2_1-windows-ml.exe"
+  },
+  "scheme": {
+    "name": "custom",
+    "version": "Sun Java Studio Creator 2 Update 1"
+  },
+  "created": "2026-12-06T11:59:19-06:00",
+  "producer": {
+    "name": "software-tools",
+    "kind": "software",
+    "software": {
+      "name": "ops/tools/variorum_record.py",
+      "version": "1.0.0"
+    }
+  },
+  "extensions": {
+    "variorum:conformance": [
+      "core"
+    ]
+  }
+}

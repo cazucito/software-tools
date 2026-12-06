@@ -56,9 +56,9 @@
       {"slug": "utilidades-de-video", "label": "Utilidades de vídeo",
        "tools": ["virtualdub", "avisynth", "graphedit", "oggds"]},
       {"slug": "diseno-grafico", "label": "Diseño gráfico", "tools": ["coreldraw-graphics-suite-x8", "adobe-photoshop-cs", "adobe-imagestyler", "paint-shop-pro-7", "picaview"]},
-      {"slug": "diseno-web", "label": "Diseño web", "tools": ["xara-webstyle"]},
+      {"slug": "diseno-web", "label": "Diseño web", "tools": ["xara-webstyle", "nvu"]},
       {"slug": "animacion-web", "label": "Animación web", "tools": ["swish-2"]},
-      {"slug": "java", "label": "Java", "tools": ["jd-gui"]},
+      {"slug": "java", "label": "Java", "tools": ["jd-gui", "jakarta-struts"]},
       {"slug": "mensajeria", "label": "Mensajería", "tools": ["mirc"]},
       {"slug": "lectores", "label": "Lectores", "tools": ["cdisplay", "playtext"]},
       {"slug": "presentaciones", "label": "Presentaciones", "tools": ["pictures-to-exe"]},
@@ -73,14 +73,22 @@
       {"slug": "educacion", "label": "Educación", "tools": ["mecanox", "personal-ear-trainer"]},
       {"slug": "hardware-modding", "label": "Hardware y modding", "tools": ["lcd-smartie"]},
       {"slug": "chatbots", "label": "Chatbots", "tools": ["ultra-hal"]},
-      {"slug": "documentacion", "label": "Documentación", "tools": ["helpy"]}
+      {"slug": "documentacion", "label": "Documentación", "tools": ["helpy"]},
+      {"slug": "modelado-uml", "label": "Modelado UML",
+       "tools": ["magicdraw", "enterprise-architect", "together-architect", "fujaba", "poseidon", "visual-paradigm"]},
+      {"slug": "pruebas-de-software", "label": "Pruebas de software", "tools": ["soapui"]},
+      {"slug": "procesos", "label": "Procesos (BPM)", "tools": ["savvion-process-modeler"]},
+      {"slug": "controladores", "label": "Controladores", "tools": ["bluetooth-suite"]},
+      {"slug": "interfaces-graficas", "label": "Interfaces gráficas", "tools": ["scene-builder", "abagui-builder"]}
     ],
     "editor": [
       {"slug": "ides", "label": "IDEs",
        "tools": ["eclipse", "gel", "intellij-idea", "netbeans", "visual-studio"]},
       {"slug": "editores-de-codigo", "label": "Editores de código",
        "tools": ["atom", "sublime-text", "visual-studio-code"]},
-      {"slug": "escritura-cientifica", "label": "Escritura científica", "tools": ["chi-writer", "latex"]}
+      {"slug": "escritura-cientifica", "label": "Escritura científica", "tools": ["chi-writer", "latex"]},
+      {"slug": "ides-java", "label": "IDEs Java",
+       "tools": ["bluej", "jcreator", "jdeveloper", "sun-one-studio", "forte-for-java", "sun-java-studio-creator", "oepe", "spring-tool-suite"]}
     ],
     "lenguaje": [
       {"slug": "borland", "label": "Borland",

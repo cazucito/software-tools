@@ -1,0 +1,28 @@
+{
+  "variorum": "0.1",
+  "id": "urn:variorum:sha256:32ae3dee6c79eda7130fb653cd98ea6443042a7d7355622d5bc0f78441111d1b",
+  "artifact": {
+    "digest": "sha256:32ae3dee6c79eda7130fb653cd98ea6443042a7d7355622d5bc0f78441111d1b",
+    "size": 143388704,
+    "mediaType": "application/x-msdownload",
+    "name": "AtomSetup-x64.exe"
+  },
+  "scheme": {
+    "name": "custom",
+    "version": "1.29.0"
+  },
+  "created": "2026-12-06T12:15:12-06:00",
+  "producer": {
+    "name": "software-tools",
+    "kind": "software",
+    "software": {
+      "name": "ops/tools/variorum_record.py",
+      "version": "1.0.0"
+    }
+  },
+  "extensions": {
+    "variorum:conformance": [
+      "core"
+    ]
+  }
+}

@@ -1,0 +1,164 @@
+{
+  "items": {
+    "creator-2_1-windows-ml.exe": {
+      "slug": "sun-java-studio-creator",
+      "ok": true,
+      "message": "Archivo registrado."
+    },
+    "s1s5u1se-win-en.exe": {
+      "slug": "sun-one-studio",
+      "ok": true,
+      "message": "Archivo registrado."
+    },
+    "ffj_ce_win32.exe": {
+      "slug": "forte-for-java",
+      "ok": true,
+      "message": "Archivo registrado."
+    },
+    "JCreator-3.10-setup.exe": {
+      "slug": "jcreator",
+      "ok": true,
+      "message": "Archivo registrado."
+    },
+    "jcreator-pro-2.5.zip": {
+      "slug": "jcreator",
+      "ok": true,
+      "message": "Archivo registrado."
+    },
+    "jdev_suite_122130_linux64.bin": {
+      "slug": "jdeveloper",
+      "ok": true,
+      "message": "Archivo registrado."
+    },
+    "jdev_suite_122130_linux64-2.zip": {
+      "slug": "jdeveloper",
+      "ok": true,
+      "message": "Archivo registrado."
+    },
+    "MD_UML_155_CE_win.exe": {
+      "slug": "magicdraw",
+      "ok": true,
+      "message": "Archivo registrado."
+    },
+    "MD_UML_155_CE_no_install.zip": {
+      "slug": "magicdraw",
+      "ok": true,
+      "message": "Archivo registrado."
+    },
+    "easetup-6.1.791.exe": {
+      "slug": "enterprise-architect",
+      "ok": true,
+      "message": "Archivo registrado."
+    },
+    "tga_setup.exe": {
+      "slug": "together-architect",
+      "ok": true,
+      "message": "Archivo registrado."
+    },
+    "fujaba-toolsuite-4.3.1-tree.zip": {
+      "slug": "fujaba",
+      "ok": true,
+      "message": "Archivo registrado."
+    },
+    "PoseidonCE_2_5_0_Installer.exe": {
+      "slug": "poseidon",
+      "ok": true,
+      "message": "Archivo registrado."
+    },
+    "vpumlse_20040705.exe": {
+      "slug": "visual-paradigm",
+      "ok": true,
+      "message": "Archivo registrado."
+    },
+    "SoapUI-x64-5.4.0.sh": {
+      "slug": "soapui",
+      "ok": true,
+      "message": "Archivo registrado."
+    },
+    "spring-tool-suite-3.9.11.RELEASE-e4.12.0-win32-x86_64.zip": {
+      "slug": "spring-tool-suite",
+      "ok": true,
+      "message": "Archivo registrado."
+    },
+    "bluej-310.msi": {
+      "slug": "bluej",
+      "ok": true,
+      "message": "Archivo registrado."
+    },
+    "nvu-1.0-win32-installer-full.exe": {
+      "slug": "nvu",
+      "ok": true,
+      "message": "Archivo registrado."
+    },
+    "javafx_scenebuilder-1_1-windows.msi": {
+      "slug": "scene-builder",
+      "ok": true,
+      "message": "Archivo registrado."
+    },
+    "javafx_scenebuilder-2_0-windows.msi": {
+      "slug": "scene-builder",
+      "ok": true,
+      "message": "Archivo registrado."
+    },
+    "abaguibuilder-1.8.1.exe": {
+      "slug": "abagui-builder",
+      "ok": true,
+      "message": "Archivo registrado."
+    },
+    "savvion-process-modeler-2003.zip": {
+      "slug": "savvion-process-modeler",
+      "ok": true,
+      "message": "Archivo registrado."
+    },
+    "bluetooth-suite-8.0.1.316-x64.exe": {
+      "slug": "bluetooth-suite",
+      "ok": true,
+      "message": "Archivo registrado."
+    },
+    "V46135-01.iso": {
+      "slug": "oracle-linux",
+      "ok": true,
+      "message": "Archivo registrado."
+    },
+    "V46138-01.iso": {
+      "slug": "oracle-linux",
+      "ok": true,
+      "message": "Archivo registrado."
+    },
+    "jakarta-struts-1.1.zip": {
+      "slug": "jakarta-struts",
+      "ok": true,
+      "message": "Archivo registrado."
+    },
+    "oepe-12.1.2.3-kepler-distro-win32-x86_64.zip": {
+      "slug": "oepe",
+      "ok": true,
+      "message": "Archivo registrado."
+    },
+    "oepe-12.2.1.8-oxygen-distro-linux-gtk-x86_64.zip": {
+      "slug": "oepe",
+      "ok": true,
+      "message": "Archivo registrado."
+    },
+    "AtomSetup-x64.exe": {
+      "slug": "atom",
+      "ok": true,
+      "message": "Archivo registrado."
+    },
+    "VS2012_ULT_esn.iso": {
+      "slug": "visual-studio",
+      "ok": true,
+      "message": "Archivo registrado."
+    },
+    "eclipse-inst-jre-win64.exe": {
+      "slug": "eclipse",
+      "ok": true,
+      "message": "Archivo registrado."
+    },
+    "eclipse-jee-galileo-win32.zip": {
+      "slug": "eclipse",
+      "ok": true,
+      "message": "Archivo registrado."
+    }
+  }
+}

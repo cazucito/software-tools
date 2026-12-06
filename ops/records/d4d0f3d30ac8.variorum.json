@@ -1,0 +1,28 @@
+{
+  "variorum": "0.1",
+  "id": "urn:variorum:sha256:d4d0f3d30ac8fe715c1b4889080f218547755c2618ac4e5e17f090dbb943aa11",
+  "artifact": {
+    "digest": "sha256:d4d0f3d30ac8fe715c1b4889080f218547755c2618ac4e5e17f090dbb943aa11",
+    "size": 428500846,
+    "mediaType": "application/zip",
+    "name": "spring-tool-suite-3.9.11.RELEASE-e4.12.0-win32-x86_64.zip"
+  },
+  "scheme": {
+    "name": "custom",
+    "version": "Spring Tool Suite 3.9.11"
+  },
+  "created": "2026-12-06T12:05:08-06:00",
+  "producer": {
+    "name": "software-tools",
+    "kind": "software",
+    "software": {
+      "name": "ops/tools/variorum_record.py",
+      "version": "1.0.0"
+    }
+  },
+  "extensions": {
+    "variorum:conformance": [
+      "core"
+    ]
+  }
+}

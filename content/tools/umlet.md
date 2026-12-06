@@ -8,7 +8,7 @@ context: "Editor UML minimalista y open source: diagramas de clases, secuencia y
 usedUntil: null
 successor: null
 successorSlug: null
-related: ["balsamiq-mockups", "eclipse"]
+related: ["balsamiq-mockups", "eclipse", "magicdraw", "fujaba", "poseidon"]
 published: true
 ---
 

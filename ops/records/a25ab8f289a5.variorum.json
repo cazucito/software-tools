@@ -1,0 +1,28 @@
+{
+  "variorum": "0.1",
+  "id": "urn:variorum:sha256:a25ab8f289a5b0e786bcb46305ed872bc751d957d2eb65ea76841e6ab4b83251",
+  "artifact": {
+    "digest": "sha256:a25ab8f289a5b0e786bcb46305ed872bc751d957d2eb65ea76841e6ab4b83251",
+    "size": 28346614,
+    "mediaType": "application/x-msdownload",
+    "name": "PoseidonCE_2_5_0_Installer.exe"
+  },
+  "scheme": {
+    "name": "custom",
+    "version": "Poseidon for UML 2.5 CE"
+  },
+  "created": "2026-12-06T12:04:08-06:00",
+  "producer": {
+    "name": "software-tools",
+    "kind": "software",
+    "software": {
+      "name": "ops/tools/variorum_record.py",
+      "version": "1.0.0"
+    }
+  },
+  "extensions": {
+    "variorum:conformance": [
+      "core"
+    ]
+  }
+}

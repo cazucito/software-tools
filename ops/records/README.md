@@ -243,6 +243,38 @@ Este directorio guarda un registro por cada artefacto del archivo que se ha podi
 | [`72d1c29f047a.variorum.json`](72d1c29f047a.variorum.json) | `OpenJDK8U-jdk_x64_windows_8u222b10.zip` — OpenJDK 8u222 (2019) | `custom` OpenJDK 8u222 | 104 159 441 B |
 | [`74b53da7dd08.variorum.json`](74b53da7dd08.variorum.json) | `OpenJDK8U-jdk_x64_windows_hotspot_8u402b06.zip` — OpenJDK 8u402 (2024) | `custom` OpenJDK 8u402 | 106 506 791 B |
 | [`618c71eb71e1.variorum.json`](618c71eb71e1.variorum.json) | `OpenJDK8U-jre_x64_windows_hotspot_8u402b06.zip` — OpenJDK 8u402 (2024) | `custom` OpenJDK 8u402 | 40 363 784 B |
+| [`84e7e33837f4.variorum.json`](84e7e33837f4.variorum.json) | `abaguibuilder-1.8.1.exe` — ABA GUI Builder 1.8.1 (2005) | `custom` ABA GUI Builder 1.8.1 | 8 255 707 B |
+| [`32ae3dee6c79.variorum.json`](32ae3dee6c79.variorum.json) | `AtomSetup-x64.exe` — 1.29.0 (2018) | `custom` 1.29.0 | 143 388 704 B |
+| [`19f4fbff0f5e.variorum.json`](19f4fbff0f5e.variorum.json) | `bluej-310.msi` — BlueJ 3.1.0 (2010) | `custom` BlueJ 3.1.0 | 7 820 496 B |
+| [`2b76fd801917.variorum.json`](2b76fd801917.variorum.json) | `bluetooth-suite-8.0.1.316-x64.exe` — Bluetooth Suite 8.0.1.316 (2013) | `custom` Bluetooth Suite 8.0.1.316 | 99 391 401 B |
+| [`085f1efe96b4.variorum.json`](085f1efe96b4.variorum.json) | `creator-2_1-windows-ml.exe` — Sun Java Studio Creator 2 Update 1 (2006) | `custom` Sun Java Studio Creator 2 Update 1 | 266 420 944 B |
+| [`2aabba19cf3e.variorum.json`](2aabba19cf3e.variorum.json) | `easetup-6.1.791.exe` — Enterprise Architect 6.1.791 (2006) | `custom` Enterprise Architect 6.1.791 | 26 386 944 B |
+| [`610dae235b28.variorum.json`](610dae235b28.variorum.json) | `eclipse-inst-jre-win64.exe` — Installer 2021-06 (2021) | `custom` Installer 2021-06 | 116 146 208 B |
+| [`83696b771f50.variorum.json`](83696b771f50.variorum.json) | `eclipse-jee-galileo-win32.zip` — Galileo 3.5 (JEE) (2009) | `custom` Galileo 3.5 (JEE) | 198 520 136 B |
+| [`efbef47aa77e.variorum.json`](efbef47aa77e.variorum.json) | `ffj_ce_win32.exe` — Forte for Java Community Edition (2000) | `custom` Forte for Java Community Edition | 41 977 829 B |
+| [`47dba190bef0.variorum.json`](47dba190bef0.variorum.json) | `fujaba-toolsuite-4.3.1-tree.zip` — Fujaba Tool Suite 4.3.1 (2005) | `custom` Fujaba Tool Suite 4.3.1 | 27 497 503 B |
+| [`8bfc38181d6c.variorum.json`](8bfc38181d6c.variorum.json) | `jakarta-struts-1.1.zip` — Jakarta Struts 1.1 (2003) | `custom` Jakarta Struts 1.1 | 16 789 719 B |
+| [`106b1b51bfc9.variorum.json`](106b1b51bfc9.variorum.json) | `javafx_scenebuilder-1_1-windows.msi` — Scene Builder 1.1 (2013) | `custom` Scene Builder 1.1 | 53 578 240 B |
+| [`f258438a3b5b.variorum.json`](f258438a3b5b.variorum.json) | `javafx_scenebuilder-2_0-windows.msi` — Scene Builder 2.0 (2014) | `custom` Scene Builder 2.0 | 58 829 312 B |
+| [`e14aab7c0f00.variorum.json`](e14aab7c0f00.variorum.json) | `JCreator-3.10-setup.exe` — JCreator Pro 3.10 (2003) | `custom` JCreator Pro 3.10 | 3 627 008 B |
+| [`9edb20f8cc51.variorum.json`](9edb20f8cc51.variorum.json) | `jcreator-pro-2.5.zip` — JCreator Pro 2.5 (2001) | `custom` JCreator Pro 2.5 | 2 078 504 B |
+| [`194db8c08173.variorum.json`](194db8c08173.variorum.json) | `jdev_suite_122130_linux64-2.zip` — Oracle JDeveloper 12.2.1.3 (2017) | `custom` Oracle JDeveloper 12.2.1.3 | 432 104 829 B |
+| [`1d1a1f96153e.variorum.json`](1d1a1f96153e.variorum.json) | `jdev_suite_122130_linux64.bin` — Oracle JDeveloper 12.2.1.3 (2017) | `custom` Oracle JDeveloper 12.2.1.3 | 2 045 438 518 B |
+| [`6515421f1f63.variorum.json`](6515421f1f63.variorum.json) | `MD_UML_155_CE_no_install.zip` — MagicDraw 15.5 CE (2007) | `custom` MagicDraw 15.5 CE | 102 515 162 B |
+| [`c121ae61d003.variorum.json`](c121ae61d003.variorum.json) | `MD_UML_155_CE_win.exe` — MagicDraw 15.5 CE (2007) | `custom` MagicDraw 15.5 CE | 140 582 198 B |
+| [`110b1029d69f.variorum.json`](110b1029d69f.variorum.json) | `nvu-1.0-win32-installer-full.exe` — Nvu 1.0 (2005) | `custom` Nvu 1.0 | 6 890 528 B |
+| [`bbc3f0fe58bb.variorum.json`](bbc3f0fe58bb.variorum.json) | `oepe-12.1.2.3-kepler-distro-win32-x86_64.zip` — OEPE 12.1.2.3 (2014) | `custom` OEPE 12.1.2.3 | 485 463 465 B |
+| [`cc3b8663e934.variorum.json`](cc3b8663e934.variorum.json) | `oepe-12.2.1.8-oxygen-distro-linux-gtk-x86_64.zip` — OEPE 12.2.1.8 (2016) | `custom` OEPE 12.2.1.8 | 1 306 254 321 B |
+| [`a25ab8f289a5.variorum.json`](a25ab8f289a5.variorum.json) | `PoseidonCE_2_5_0_Installer.exe` — Poseidon for UML 2.5 CE (2004) | `custom` Poseidon for UML 2.5 CE | 28 346 614 B |
+| [`9da50d557180.variorum.json`](9da50d557180.variorum.json) | `s1s5u1se-win-en.exe` — Sun ONE Studio 5 Update 1 (SE) (2003) | `custom` Sun ONE Studio 5 Update 1 (SE) | 199 439 109 B |
+| [`d6e3b8018c8e.variorum.json`](d6e3b8018c8e.variorum.json) | `savvion-process-modeler-2003.zip` — Savvion Process Modeler (2003) | `custom` Savvion Process Modeler | 45 807 931 B |
+| [`c98320390150.variorum.json`](c98320390150.variorum.json) | `SoapUI-x64-5.4.0.sh` — SoapUI 5.4.0 (2017) | `custom` SoapUI 5.4.0 | 148 354 437 B |
+| [`d4d0f3d30ac8.variorum.json`](d4d0f3d30ac8.variorum.json) | `spring-tool-suite-3.9.11.RELEASE-e4.12.0-win32-x86_64.zip` — Spring Tool Suite 3.9.11 (2019) | `custom` Spring Tool Suite 3.9.11 | 428 500 846 B |
+| [`20e071db026f.variorum.json`](20e071db026f.variorum.json) | `tga_setup.exe` — Borland Together Architect 1.0 (2002) | `custom` Borland Together Architect 1.0 | 142 510 651 B |
+| [`14107114f3ee.variorum.json`](14107114f3ee.variorum.json) | `V46135-01.iso` — Oracle Linux 7.0 Server (2014) | `custom` Oracle Linux 7.0 Server | 4 172 283 904 B |
+| [`5c3d801cc94d.variorum.json`](5c3d801cc94d.variorum.json) | `V46138-01.iso` — Oracle Linux 7.0 (2014) | `custom` Oracle Linux 7.0 | 359 661 568 B |
+| [`4324ec5ba9b6.variorum.json`](4324ec5ba9b6.variorum.json) | `vpumlse_20040705.exe` — Visual Paradigm for UML SE 2004 (2004) | `custom` Visual Paradigm for UML SE 2004 | 80 768 684 B |
+| [`38f20269efc7.variorum.json`](38f20269efc7.variorum.json) | `VS2012_ULT_esn.iso` — 2012 Ultimate (esn) (2012) | `custom` 2012 Ultimate (esn) | 1 647 085 568 B |
 
 ## Cómo se emite
 

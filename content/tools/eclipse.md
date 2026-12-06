@@ -8,7 +8,7 @@ context: "Mi IDE de Java durante 8 años. De lo mejor del software libre, aunque
 usedUntil: 2009
 successor: "IntelliJ IDEA"
 successorSlug: "intellij-idea"
-related: ["gel", "netbeans", "visual-studio", "intellij-idea", "umlet", "java-se", "java-ee"]
+related: ["gel", "netbeans", "visual-studio", "intellij-idea", "umlet", "java-se", "java-ee", "spring-tool-suite", "oepe"]
 published: true
 ---
 
@@ -58,3 +58,7 @@ En 2009, un colega me mostró IntelliJ IDEA. El refactoring en tiempo real, la n
 Dejé Eclipse sin mirar atrás, aunque reconozco que fue una herramienta fundamental en mi carrera durante casi una década.
 
 Eclipse representa el poder y los problemas del software extensible: infinitamente customizable, pero a menudo lento e inestable.
+
+## La copia conservada
+
+Se conserva **eclipse-inst-jre-win64.exe y eclipse-jee-galileo-win32.zip** (Installer 2021-06 y Galileo 3.5, 2009) — disponible en las descargas de esta ficha.

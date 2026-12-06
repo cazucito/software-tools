@@ -8,7 +8,7 @@ context: "La evoluci√≥n de Borland Pascal hacia RAD. El mismo Pascal que aprend√
 usedUntil: null
 successor: null
 successorSlug: null
-related: ["borland-pascal-7", "turbo-c", "visual-basic-6"]
+related: ["borland-pascal-7", "turbo-c", "visual-basic-6", "together-architect"]
 published: true
 ---
 

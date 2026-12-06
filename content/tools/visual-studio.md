@@ -61,3 +61,7 @@ Usé Visual Studio desde 2002 hasta 2010, cuando los proyectos .NET se volvieron
 La transición a Visual Studio Code en 2015 fue liberadora: ligero, rápido, multiplataforma.
 
 Visual Studio representa la era de los IDEs monolíticos: todo incluido, todo integrado, pero pesado y propietario.
+
+## La copia conservada
+
+Se conserva **VS2012_ULT_esn.iso** (2012 Ultimate (español), 2012) — disponible en las descargas de esta ficha.

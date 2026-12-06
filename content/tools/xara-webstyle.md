@@ -8,7 +8,7 @@ context: "Generador de gráficos web con plantillas (botones, banners, menús); 
 usedUntil: null
 successor: null
 successorSlug: null
-related: ["swish-2"]
+related: ["swish-2", "nvu"]
 published: true
 ---
 

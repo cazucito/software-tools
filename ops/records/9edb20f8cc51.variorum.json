@@ -1,0 +1,28 @@
+{
+  "variorum": "0.1",
+  "id": "urn:variorum:sha256:9edb20f8cc51304f1a767e37d7acc5e22cdc542e5d9bf59beabd9f3210ee1047",
+  "artifact": {
+    "digest": "sha256:9edb20f8cc51304f1a767e37d7acc5e22cdc542e5d9bf59beabd9f3210ee1047",
+    "size": 2078504,
+    "mediaType": "application/zip",
+    "name": "jcreator-pro-2.5.zip"
+  },
+  "scheme": {
+    "name": "custom",
+    "version": "JCreator Pro 2.5"
+  },
+  "created": "2026-12-06T11:59:44-06:00",
+  "producer": {
+    "name": "software-tools",
+    "kind": "software",
+    "software": {
+      "name": "ops/tools/variorum_record.py",
+      "version": "1.0.0"
+    }
+  },
+  "extensions": {
+    "variorum:conformance": [
+      "core"
+    ]
+  }
+}

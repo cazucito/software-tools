@@ -1,0 +1,196 @@
+{
+  "items": {
+    "sun-java-studio-creator/creator-2_1-windows-ml.exe": {
+      "bytes": 266420944,
+      "sha256": "085f1efe96b4e2307fe10f92259d53c50f2552a4523e2c295c85065bc8755268",
+      "ok": true,
+      "record": "085f1efe96b4.variorum.json"
+    },
+    "sun-one-studio/s1s5u1se-win-en.exe": {
+      "bytes": 199439109,
+      "sha256": "9da50d557180cc074ff80389b70cf68b6964c603047c71c7b0f63d0712067949",
+      "ok": true,
+      "record": "9da50d557180.variorum.json"
+    },
+    "forte-for-java/ffj_ce_win32.exe": {
+      "bytes": 41977829,
+      "sha256": "efbef47aa77eac7852a2f807859c2742e6d128e65bee957c5431a5644d5a320c",
+      "ok": true,
+      "record": "efbef47aa77e.variorum.json"
+    },
+    "jcreator/JCreator-3.10-setup.exe": {
+      "bytes": 3627008,
+      "sha256": "e14aab7c0f007d72a8fe3de58cdff0979a01777e3c4c64e933e61a5b1b89e51f",
+      "ok": true,
+      "record": "e14aab7c0f00.variorum.json"
+    },
+    "jcreator/jcreator-pro-2.5.zip": {
+      "bytes": 2078504,
+      "sha256": "9edb20f8cc51304f1a767e37d7acc5e22cdc542e5d9bf59beabd9f3210ee1047",
+      "ok": true,
+      "record": "9edb20f8cc51.variorum.json"
+    },
+    "jdeveloper/jdev_suite_122130_linux64.bin": {
+      "bytes": 2045438518,
+      "sha256": "1d1a1f96153e8d5b7c2d60224674de43691b5ccfa6314db6f97a00b77d09dd4f",
+      "ok": true,
+      "record": "1d1a1f96153e.variorum.json"
+    },
+    "jdeveloper/jdev_suite_122130_linux64-2.zip": {
+      "bytes": 432104829,
+      "sha256": "194db8c0817313ccb6541f2e1982e072248fd087943fbe7f4f9ec03af5ab1fa3",
+      "ok": true,
+      "record": "194db8c08173.variorum.json"
+    },
+    "magicdraw/MD_UML_155_CE_win.exe": {
+      "bytes": 140582198,
+      "sha256": "c121ae61d00376e7d4eba2999eb3482c839435c0c9aaf70f7885def1afe294cf",
+      "ok": true,
+      "record": "c121ae61d003.variorum.json"
+    },
+    "magicdraw/MD_UML_155_CE_no_install.zip": {
+      "bytes": 102515162,
+      "sha256": "6515421f1f633891cfad42b65fc44cd2e070e2d8c77ecd8e0978e88a5bc5539e",
+      "ok": true,
+      "record": "6515421f1f63.variorum.json"
+    },
+    "enterprise-architect/easetup-6.1.791.exe": {
+      "bytes": 26386944,
+      "sha256": "2aabba19cf3e240a2c5d61c81366132a894dda8372fdf413282f2ddd8baee91b",
+      "ok": true,
+      "record": "2aabba19cf3e.variorum.json"
+    },
+    "together-architect/tga_setup.exe": {
+      "bytes": 142510651,
+      "sha256": "20e071db026f8d173e198ff9640fef80ed6ed08f3840dd5c20547dfa50fed092",
+      "ok": true,
+      "record": "20e071db026f.variorum.json"
+    },
+    "fujaba/fujaba-toolsuite-4.3.1-tree.zip": {
+      "bytes": 27497503,
+      "sha256": "47dba190bef0d5ccca7c3d7b93a743a02dbb21d65559c3910a2d34dcc42da35b",
+      "ok": true,
+      "record": "47dba190bef0.variorum.json"
+    },
+    "poseidon/PoseidonCE_2_5_0_Installer.exe": {
+      "bytes": 28346614,
+      "sha256": "a25ab8f289a5b0e786bcb46305ed872bc751d957d2eb65ea76841e6ab4b83251",
+      "ok": true,
+      "record": "a25ab8f289a5.variorum.json"
+    },
+    "visual-paradigm/vpumlse_20040705.exe": {
+      "bytes": 80768684,
+      "sha256": "4324ec5ba9b6e8c177c67d9323aebe89256eabeccfcf8bbad936e9d196e43c0b",
+      "ok": true,
+      "record": "4324ec5ba9b6.variorum.json"
+    },
+    "soapui/SoapUI-x64-5.4.0.sh": {
+      "bytes": 148354437,
+      "sha256": "c983203901506408177b58318363afc4270cf133fab6406674d781c58fb5397e",
+      "ok": true,
+      "record": "c98320390150.variorum.json"
+    },
+    "spring-tool-suite/spring-tool-suite-3.9.11.RELEASE-e4.12.0-win32-x86_64.zip": {
+      "bytes": 428500846,
+      "sha256": "d4d0f3d30ac8fe715c1b4889080f218547755c2618ac4e5e17f090dbb943aa11",
+      "ok": true,
+      "record": "d4d0f3d30ac8.variorum.json"
+    },
+    "bluej/bluej-310.msi": {
+      "bytes": 7820496,
+      "sha256": "19f4fbff0f5e6a4d39a99f42a212b06c49fbcf23a1cbaac47a54bb140be61fa6",
+      "ok": true,
+      "record": "19f4fbff0f5e.variorum.json"
+    },
+    "nvu/nvu-1.0-win32-installer-full.exe": {
+      "bytes": 6890528,
+      "sha256": "110b1029d69fd32af4bf0d230603cb97e44f0c0409ee953a16c70dc5dbef5cb0",
+      "ok": true,
+      "record": "110b1029d69f.variorum.json"
+    },
+    "scene-builder/javafx_scenebuilder-1_1-windows.msi": {
+      "bytes": 53578240,
+      "sha256": "106b1b51bfc975bf9c23311de12a98bca2a0798b2f5e0961aff4b742666bcf24",
+      "ok": true,
+      "record": "106b1b51bfc9.variorum.json"
+    },
+    "scene-builder/javafx_scenebuilder-2_0-windows.msi": {
+      "bytes": 58829312,
+      "sha256": "f258438a3b5bfe5d0c596ee0c1c7b22fd70aeb734a575f9cadae453ee9864f37",
+      "ok": true,
+      "record": "f258438a3b5b.variorum.json"
+    },
+    "abagui-builder/abaguibuilder-1.8.1.exe": {
+      "bytes": 8255707,
+      "sha256": "84e7e33837f4c379177d1a5924297c329386ba669dde62342e4f22744a167e6c",
+      "ok": true,
+      "record": "84e7e33837f4.variorum.json"
+    },
+    "savvion-process-modeler/savvion-process-modeler-2003.zip": {
+      "bytes": 45807931,
+      "sha256": "d6e3b8018c8e5f378f0fff7561fbea56f11acbe562bd0afb06f84697ac3ce137",
+      "ok": true,
+      "record": "d6e3b8018c8e.variorum.json"
+    },
+    "bluetooth-suite/bluetooth-suite-8.0.1.316-x64.exe": {
+      "bytes": 99391401,
+      "sha256": "2b76fd8019175eff2684050607f39001ea3e9c6b8bcf43e669d971d86a1070d5",
+      "ok": true,
+      "record": "2b76fd801917.variorum.json"
+    },
+    "oracle-linux/V46135-01.iso": {
+      "bytes": 4172283904,
+      "sha256": "14107114f3eece76d16e5ec3fee5f524b09f9829b0ac38474ee676ddd4d2b9c2",
+      "ok": true,
+      "record": "14107114f3ee.variorum.json"
+    },
+    "oracle-linux/V46138-01.iso": {
+      "bytes": 359661568,
+      "sha256": "5c3d801cc94dfb89371ec78f3eaa1ba0c0705cc10c4bf37cead159a7f85a8ea5",
+      "ok": true,
+      "record": "5c3d801cc94d.variorum.json"
+    },
+    "jakarta-struts/jakarta-struts-1.1.zip": {
+      "bytes": 16789719,
+      "sha256": "8bfc38181d6c3c4d41f382bd9a972818706f718a4258bfcc2fa1ca6333fe0861",
+      "ok": true,
+      "record": "8bfc38181d6c.variorum.json"
+    },
+    "oepe/oepe-12.1.2.3-kepler-distro-win32-x86_64.zip": {
+      "bytes": 485463465,
+      "sha256": "bbc3f0fe58bb02295a8674b9a7d7d3247e89302db7d809c17ad1294296948139",
+      "ok": true,
+      "record": "bbc3f0fe58bb.variorum.json"
+    },
+    "oepe/oepe-12.2.1.8-oxygen-distro-linux-gtk-x86_64.zip": {
+      "bytes": 1306254321,
+      "sha256": "cc3b8663e934955afdeff5911b5239c801425982ecd40da856b17478d771c9ec",
+      "ok": true,
+      "record": "cc3b8663e934.variorum.json"
+    },
+    "atom/AtomSetup-x64.exe": {
+      "bytes": 143388704,
+      "sha256": "32ae3dee6c79eda7130fb653cd98ea6443042a7d7355622d5bc0f78441111d1b",
+      "ok": true,
+      "record": "32ae3dee6c79.variorum.json"
+    },
+    "visual-studio/VS2012_ULT_esn.iso": {
+      "bytes": 1647085568,
+      "sha256": "38f20269efc75e8d0cb8f49618f8c0d8e40260cbe869eae6a85a79378f37bc68",
+      "ok": true,
+      "record": "38f20269efc7.variorum.json"
+    },
+    "eclipse/eclipse-inst-jre-win64.exe": {
+      "bytes": 116146208,
+      "sha256": "610dae235b28f9f1eed6b77d287d128992a76831279376ff8a1c4665d9f16e79",
+      "ok": true,
+      "record": "610dae235b28.variorum.json"
+    },
+    "eclipse/eclipse-jee-galileo-win32.zip": {
+      "bytes": 198520136,
+      "sha256": "83696b771f508a172600560641c67a5400bc3ec8c86868df4288096187f65d76",
+      "ok": true,
+      "record": "83696b771f50.variorum.json"
+    }
+  }
+}

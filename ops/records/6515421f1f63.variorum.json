@@ -1,0 +1,28 @@
+{
+  "variorum": "0.1",
+  "id": "urn:variorum:sha256:6515421f1f633891cfad42b65fc44cd2e070e2d8c77ecd8e0978e88a5bc5539e",
+  "artifact": {
+    "digest": "sha256:6515421f1f633891cfad42b65fc44cd2e070e2d8c77ecd8e0978e88a5bc5539e",
+    "size": 102515162,
+    "mediaType": "application/zip",
+    "name": "MD_UML_155_CE_no_install.zip"
+  },
+  "scheme": {
+    "name": "custom",
+    "version": "MagicDraw 15.5 CE"
+  },
+  "created": "2026-12-06T12:03:45-06:00",
+  "producer": {
+    "name": "software-tools",
+    "kind": "software",
+    "software": {
+      "name": "ops/tools/variorum_record.py",
+      "version": "1.0.0"
+    }
+  },
+  "extensions": {
+    "variorum:conformance": [
+      "core"
+    ]
+  }
+}

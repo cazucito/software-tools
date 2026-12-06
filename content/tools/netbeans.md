@@ -8,7 +8,7 @@ context: "El IDE oficial de Sun (luego Oracle). Usado intensivamente durante mis
 usedUntil: 2018
 successor: "IntelliJ IDEA / VS Code"
 successorSlug: "intellij-idea"
-related: ["gel", "eclipse", "oracle-sql-developer", "intellij-idea", "oracle-database", "java-se", "java-ee", "javafx"]
+related: ["gel", "eclipse", "oracle-sql-developer", "intellij-idea", "oracle-database", "java-se", "java-ee", "javafx", "sun-java-studio-creator", "sun-one-studio", "forte-for-java", "jdeveloper", "soapui", "bluej", "jakarta-struts"]
 published: true
 ---
 

@@ -1,0 +1,28 @@
+{
+  "variorum": "0.1",
+  "id": "urn:variorum:sha256:84e7e33837f4c379177d1a5924297c329386ba669dde62342e4f22744a167e6c",
+  "artifact": {
+    "digest": "sha256:84e7e33837f4c379177d1a5924297c329386ba669dde62342e4f22744a167e6c",
+    "size": 8255707,
+    "mediaType": "application/x-msdownload",
+    "name": "abaguibuilder-1.8.1.exe"
+  },
+  "scheme": {
+    "name": "custom",
+    "version": "ABA GUI Builder 1.8.1"
+  },
+  "created": "2026-12-06T12:05:24-06:00",
+  "producer": {
+    "name": "software-tools",
+    "kind": "software",
+    "software": {
+      "name": "ops/tools/variorum_record.py",
+      "version": "1.0.0"
+    }
+  },
+  "extensions": {
+    "variorum:conformance": [
+      "core"
+    ]
+  }
+}

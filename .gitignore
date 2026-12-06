@@ -35,3 +35,6 @@ ops/reports/.dev-java-sha256.json
 ops/reports/java-upload.log
 ops/reports/java-upload-state.json
 ops/reports/java-serve-verify.log
+ops/reports/lib-ide-upload.log
+ops/reports/lib-ide-upload-state.json
+ops/reports/lib-ide-verify.log

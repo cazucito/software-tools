@@ -1,0 +1,28 @@
+{
+  "variorum": "0.1",
+  "id": "urn:variorum:sha256:194db8c0817313ccb6541f2e1982e072248fd087943fbe7f4f9ec03af5ab1fa3",
+  "artifact": {
+    "digest": "sha256:194db8c0817313ccb6541f2e1982e072248fd087943fbe7f4f9ec03af5ab1fa3",
+    "size": 432104829,
+    "mediaType": "application/zip",
+    "name": "jdev_suite_122130_linux64-2.zip"
+  },
+  "scheme": {
+    "name": "custom",
+    "version": "Oracle JDeveloper 12.2.1.3"
+  },
+  "created": "2026-12-06T12:03:22-06:00",
+  "producer": {
+    "name": "software-tools",
+    "kind": "software",
+    "software": {
+      "name": "ops/tools/variorum_record.py",
+      "version": "1.0.0"
+    }
+  },
+  "extensions": {
+    "variorum:conformance": [
+      "core"
+    ]
+  }
+}

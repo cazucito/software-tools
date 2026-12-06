@@ -1,0 +1,28 @@
+{
+  "variorum": "0.1",
+  "id": "urn:variorum:sha256:8bfc38181d6c3c4d41f382bd9a972818706f718a4258bfcc2fa1ca6333fe0861",
+  "artifact": {
+    "digest": "sha256:8bfc38181d6c3c4d41f382bd9a972818706f718a4258bfcc2fa1ca6333fe0861",
+    "size": 16789719,
+    "mediaType": "application/zip",
+    "name": "jakarta-struts-1.1.zip"
+  },
+  "scheme": {
+    "name": "custom",
+    "version": "Jakarta Struts 1.1"
+  },
+  "created": "2026-12-06T12:12:20-06:00",
+  "producer": {
+    "name": "software-tools",
+    "kind": "software",
+    "software": {
+      "name": "ops/tools/variorum_record.py",
+      "version": "1.0.0"
+    }
+  },
+  "extensions": {
+    "variorum:conformance": [
+      "core"
+    ]
+  }
+}

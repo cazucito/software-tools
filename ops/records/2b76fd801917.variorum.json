@@ -1,0 +1,28 @@
+{
+  "variorum": "0.1",
+  "id": "urn:variorum:sha256:2b76fd8019175eff2684050607f39001ea3e9c6b8bcf43e669d971d86a1070d5",
+  "artifact": {
+    "digest": "sha256:2b76fd8019175eff2684050607f39001ea3e9c6b8bcf43e669d971d86a1070d5",
+    "size": 99391401,
+    "mediaType": "application/x-msdownload",
+    "name": "bluetooth-suite-8.0.1.316-x64.exe"
+  },
+  "scheme": {
+    "name": "custom",
+    "version": "Bluetooth Suite 8.0.1.316"
+  },
+  "created": "2026-12-06T12:05:38-06:00",
+  "producer": {
+    "name": "software-tools",
+    "kind": "software",
+    "software": {
+      "name": "ops/tools/variorum_record.py",
+      "version": "1.0.0"
+    }
+  },
+  "extensions": {
+    "variorum:conformance": [
+      "core"
+    ]
+  }
+}

@@ -1,0 +1,349 @@
+{
+ "root": "/mnt/thoth/incoming/_dev",
+ "scope": [
+  "_lib",
+  "_ide"
+ ],
+ "assets": [
+  {
+   "path": "_lib/grizzly-websockets-1.9.50-fix.jar",
+   "kind": "file",
+   "bytes": 44712,
+   "sha256": "0a255ac07b94c4382f974ae7e93c4e1fdc25a9dbd68374a31d4e178733aa1cbf"
+  },
+  {
+   "path": "_lib/jakarta-struts-1.1.zip",
+   "kind": "file",
+   "bytes": 16789719,
+   "sha256": "8bfc38181d6c3c4d41f382bd9a972818706f718a4258bfcc2fa1ca6333fe0861"
+  },
+  {
+   "path": "_ide/AtomSetup-x64.exe",
+   "kind": "file",
+   "bytes": 143388704,
+   "sha256": "32ae3dee6c79eda7130fb653cd98ea6443042a7d7355622d5bc0f78441111d1b"
+  },
+  {
+   "path": "_ide/Borland Together Architect v1.0/tga_setup.exe",
+   "kind": "file",
+   "bytes": 142510651,
+   "sha256": "20e071db026f8d173e198ff9640fef80ed6ed08f3840dd5c20547dfa50fed092"
+  },
+  {
+   "path": "_ide/Eclipse/eclipse-inst-jre-win64.exe",
+   "kind": "file",
+   "bytes": 116146208,
+   "sha256": "610dae235b28f9f1eed6b77d287d128992a76831279376ff8a1c4665d9f16e79"
+  },
+  {
+   "path": "_ide/Eclipse/eclipse-jee-galileo-win32.zip",
+   "kind": "file",
+   "bytes": 198520136,
+   "sha256": "83696b771f508a172600560641c67a5400bc3ec8c86868df4288096187f65d76"
+  },
+  {
+   "path": "_ide/Eclipse/oepe-12.1.2.3-kepler-distro-win32-x86_64.zip",
+   "kind": "file",
+   "bytes": 485463465,
+   "sha256": "bbc3f0fe58bb02295a8674b9a7d7d3247e89302db7d809c17ad1294296948139"
+  },
+  {
+   "path": "_ide/Eclipse/oepe-12.2.1.8-oxygen-distro-linux-gtk-x86_64.zip",
+   "kind": "file",
+   "bytes": 1306254321,
+   "sha256": "cc3b8663e934955afdeff5911b5239c801425982ecd40da856b17478d771c9ec"
+  },
+  {
+   "path": "_ide/Enterprise.Architect.v6.1.791/easetup.exe",
+   "kind": "file",
+   "bytes": 26386944,
+   "sha256": "2aabba19cf3e240a2c5d61c81366132a894dda8372fdf413282f2ddd8baee91b"
+  },
+  {
+   "path": "_ide/Fujaba/FujabaToolSuite_Developer4_3_1.exe",
+   "kind": "file",
+   "bytes": 20217034,
+   "sha256": "61efc65051c6d36247a8e4988da111618cbb7b8ceb644fb2620c6883d113a4f6"
+  },
+  {
+   "path": "_ide/Fujaba/docs/10_Steps_To_Build_a_Fujaba_Plugin.pdf",
+   "kind": "file",
+   "bytes": 382228,
+   "sha256": "d459a96f3a3634d8ee0e5e21c67ecca0a6a6dab70868a6ed77e78b6697127051"
+  },
+  {
+   "path": "_ide/Fujaba/docs/AdaptingFujabaCodeGeneration.pdf",
+   "kind": "file",
+   "bytes": 406901,
+   "sha256": "a6a01c850af517477754568f9a5c8d6f1ee5070c221ff60bc3a84acaed941cd8"
+  },
+  {
+   "path": "_ide/Fujaba/docs/FujabaDiagramVisualization.pdf",
+   "kind": "file",
+   "bytes": 362581,
+   "sha256": "b9fd5ab6645106dfce02d6ce811b185883b27fb206a75e0551a92b045e560f56"
+  },
+  {
+   "path": "_ide/Fujaba/docs/FujabaDoc.pdf",
+   "kind": "file",
+   "bytes": 1162766,
+   "sha256": "e284f495b3673508fb9d9dbecbbeae3a1ed2d51dc10936f37cc4ef5741256140"
+  },
+  {
+   "path": "_ide/Fujaba/docs/codegenerierung.pdf",
+   "kind": "file",
+   "bytes": 1121508,
+   "sha256": "df532323e4c8aef57d94eb02a713705c85dff478434a4ff083a16f7b393a0f49"
+  },
+  {
+   "path": "_ide/Fujaba/Plug-In/AssocDetection.zip",
+   "kind": "file",
+   "bytes": 117511,
+   "sha256": "287e4cd68b6e96e0723693484ecbfaec55392262438b5663ab8a3c77be1d74f3"
+  },
+  {
+   "path": "_ide/Fujaba/Plug-In/EnginesGenerator.zip",
+   "kind": "file",
+   "bytes": 48509,
+   "sha256": "b47871860d48d33db615a5d3e0bdb2d8a94724777225f3f25fb3271bdbf59820"
+  },
+  {
+   "path": "_ide/Fujaba/Plug-In/InferenceEngine.zip",
+   "kind": "file",
+   "bytes": 530750,
+   "sha256": "4bd7aa7048577d19096c8fc2e5be24fa8d56f587cfa3625b99b64a793242f221"
+  },
+  {
+   "path": "_ide/Fujaba/Plug-In/JavaAST.zip",
+   "kind": "file",
+   "bytes": 50999,
+   "sha256": "007ca7a457648525426a8845b59937696f939ca9f9197c27c60469539351401d"
+  },
+  {
+   "path": "_ide/Fujaba/Plug-In/JavaParser.zip",
+   "kind": "file",
+   "bytes": 241863,
+   "sha256": "5adeac57148daf11d61f58d2d068cfb0fadda0c468aebac1464b398d1f1308eb"
+  },
+  {
+   "path": "_ide/Fujaba/Plug-In/MyPlugin.zip",
+   "kind": "file",
+   "bytes": 252138,
+   "sha256": "e5f18d356d243722ac69ab399ed1f9f0a2f682076893605d7c2e689d1600fb49"
+  },
+  {
+   "path": "_ide/Fujaba/Plug-In/NondisjunctionAston.zip",
+   "kind": "file",
+   "bytes": 677477,
+   "sha256": "dd6a33ef5e5fc919bd9fe29e0bde287a5f1135bed3ee4e29e75d997df04ab923"
+  },
+  {
+   "path": "_ide/Fujaba/Plug-In/PatternSpecification.zip",
+   "kind": "file",
+   "bytes": 437199,
+   "sha256": "ef0f51375a9d66fe1d3ea3b4e9fada0b67c45c5d2d35877dd9668e402e5d0daa"
+  },
+  {
+   "path": "_ide/Fujaba/Plug-In/PluginCreator.zip",
+   "kind": "file",
+   "bytes": 141171,
+   "sha256": "498f954d8b0e35a2e3dea1f1fbed311cb2dfff4ffaa6848d78eaa72b0e2ee161"
+  },
+  {
+   "path": "_ide/Fujaba/Plug-In/SVGGen.zip",
+   "kind": "file",
+   "bytes": 2360093,
+   "sha256": "1fcc3aa30b23831fbac0a1a190b1e87e3e31a420a97f5993eca6e065c3074eda"
+  },
+  {
+   "path": "_ide/Fujaba/Examples/elevator.fpr.gz",
+   "kind": "file",
+   "bytes": 63129,
+   "sha256": "7a72456c6f44d0ed85f97b0b0c057c20028419637b2c4bf9309a291cfa10e820"
+  },
+  {
+   "path": "_ide/JCreator/JCreator 3.10.exe",
+   "kind": "file",
+   "bytes": 3627008,
+   "sha256": "e14aab7c0f007d72a8fe3de58cdff0979a01777e3c4c64e933e61a5b1b89e51f"
+  },
+  {
+   "path": "_ide/JCreator/JCreatorPro25.zip",
+   "kind": "file",
+   "bytes": 2109965,
+   "sha256": "0290e07ba6d596228af068ba2dec4b5788f3376318fb8aacb06cbd3d475c9f52",
+   "needs_repack": true
+  },
+  {
+   "path": "_ide/JDeveloper/jdev_suite_122130_linux64-2.zip",
+   "kind": "file",
+   "bytes": 432104829,
+   "sha256": "194db8c0817313ccb6541f2e1982e072248fd087943fbe7f4f9ec03af5ab1fa3"
+  },
+  {
+   "path": "_ide/JDeveloper/jdev_suite_122130_linux64.bin",
+   "kind": "file",
+   "bytes": 2045438518,
+   "sha256": "1d1a1f96153e8d5b7c2d60224674de43691b5ccfa6314db6f97a00b77d09dd4f"
+  },
+  {
+   "path": "_ide/MagicDraw/MD_UML_155_CE_no_install.zip",
+   "kind": "file",
+   "bytes": 102515162,
+   "sha256": "6515421f1f633891cfad42b65fc44cd2e070e2d8c77ecd8e0978e88a5bc5539e"
+  },
+  {
+   "path": "_ide/MagicDraw/MD_UML_155_CE_win.exe",
+   "kind": "file",
+   "bytes": 140582198,
+   "sha256": "c121ae61d00376e7d4eba2999eb3482c839435c0c9aaf70f7885def1afe294cf"
+  },
+  {
+   "path": "_ide/MagicDraw/community_readme.html",
+   "kind": "file",
+   "bytes": 22438,
+   "sha256": "a0d89573aee32431541ef608905d8f91bf101c0a6addea3d835b803b7a7cc2ed"
+  },
+  {
+   "path": "_ide/MagicDraw/notes.html",
+   "kind": "file",
+   "bytes": 138937,
+   "sha256": "ffbaadacf5c8c533de32c71d5801886428cae8089185652c44416a6e56b79f33"
+  },
+  {
+   "path": "_ide/PoseidonCE_2_5_0_Installer.exe",
+   "kind": "file",
+   "bytes": 28346614,
+   "sha256": "a25ab8f289a5b0e786bcb46305ed872bc751d957d2eb65ea76841e6ab4b83251"
+  },
+  {
+   "path": "_ide/Savvion.zip",
+   "kind": "file",
+   "bytes": 45807931,
+   "sha256": "d6e3b8018c8e5f378f0fff7561fbea56f11acbe562bd0afb06f84697ac3ce137"
+  },
+  {
+   "path": "_ide/SoapUI/SoapUI-x64-5.4.0.sh",
+   "kind": "file",
+   "bytes": 148354437,
+   "sha256": "c983203901506408177b58318363afc4270cf133fab6406674d781c58fb5397e"
+  },
+  {
+   "path": "_ide/SoapUI/default-soapui-workspace.xml",
+   "kind": "file",
+   "bytes": 250,
+   "sha256": "47c9d487b0fb886773fc7336601adaa51a0efb503df412ced4b87050dd3d1b12"
+  },
+  {
+   "path": "_ide/SoapUI/soapui-settings.xml",
+   "kind": "file",
+   "bytes": 2215,
+   "sha256": "77e8f8280e3947d3329b4f8bd926089b29d06bab4dfcf45017ce32c47fd0c383"
+  },
+  {
+   "path": "_ide/Sun ONE Studio 5/j2sdk-1_4_1_02-windows-i586.exe",
+   "kind": "file",
+   "bytes": 37994678,
+   "sha256": "de04e669b396815d3dc10e2837ec25b67eec51660d8c8b8b542a02b11ef751fe"
+  },
+  {
+   "path": "_ide/Sun ONE Studio 5/s1s5u1se-win-en.exe",
+   "kind": "file",
+   "bytes": 199439109,
+   "sha256": "9da50d557180cc074ff80389b70cf68b6964c603047c71c7b0f63d0712067949"
+  },
+  {
+   "path": "_ide/V46135-01.iso",
+   "kind": "file",
+   "bytes": 4172283904,
+   "sha256": "14107114f3eece76d16e5ec3fee5f524b09f9829b0ac38474ee676ddd4d2b9c2"
+  },
+  {
+   "path": "_ide/V46138-01.iso",
+   "kind": "file",
+   "bytes": 359661568,
+   "sha256": "5c3d801cc94dfb89371ec78f3eaa1ba0c0705cc10c4bf37cead159a7f85a8ea5"
+  },
+  {
+   "path": "_ide/V8.0.1.316_x64_Win8_Win8.1.exe",
+   "kind": "file",
+   "bytes": 99391401,
+   "sha256": "2b76fd8019175eff2684050607f39001ea3e9c6b8bcf43e669d971d86a1070d5"
+  },
+  {
+   "path": "_ide/VS2012_ULT_esn.iso",
+   "kind": "file",
+   "bytes": 1647085568,
+   "sha256": "38f20269efc75e8d0cb8f49618f8c0d8e40260cbe869eae6a85a79378f37bc68"
+  },
+  {
+   "path": "_ide/abaguibuilder-1.8.1.exe",
+   "kind": "file",
+   "bytes": 8255707,
+   "sha256": "84e7e33837f4c379177d1a5924297c329386ba669dde62342e4f22744a167e6c"
+  },
+  {
+   "path": "_ide/bluej-310.msi",
+   "kind": "file",
+   "bytes": 7820496,
+   "sha256": "19f4fbff0f5e6a4d39a99f42a212b06c49fbcf23a1cbaac47a54bb140be61fa6"
+  },
+  {
+   "path": "_ide/creator-2_1-windows-ml.exe",
+   "kind": "file",
+   "bytes": 266420944,
+   "sha256": "085f1efe96b4e2307fe10f92259d53c50f2552a4523e2c295c85065bc8755268"
+  },
+  {
+   "path": "_ide/ffj_ce_win32.exe",
+   "kind": "file",
+   "bytes": 41977829,
+   "sha256": "efbef47aa77eac7852a2f807859c2742e6d128e65bee957c5431a5644d5a320c"
+  },
+  {
+   "path": "_ide/javafx_scenebuilder-1_1-windows.msi",
+   "kind": "file",
+   "bytes": 53578240,
+   "sha256": "106b1b51bfc975bf9c23311de12a98bca2a0798b2f5e0961aff4b742666bcf24"
+  },
+  {
+   "path": "_ide/javafx_scenebuilder-2_0-windows.msi",
+   "kind": "file",
+   "bytes": 58829312,
+   "sha256": "f258438a3b5bfe5d0c596ee0c1c7b22fd70aeb734a575f9cadae453ee9864f37"
+  },
+  {
+   "path": "_ide/nvu-1.0-win32-installer-full.exe",
+   "kind": "file",
+   "bytes": 6890528,
+   "sha256": "110b1029d69fd32af4bf0d230603cb97e44f0c0409ee953a16c70dc5dbef5cb0"
+  },
+  {
+   "path": "_ide/spring-tool-suite-3.9.11.RELEASE-e4.12.0-win32-x86_64.zip",
+   "kind": "file",
+   "bytes": 428500846,
+   "sha256": "d4d0f3d30ac8fe715c1b4889080f218547755c2618ac4e5e17f090dbb943aa11"
+  },
+  {
+   "path": "_ide/vpumlse_20040705.exe",
+   "kind": "file",
+   "bytes": 80768684,
+   "sha256": "4324ec5ba9b6e8c177c67d9323aebe89256eabeccfcf8bbad936e9d196e43c0b"
+  }
+ ],
+ "sensitive": [
+  "_ide/Borland Together Architect v1.0/educationz/keygen.jar",
+  "_ide/Borland Together Architect v1.0/educationz/ror.wri",
+  "_ide/Enterprise.Architect.v6.1.791/educationz/EA.exe",
+  "_ide/Enterprise.Architect.v6.1.791/educationz/ngen.nfo",
+  "_ide/Sun ONE Studio 5/file_id.diz",
+  "_ide/Sun ONE Studio 5/s1s5u1se-win-en.exe.info"
+ ],
+ "notes": [
+  {
+   "path": "_ide/JCreator/JCreatorPro25.zip",
+   "note": "zip con KEY.exe/file_id.diz: se publica una copia limpia"
+  }
+ ],
+ "total_bytes": 12882028033
+}

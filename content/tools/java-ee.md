@@ -5,7 +5,7 @@ year: 2005
 category: "lenguaje"
 tags: ["java-ee", "j2ee", "servlets", "jsp", "ejb", "glassfish", "sun", "oracle"]
 context: "La plataforma empresarial de Java: J2EE 1.4, Java EE 5 y 7, Java Enterprise System y los SDK de referencia con GlassFish. Servlets, JSP, EJB y servicios web."
-related: ["java-se", "javafx", "netbeans", "eclipse", "oracle-database"]
+related: ["java-se", "javafx", "netbeans", "eclipse", "oracle-database", "sun-java-studio-creator", "jdeveloper", "soapui", "jakarta-struts", "oepe"]
 published: true
 ---
 

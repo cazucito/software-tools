@@ -25,3 +25,7 @@ Lo probé en la época en que los editores modernos se disputaban el escritorio,
 ## El cierre
 
 GitHub archivó Atom en diciembre de 2022. Su código sigue disponible — la historia de los editores le debe, al menos, el experimento.
+
+## La copia conservada
+
+Se conserva **AtomSetup-x64.exe** (1.29.0, 2018) — disponible en las descargas de esta ficha.

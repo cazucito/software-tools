@@ -1,0 +1,28 @@
+{
+  "variorum": "0.1",
+  "id": "urn:variorum:sha256:d6e3b8018c8e5f378f0fff7561fbea56f11acbe562bd0afb06f84697ac3ce137",
+  "artifact": {
+    "digest": "sha256:d6e3b8018c8e5f378f0fff7561fbea56f11acbe562bd0afb06f84697ac3ce137",
+    "size": 45807931,
+    "mediaType": "application/zip",
+    "name": "savvion-process-modeler-2003.zip"
+  },
+  "scheme": {
+    "name": "custom",
+    "version": "Savvion Process Modeler"
+  },
+  "created": "2026-12-06T12:05:29-06:00",
+  "producer": {
+    "name": "software-tools",
+    "kind": "software",
+    "software": {
+      "name": "ops/tools/variorum_record.py",
+      "version": "1.0.0"
+    }
+  },
+  "extensions": {
+    "variorum:conformance": [
+      "core"
+    ]
+  }
+}

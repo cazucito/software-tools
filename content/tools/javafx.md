@@ -5,7 +5,7 @@ year: 2012
 category: "lenguaje"
 tags: ["javafx", "ui", "rich-client", "sun", "oracle", "openjfx"]
 context: "El toolkit de interfaces de Java: de JavaFX Script a la API Java de la era 2.x. SDK, runtime, samples y el Scene Builder de la etapa Sun/Oracle."
-related: ["java-se", "java-ee", "netbeans"]
+related: ["java-se", "java-ee", "netbeans", "scene-builder"]
 published: true
 ---
 

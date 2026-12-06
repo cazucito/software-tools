@@ -1,0 +1,28 @@
+{
+  "variorum": "0.1",
+  "id": "urn:variorum:sha256:bbc3f0fe58bb02295a8674b9a7d7d3247e89302db7d809c17ad1294296948139",
+  "artifact": {
+    "digest": "sha256:bbc3f0fe58bb02295a8674b9a7d7d3247e89302db7d809c17ad1294296948139",
+    "size": 485463465,
+    "mediaType": "application/zip",
+    "name": "oepe-12.1.2.3-kepler-distro-win32-x86_64.zip"
+  },
+  "scheme": {
+    "name": "custom",
+    "version": "OEPE 12.1.2.3"
+  },
+  "created": "2026-12-06T12:13:03-06:00",
+  "producer": {
+    "name": "software-tools",
+    "kind": "software",
+    "software": {
+      "name": "ops/tools/variorum_record.py",
+      "version": "1.0.0"
+    }
+  },
+  "extensions": {
+    "variorum:conformance": [
+      "core"
+    ]
+  }
+}

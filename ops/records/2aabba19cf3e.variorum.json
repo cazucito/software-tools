@@ -1,0 +1,28 @@
+{
+  "variorum": "0.1",
+  "id": "urn:variorum:sha256:2aabba19cf3e240a2c5d61c81366132a894dda8372fdf413282f2ddd8baee91b",
+  "artifact": {
+    "digest": "sha256:2aabba19cf3e240a2c5d61c81366132a894dda8372fdf413282f2ddd8baee91b",
+    "size": 26386944,
+    "mediaType": "application/x-msdownload",
+    "name": "easetup-6.1.791.exe"
+  },
+  "scheme": {
+    "name": "custom",
+    "version": "Enterprise Architect 6.1.791"
+  },
+  "created": "2026-12-06T12:03:49-06:00",
+  "producer": {
+    "name": "software-tools",
+    "kind": "software",
+    "software": {
+      "name": "ops/tools/variorum_record.py",
+      "version": "1.0.0"
+    }
+  },
+  "extensions": {
+    "variorum:conformance": [
+      "core"
+    ]
+  }
+}
