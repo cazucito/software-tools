@@ -27,3 +27,6 @@ __pycache__/
 
 # material sensible (keygens, cracks, NFOs): nunca se publica
 _private/
+
+# Java inventory hash cache (regenerable)
+ops/reports/.dev-java-sha256.json
