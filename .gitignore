@@ -37,4 +37,5 @@ ops/reports/java-upload-state.json
 ops/reports/java-serve-verify.log
 ops/reports/lib-ide-upload.log
 ops/reports/lib-ide-upload-state.json
+ops/reports/*-upload-manifest-state.json
 ops/reports/lib-ide-verify.log
