@@ -1,0 +1,28 @@
+{
+  "variorum": "0.1",
+  "id": "urn:variorum:sha256:04e0e238bccf35dd729000e50236536bd63612c0049c421c4481305e5e1cb6b5",
+  "artifact": {
+    "digest": "sha256:04e0e238bccf35dd729000e50236536bd63612c0049c421c4481305e5e1cb6b5",
+    "size": 60278544,
+    "mediaType": "application/x-msdownload",
+    "name": "jdk-1_5_0_05-windows-i586-p.exe"
+  },
+  "scheme": {
+    "name": "custom",
+    "version": "JDK 5u5"
+  },
+  "created": "2026-12-06T10:10:52-06:00",
+  "producer": {
+    "name": "software-tools",
+    "kind": "software",
+    "software": {
+      "name": "ops/tools/variorum_record.py",
+      "version": "1.0.0"
+    }
+  },
+  "extensions": {
+    "variorum:conformance": [
+      "core"
+    ]
+  }
+}

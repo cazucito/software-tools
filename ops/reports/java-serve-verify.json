@@ -1,0 +1,760 @@
+{
+  "items": {
+    "j2eesdk-1_4_2005Q1-windows.exe": {
+      "slug": "java-ee",
+      "bytes": 115129045,
+      "sha256": "b228ffb92f1316feb01bf66e1ba25549bfb525d9149eceddb5a5bf38a50ef209",
+      "size_ok": true,
+      "hash_ok": true,
+      "record": "b228ffb92f13.variorum.json",
+      "seconds": 11.0
+    },
+    "javaee-5_0-fr-spec.zip": {
+      "slug": "java-ee",
+      "bytes": 763877,
+      "sha256": "56f59618de77c0608e232cce4d9f53b22bbba15d8219f3ac98500f49e88b61b3",
+      "size_ok": true,
+      "hash_ok": true,
+      "record": "56f59618de77.variorum.json",
+      "seconds": 0.7
+    },
+    "java_app_platform_sdk-5_08-windows-nojdk.exe": {
+      "slug": "java-ee",
+      "bytes": 140967916,
+      "sha256": "f9aaa3e3b0f584d4ee7de80679f48ba4234bd9d62ca009df970c6c1687b47747",
+      "size_ok": true,
+      "hash_ok": true,
+      "record": "f9aaa3e3b0f5.variorum.json",
+      "seconds": 13.3
+    },
+    "java_ee_sdk-7-jdk7-windows-x64-ml.exe": {
+      "slug": "java-ee",
+      "bytes": 226735466,
+      "sha256": "701d73d1e917a084665170b60d2ba4d4a91f623c9e6bc8e3dbd26bc16353a325",
+      "size_ok": true,
+      "hash_ok": true,
+      "record": "701d73d1e917.variorum.json",
+      "seconds": 20.5
+    },
+    "java_ee_sdk-7-windows-ml.exe": {
+      "slug": "java-ee",
+      "bytes": 105337570,
+      "sha256": "9c2db655de943fb3b0633fd7c5c89398bf18f242486b87d27dcf9e5548ca0c82",
+      "size_ok": true,
+      "hash_ok": true,
+      "record": "9c2db655de94.variorum.json",
+      "seconds": 10.0
+    },
+    "java_es-5-ga-windows-x86.zip": {
+      "slug": "java-ee",
+      "bytes": 513222539,
+      "sha256": "c6c056174e79423c6c6e6ea3204e6e6b6815981cf094b499c30a1290601789a4",
+      "size_ok": true,
+      "hash_ok": true,
+      "record": "c6c056174e79.variorum.json",
+      "seconds": 46.0
+    },
+    "java_es-5u1-ga-solaris-x86.zip": {
+      "slug": "java-ee",
+      "bytes": 714689438,
+      "sha256": "85c57b9a3b93dc09176e70667568c66a244870e10801188502b968306be9bfa1",
+      "size_ok": true,
+      "hash_ok": true,
+      "record": "85c57b9a3b93.variorum.json",
+      "seconds": 63.8
+    },
+    "j2sdk-1_4_1_02-windows-i586.exe": {
+      "slug": "java-se",
+      "bytes": 37994678,
+      "sha256": "de04e669b396815d3dc10e2837ec25b67eec51660d8c8b8b542a02b11ef751fe",
+      "size_ok": true,
+      "hash_ok": true,
+      "record": "de04e669b396.variorum.json",
+      "seconds": 4.1
+    },
+    "j2sdk-1_4_2_04-nb-3_6-bin-windows.exe": {
+      "slug": "java-se",
+      "bytes": 97293845,
+      "sha256": "4c816a8621c8b5f7285fb90bf5f268132de0b6386704b5fcac2a380d57ed0586",
+      "size_ok": true,
+      "hash_ok": true,
+      "record": "4c816a8621c8.variorum.json",
+      "seconds": 9.2
+    },
+    "j2sdk-1_4_2_05-windows-i586-p.exe": {
+      "slug": "java-se",
+      "bytes": 53570421,
+      "sha256": "9ae0c7a90c5656e592a5e4bd90261b577e4689be2c3ac9488d3985b16e40e394",
+      "size_ok": true,
+      "hash_ok": true,
+      "record": "9ae0c7a90c56.variorum.json",
+      "seconds": 5.5
+    },
+    "jdk-10.0.2_windows-x64_bin.exe": {
+      "slug": "java-se",
+      "bytes": 409204592,
+      "sha256": "bd2aa173db14789ac0369ab32bf929679760cae9e04d751d5f914ac3ad36c129",
+      "size_ok": true,
+      "hash_ok": true,
+      "record": "bd2aa173db14.variorum.json",
+      "seconds": 36.2
+    },
+    "jdk-1_5_0-doc.zip": {
+      "slug": "java-se",
+      "bytes": 45635523,
+      "sha256": "48b98ef0746278da2c6a32649608ec06729529fc4c9ea5d8584aa2b1acf0634e",
+      "size_ok": true,
+      "hash_ok": true,
+      "record": "48b98ef07462.variorum.json",
+      "seconds": 4.7
+    },
+    "jdk-1_5_0_10-windows-i586-p.exe": {
+      "slug": "java-se",
+      "bytes": 53078048,
+      "sha256": "afcacb8351bc47755f6692a0ff6c30122eb1b36a26c6dc43983907f741bff3ee",
+      "size_ok": true,
+      "hash_ok": true,
+      "record": "afcacb8351bc.variorum.json",
+      "seconds": 5.4
+    },
+    "jdk-1_5_0_16-windows-i586-p.exe": {
+      "slug": "java-se",
+      "bytes": 54333208,
+      "sha256": "8d5198d3e3681cb34a08679afa998539ac82c4da623b51a6f05fb6d8160f6f85",
+      "size_ok": true,
+      "hash_ok": true,
+      "record": "8d5198d3e368.variorum.json",
+      "seconds": 5.5
+    },
+    "jdk-1_5_0_05-nb-4_1-win-ml.exe": {
+      "slug": "java-se",
+      "bytes": 134179997,
+      "sha256": "6563c937e146385a89860cabc83c15c9401bfd58c1978d9505f88b8f07a4ccc9",
+      "size_ok": true,
+      "hash_ok": true,
+      "record": "6563c937e146.variorum.json",
+      "seconds": 12.6
+    },
+    "jdk-1_5_0_05-windows-i586-p.exe": {
+      "slug": "java-se",
+      "bytes": 60278544,
+      "sha256": "04e0e238bccf35dd729000e50236536bd63612c0049c421c4481305e5e1cb6b5",
+      "size_ok": true,
+      "hash_ok": true,
+      "record": "04e0e238bccf.variorum.json",
+      "seconds": 6.1
+    },
+    "jdk-1_5_0_06-windows-i586-p.exe": {
+      "slug": "java-se",
+      "bytes": 62765328,
+      "sha256": "a646c273842502da48d0a188325c619ccf58df9e596a8f9dabf55760f26bc7f3",
+      "size_ok": true,
+      "hash_ok": true,
+      "record": "a646c2738425.variorum.json",
+      "seconds": 6.2
+    },
+    "jdk-1_5_0_07-nb-5_0-win-ml.exe": {
+      "slug": "java-se",
+      "bytes": 160674865,
+      "sha256": "9fb3ebf5c54e443dd5195ad2f3f569b34382fcd9729a2850a027fa42b65b3997",
+      "size_ok": true,
+      "hash_ok": true,
+      "record": "9fb3ebf5c54e.variorum.json",
+      "seconds": 14.7
+    },
+    "jdk-6-doc.zip": {
+      "slug": "java-se",
+      "bytes": 54898268,
+      "sha256": "30df77761591681cbb259dce028a728926813fcd18e7f87ad9631f64fe7f08bd",
+      "size_ok": true,
+      "hash_ok": true,
+      "record": "30df77761591.variorum.json",
+      "seconds": 5.6
+    },
+    "jdk-6u10-windows-i586-p.exe": {
+      "slug": "java-se",
+      "bytes": 76502424,
+      "sha256": "d13bf8a9cd49cab15b70651262a83156f5edae666f85192622c12b8f4d285995",
+      "size_ok": true,
+      "hash_ok": true,
+      "record": "d13bf8a9cd49.variorum.json",
+      "seconds": 7.5
+    },
+    "jdk-6u10-docs.zip": {
+      "slug": "java-se",
+      "bytes": 58890428,
+      "sha256": "429e805af7d8c01f357e3ae2c600a0913b17f207b35f7f9f3b22cdcea6476481",
+      "size_ok": true,
+      "hash_ok": true,
+      "record": "429e805af7d8.variorum.json",
+      "seconds": 5.9
+    },
+    "jdk-6u12-linux-x64.bin": {
+      "slug": "java-se",
+      "bytes": 80238916,
+      "sha256": "292d4389bdc6a53c24ea66410284e29a43cc0609b922833329c40865ce1b79b6",
+      "size_ok": true,
+      "hash_ok": true,
+      "record": "292d4389bdc6.variorum.json",
+      "seconds": 8.1
+    },
+    "jre-6u12-linux-x64.bin": {
+      "slug": "java-se",
+      "bytes": 19648520,
+      "sha256": "43fce99a70cf75714d748e2905323ad8d9f3607fe6766501f3dd258e4c161836",
+      "size_ok": true,
+      "hash_ok": true,
+      "record": "43fce99a70cf.variorum.json",
+      "seconds": 2.4
+    },
+    "jdk-6u13-javafx-1_1_1-windows-i586.exe": {
+      "slug": "java-se",
+      "bytes": 120546656,
+      "sha256": "57b15ddecd9891d7ffff192e5e3efd745aa44046817edfe0b53377337a8526e2",
+      "size_ok": true,
+      "hash_ok": true,
+      "record": "57b15ddecd98.variorum.json",
+      "seconds": 11.3
+    },
+    "jdk-6u13-windows-i586-p.exe": {
+      "slug": "java-se",
+      "bytes": 76658072,
+      "sha256": "0463bd7a72eeca2ffd7283ac4f23c4b9c7d4ad0cd20d7b476eeef1459924bf69",
+      "size_ok": true,
+      "hash_ok": true,
+      "record": "0463bd7a72ee.variorum.json",
+      "seconds": 7.5
+    },
+    "jdk-6u14-javafx-1_2-windows-i586.exe": {
+      "slug": "java-se",
+      "bytes": 124216720,
+      "sha256": "8866e4a41be62bfe0f583d5ae0eca2697305dfc7cbf26d0f8fc5bc929431ec78",
+      "size_ok": true,
+      "hash_ok": true,
+      "record": "8866e4a41be6.variorum.json",
+      "seconds": 11.5
+    },
+    "jdk-6u17-windows-i586.exe": {
+      "slug": "java-se",
+      "bytes": 77125400,
+      "sha256": "4cdf41dc0488ad59bb70b9544f50b36bd7075b48ec40e157cd776bcd27d8b4f8",
+      "size_ok": true,
+      "hash_ok": true,
+      "record": "4cdf41dc0488.variorum.json",
+      "seconds": 7.6
+    },
+    "jdk-6u17-windows-x64.exe": {
+      "slug": "java-se",
+      "bytes": 68336920,
+      "sha256": "739325f051e29c8a06a0652dc8629254ef625fa4db66dd24c49ff18d846beedd",
+      "size_ok": true,
+      "hash_ok": true,
+      "record": "739325f051e2.variorum.json",
+      "seconds": 6.8
+    },
+    "jdk-6u3-windows-i586-p.exe": {
+      "slug": "java-se",
+      "bytes": 68830616,
+      "sha256": "b5b3eb87d7cded325c4aacc239ddc4f3b7eb487a00552ad6f02136acedeedde6",
+      "size_ok": true,
+      "hash_ok": true,
+      "record": "b5b3eb87d7cd.variorum.json",
+      "seconds": 6.9
+    },
+    "jdk-6u7-windows-i586-p.exe": {
+      "slug": "java-se",
+      "bytes": 81208728,
+      "sha256": "c77f8634ab71797c0278adc1f787608b50aa8d3afb8ae62fedafc0aeda91d488",
+      "size_ok": true,
+      "hash_ok": true,
+      "record": "c77f8634ab71.variorum.json",
+      "seconds": 8.1
+    },
+    "jdk-7-fcs-bin-b147-windows-i586-27_jun_2011.exe": {
+      "slug": "java-se",
+      "bytes": 83345288,
+      "sha256": "30c61e33d07f553b673df4a5a2f7242d51d6d61b5a63b6924f0bd1dc042e8830",
+      "size_ok": true,
+      "hash_ok": true,
+      "record": "30c61e33d07f.variorum.json",
+      "seconds": 8.3
+    },
+    "jdk-7-fcs-bin-b147-windows-x64-27_jun_2011.exe": {
+      "slug": "java-se",
+      "bytes": 84144520,
+      "sha256": "51afca2ed6d74b86d9b8f613609b28b850f5610fe831ff52e30b34fbce8e78bc",
+      "size_ok": true,
+      "hash_ok": true,
+      "record": "51afca2ed6d7.variorum.json",
+      "seconds": 8.3
+    },
+    "jdk-7u11-windows-x64.exe": {
+      "slug": "java-se",
+      "bytes": 94800280,
+      "sha256": "3159bd768c4cca9730bec44caed5c3163d9f8a5e4eeaf239b17efd46be6a8fcf",
+      "size_ok": true,
+      "hash_ok": true,
+      "record": "3159bd768c4c.variorum.json",
+      "seconds": 9.2
+    },
+    "jdk-7u2-windows-i586.exe": {
+      "slug": "java-se",
+      "bytes": 88125328,
+      "sha256": "743428c4047fd25a0242c869d9be2f382f13922d2801a8fd5f1adc5bbd9853ac",
+      "size_ok": true,
+      "hash_ok": true,
+      "record": "743428c4047f.variorum.json",
+      "seconds": 8.5
+    },
+    "jdk-7u2-windows-x64.exe": {
+      "slug": "java-se",
+      "bytes": 91590032,
+      "sha256": "01cd8e27ab5c4f88e71d7b618d43ba7a332ad5a46731e0eb3bee27644ed54d6f",
+      "size_ok": true,
+      "hash_ok": true,
+      "record": "01cd8e27ab5c.variorum.json",
+      "seconds": 9.1
+    },
+    "jdk-7u2-apidocs.zip": {
+      "slug": "java-se",
+      "bytes": 60351373,
+      "sha256": "85960d0d70ebf981bdb6e8e19b462821120f7d6735975b102c5d5bf26a9b3124",
+      "size_ok": true,
+      "hash_ok": true,
+      "record": "85960d0d70eb.variorum.json",
+      "seconds": 6.0
+    },
+    "jdk-7u21-windows-i586.exe": {
+      "slug": "java-se",
+      "bytes": 93300120,
+      "sha256": "563b79619b8df370a7cd5ce66ad7e9095fba23a33bad455fb9fbce1e422aea1a",
+      "size_ok": true,
+      "hash_ok": true,
+      "record": "563b79619b8d.variorum.json",
+      "seconds": 9.1
+    },
+    "jdk-7u21-windows-x64.exe": {
+      "slug": "java-se",
+      "bytes": 94973848,
+      "sha256": "fe70ca8ea1a86f6950a2bca966733f274d00a8ed23ac54457c5fbe76833f71e9",
+      "size_ok": true,
+      "hash_ok": true,
+      "record": "fe70ca8ea1a8.variorum.json",
+      "seconds": 9.0
+    },
+    "jdk-7u4-windows-i586.exe": {
+      "slug": "java-se",
+      "bytes": 92242888,
+      "sha256": "f00f0a8005019d73486b1289a57eb31e8ebd087735f9875b21919c7f9fe4b989",
+      "size_ok": true,
+      "hash_ok": true,
+      "record": "f00f0a800501.variorum.json",
+      "seconds": 8.7
+    },
+    "jdk-7u4-windows-x64.exe": {
+      "slug": "java-se",
+      "bytes": 96813000,
+      "sha256": "06af435562b90b33229eae7ed345579485054da9c6af8a67d1a64ade92ef2c34",
+      "size_ok": true,
+      "hash_ok": true,
+      "record": "06af435562b9.variorum.json",
+      "seconds": 9.2
+    },
+    "jdk-7u45-windows-i586.exe": {
+      "slug": "java-se",
+      "bytes": 129487776,
+      "sha256": "ca5f31b89fdb00b64e4438f55a8bfd3c9a28af3961bd8fc59e2892ec575b0536",
+      "size_ok": true,
+      "hash_ok": true,
+      "record": "ca5f31b89fdb.variorum.json",
+      "seconds": 12.3
+    },
+    "jdk-7u5-windows-x64.exe": {
+      "slug": "java-se",
+      "bytes": 96842240,
+      "sha256": "fb2d206a0378978d075ce58cf07686df4b3b4da5d6db2d71f8092c4d0dd1860f",
+      "size_ok": true,
+      "hash_ok": true,
+      "record": "fb2d206a0378.variorum.json",
+      "seconds": 9.3
+    },
+    "jdk-7u67-windows-x64.exe": {
+      "slug": "java-se",
+      "bytes": 135998368,
+      "sha256": "0be446aaeb448fa3e281a747a914b9d51249a3148b8787814663091553f51e39",
+      "size_ok": true,
+      "hash_ok": true,
+      "record": "0be446aaeb44.variorum.json",
+      "seconds": 12.6
+    },
+    "jdk-7u75-windows-x64.exe": {
+      "slug": "java-se",
+      "bytes": 135816096,
+      "sha256": "6c73c6e568c9bf29be1d5a97cb42e40e932aa1e9df91be7f9c250086f25c340c",
+      "size_ok": true,
+      "hash_ok": true,
+      "record": "6c73c6e568c9.variorum.json",
+      "seconds": 12.7
+    },
+    "jdk-7u80-windows-i586.exe": {
+      "slug": "java-se",
+      "bytes": 145071008,
+      "sha256": "2e7b7976e59231f17ccd93ae28de547b2e31cb0c95544d4ee4de6a4785869355",
+      "size_ok": true,
+      "hash_ok": true,
+      "record": "2e7b7976e592.variorum.json",
+      "seconds": 13.6
+    },
+    "jdk-7u80-windows-x64.exe": {
+      "slug": "java-se",
+      "bytes": 146893216,
+      "sha256": "4a0f77910f1373f526d6732896b870bc96f2a83e32d8390549331b602482f4ee",
+      "size_ok": true,
+      "hash_ok": true,
+      "record": "4a0f77910f13.variorum.json",
+      "seconds": 13.7
+    },
+    "jdk-8-windows-x64-demos.zip": {
+      "slug": "java-se",
+      "bytes": 57180603,
+      "sha256": "ba010966c4858116274c1998f0c4f30d953762be0f45be6b5f411a7678f12d79",
+      "size_ok": true,
+      "hash_ok": true,
+      "record": "ba010966c485.variorum.json",
+      "seconds": 5.9
+    },
+    "jdk-8-windows-x64.exe": {
+      "slug": "java-se",
+      "bytes": 162675600,
+      "sha256": "d955be6b2bcff336634792035651463453c689d7873585c382590518fd65a7e4",
+      "size_ok": true,
+      "hash_ok": true,
+      "record": "d955be6b2bcf.variorum.json",
+      "seconds": 14.9
+    },
+    "jdk-8u111-windows-x64.exe": {
+      "slug": "java-se",
+      "bytes": 204090936,
+      "sha256": "259caf1052673573096bb27b0ee10a8e97734461483856be1a81aa4130c3fe29",
+      "size_ok": true,
+      "hash_ok": true,
+      "record": "259caf105267.variorum.json",
+      "seconds": 18.7
+    },
+    "jdk-8u144-windows-i586.exe": {
+      "slug": "java-se",
+      "bytes": 200214072,
+      "sha256": "f2c6657812986aa4b992173da495cdc3620edcdc26927860d7d920958f12575c",
+      "size_ok": true,
+      "hash_ok": true,
+      "record": "f2c665781298.variorum.json",
+      "seconds": 18.3
+    },
+    "jdk-8u144-windows-x64.exe": {
+      "slug": "java-se",
+      "bytes": 207382584,
+      "sha256": "be9f6e920f817757ce1913c9c3f0a5d63046c720f37a95e4a14450a179f48a18",
+      "size_ok": true,
+      "hash_ok": true,
+      "record": "be9f6e920f81.variorum.json",
+      "seconds": 19.0
+    },
+    "jdk-8u20-windows-i586-demos.zip": {
+      "slug": "java-se",
+      "bytes": 63256767,
+      "sha256": "fd672c4dddd4e198f027aa48a1cf2125728282317ac86b970841f4141e613386",
+      "size_ok": true,
+      "hash_ok": true,
+      "record": "fd672c4dddd4.variorum.json",
+      "seconds": 6.2
+    },
+    "jdk-8u20-windows-i586.exe": {
+      "slug": "java-se",
+      "bytes": 168905120,
+      "sha256": "ab219d572bbecd860dd01c86c15ede333073192dcdfb1c8ea31ba02e54c42aad",
+      "size_ok": true,
+      "hash_ok": true,
+      "record": "ab219d572bbe.variorum.json",
+      "seconds": 15.7
+    },
+    "jdk-8u20-windows-x64-demos.zip": {
+      "slug": "java-se",
+      "bytes": 63367099,
+      "sha256": "f51bdecc336190d8bf328989ffc5429f9ca0d12838af47b84aafbad9670fb890",
+      "size_ok": true,
+      "hash_ok": true,
+      "record": "f51bdecc3361.variorum.json",
+      "seconds": 6.3
+    },
+    "jdk-8u20-windows-x64.exe": {
+      "slug": "java-se",
+      "bytes": 181484960,
+      "sha256": "0032682fe2c145fb2f874f38c7808b6ce0ad2b1855bd6455d921efb45491f38f",
+      "size_ok": true,
+      "hash_ok": true,
+      "record": "0032682fe2c1.variorum.json",
+      "seconds": 16.7
+    },
+    "jdk-8u221-windows-x64.exe": {
+      "slug": "java-se",
+      "bytes": 225811416,
+      "sha256": "405700bc89e3f3d76bfc247900bb1ceaa4d90e46bae92ab541809c1c77e46cda",
+      "size_ok": true,
+      "hash_ok": true,
+      "record": "405700bc89e3.variorum.json",
+      "seconds": 20.6
+    },
+    "jdk-8u25-windows-x64.exe": {
+      "slug": "java-se",
+      "bytes": 177856928,
+      "sha256": "b68acf3048672b7e744fe8d0d2dcf201c6aacedb75fb8ed90db23a806fc47c2b",
+      "size_ok": true,
+      "hash_ok": true,
+      "record": "b68acf304867.variorum.json",
+      "seconds": 16.4
+    },
+    "jdk-8u261-windows-x64.exe": {
+      "slug": "java-se",
+      "bytes": 174353032,
+      "sha256": "5517cfb640fa2cb93a5088bebb08be2cbdd23859e051756223c7c554559942d5",
+      "size_ok": true,
+      "hash_ok": true,
+      "record": "5517cfb640fa.variorum.json",
+      "seconds": 16.1
+    },
+    "jdk-8u291-windows-x64.exe": {
+      "slug": "java-se",
+      "bytes": 176876296,
+      "sha256": "9372a0abf33b38ce8afe31491af0e0b6fecb8b3705a2537709aaabd4ece7ee41",
+      "size_ok": true,
+      "hash_ok": true,
+      "record": "9372a0abf33b.variorum.json",
+      "seconds": 16.2
+    },
+    "jdk-8u31-windows-x64.exe": {
+      "slug": "java-se",
+      "bytes": 178639264,
+      "sha256": "dc591730239668f9b832e0d285b6968114b0836ca2723a7020a9ddaffb7aecf7",
+      "size_ok": true,
+      "hash_ok": true,
+      "record": "dc5917302396.variorum.json",
+      "seconds": 16.5
+    },
+    "jdk-8u40-windows-x64-demos.zip": {
+      "slug": "java-se",
+      "bytes": 56627589,
+      "sha256": "28b0ddca6a67cb0e858520e64afe1d6df42309b20798e59975eb357211dce92f",
+      "size_ok": true,
+      "hash_ok": true,
+      "record": "28b0ddca6a67.variorum.json",
+      "seconds": 5.8
+    },
+    "jdk-8u40-windows-x64.exe": {
+      "slug": "java-se",
+      "bytes": 188943264,
+      "sha256": "eace547fb45166b350709bdfec0c7cbc31fd8a9d762acb65eb159f0ea64e441e",
+      "size_ok": true,
+      "hash_ok": true,
+      "record": "eace547fb451.variorum.json",
+      "seconds": 17.5
+    },
+    "jre-8u60-windows-x64.exe": {
+      "slug": "java-se",
+      "bytes": 56501344,
+      "sha256": "40e0b9ba6dcd2ca218e75e2c3f327c4ef187bf03e541c856b21123764d109ba5",
+      "size_ok": true,
+      "hash_ok": true,
+      "record": "40e0b9ba6dcd.variorum.json",
+      "seconds": 5.8
+    },
+    "jdk-8u72-linux-x64-demos.rpm": {
+      "slug": "java-se",
+      "bytes": 55270927,
+      "sha256": "656083e25bfc576416cd0ab7797efe5008063646b23c0333b149ed1ce3f81d38",
+      "size_ok": true,
+      "hash_ok": true,
+      "record": "656083e25bfc.variorum.json",
+      "seconds": 5.7
+    },
+    "jdk-8u72-linux-x64.rpm": {
+      "slug": "java-se",
+      "bytes": 160172211,
+      "sha256": "73c3815e3944769d276909a5e5d030b9eb74250a035fb0a6ee0567173874d94c",
+      "size_ok": true,
+      "hash_ok": true,
+      "record": "73c3815e3944.variorum.json",
+      "seconds": 15.0
+    },
+    "jdk-8u77-windows-amd64-glassfish-tree.zip": {
+      "slug": "java-se",
+      "bytes": 192439619,
+      "sha256": "5e1521e155343c9a5dc0375998e610414d8f15f3fe2600f72770bdb10d8e29bb",
+      "size_ok": true,
+      "hash_ok": true,
+      "record": "5e1521e15534.variorum.json",
+      "seconds": 17.7
+    },
+    "javaws-1_0_1_02-win-int-rt.exe": {
+      "slug": "java-se",
+      "bytes": 8717824,
+      "sha256": "2b73993b8312091463c0eb3918496160b39731e2c57503b799a8223e5fe9ef0f",
+      "size_ok": true,
+      "hash_ok": true,
+      "record": "2b73993b8312.variorum.json",
+      "seconds": 1.5
+    },
+    "OpenJDK11U-jdk_x64_windows_hotspot_11.0.12_7.msi": {
+      "slug": "java-se",
+      "bytes": 174997504,
+      "sha256": "80546d8a36ad0cdf69305f72f42465093b9d0388f45819b05cc640ecd1310b32",
+      "size_ok": true,
+      "hash_ok": true,
+      "record": "80546d8a36ad.variorum.json",
+      "seconds": 16.2
+    },
+    "jdk-11.0.12.7-hotspot-windows-x64-tree.zip": {
+      "slug": "java-se",
+      "bytes": 199087036,
+      "sha256": "059585c07cd55f706c76d8c83c1ff6b512f953ae8cd597e07c56e8c9b6f99df0",
+      "size_ok": true,
+      "hash_ok": true,
+      "record": "059585c07cd5.variorum.json",
+      "seconds": 17.9
+    },
+    "OpenJDK11U-jdk_x64_windows_hotspot_11.0.22_7.zip": {
+      "slug": "java-se",
+      "bytes": 198761499,
+      "sha256": "e94c4fd8d408814d8cef879699e7c3d250df197f7b39fad11451a64684312fcc",
+      "size_ok": true,
+      "hash_ok": true,
+      "record": "e94c4fd8d408.variorum.json",
+      "seconds": 18.3
+    },
+    "OpenJDK11U-jre_x64_windows_hotspot_11.0.22_7.zip": {
+      "slug": "java-se",
+      "bytes": 43300460,
+      "sha256": "a2f404d6ce8a1911a0e8c8fd940643f3b0227a205e3bed5f521a48d0fcc14cf2",
+      "size_ok": true,
+      "hash_ok": true,
+      "record": "a2f404d6ce8a.variorum.json",
+      "seconds": 4.6
+    },
+    "OpenJDK17U-jdk_x64_windows_hotspot_17.0.10_7.zip": {
+      "slug": "java-se",
+      "bytes": 190017592,
+      "sha256": "fa963bc6fa54c3537c663d444c7bb4aa8ae9939cba8fadaf672311f352835060",
+      "size_ok": true,
+      "hash_ok": true,
+      "record": "fa963bc6fa54.variorum.json",
+      "seconds": 17.3
+    },
+    "OpenJDK17U-jre_x64_windows_hotspot_17.0.10_7.zip": {
+      "slug": "java-se",
+      "bytes": 43478873,
+      "sha256": "c67cecead5f837a4511619500eca4ad1a2ad452ca377dff910ab3536bd8b1ce9",
+      "size_ok": true,
+      "hash_ok": true,
+      "record": "c67cecead5f8.variorum.json",
+      "seconds": 4.6
+    },
+    "OpenJDK21U-jdk_x64_windows_hotspot_21.0.2_13.zip": {
+      "slug": "java-se",
+      "bytes": 204413373,
+      "sha256": "8780b07ae0a9836285a86a5b6d2b8a0b82acf97258622d44c619d59998a1da7b",
+      "size_ok": true,
+      "hash_ok": true,
+      "record": "8780b07ae0a9.variorum.json",
+      "seconds": 18.7
+    },
+    "OpenJDK21U-jre_x64_windows_hotspot_21.0.2_13.zip": {
+      "slug": "java-se",
+      "bytes": 48763644,
+      "sha256": "a29b88541bc11276de4c4cbdfac60e374ef8a34a415f61cb02a2b6a46f0e1064",
+      "size_ok": true,
+      "hash_ok": true,
+      "record": "a29b88541bc1.variorum.json",
+      "seconds": 4.9
+    },
+    "OpenJDK8U-jdk_x64_windows_8u222b10.zip": {
+      "slug": "java-se",
+      "bytes": 104159441,
+      "sha256": "72d1c29f047a5a078fc1d8a299f96483ef10a9bcf7b16e075af25fc66707dc1b",
+      "size_ok": true,
+      "hash_ok": true,
+      "record": "72d1c29f047a.variorum.json",
+      "seconds": 10.0
+    },
+    "OpenJDK8U-jdk_x64_windows_hotspot_8u402b06.zip": {
+      "slug": "java-se",
+      "bytes": 106506791,
+      "sha256": "74b53da7dd086e4eeb09a4eafef9864f292cd7975c5af36bbf47a673ec7760ae",
+      "size_ok": true,
+      "hash_ok": true,
+      "record": "74b53da7dd08.variorum.json",
+      "seconds": 9.9
+    },
+    "OpenJDK8U-jre_x64_windows_hotspot_8u402b06.zip": {
+      "slug": "java-se",
+      "bytes": 40363784,
+      "sha256": "618c71eb71e1850f3e606d85186da4d81f898bd62d8478bd5a5415b28e23fb25",
+      "size_ok": true,
+      "hash_ok": true,
+      "record": "618c71eb71e1.variorum.json",
+      "seconds": 4.3
+    },
+    "javafx-app-dev-solutions_13702747371436231.zip": {
+      "slug": "javafx",
+      "bytes": 85159,
+      "sha256": "774322ea742818552a9728ff452a4497a7ffe61671b1e0209a878bc83cfdbf81",
+      "size_ok": true,
+      "hash_ok": true,
+      "record": "774322ea7428.variorum.json",
+      "seconds": 0.5
+    },
+    "javafx-2_1_1-windows-x64.exe": {
+      "slug": "javafx",
+      "bytes": 14077400,
+      "sha256": "65447d3b3ca8fea713cadfb86696fff3efb2385939727ac29d4bfe10d22bd6b2",
+      "size_ok": true,
+      "hash_ok": true,
+      "record": "65447d3b3ca8.variorum.json",
+      "seconds": 1.9
+    },
+    "javafx_samples-2_1_1-windows.zip": {
+      "slug": "javafx",
+      "bytes": 19246778,
+      "sha256": "6270987569b1c418a7eac3ad230b4c7e79b8d6b4d9239b1af677b4e55cc214db",
+      "size_ok": true,
+      "hash_ok": true,
+      "record": "6270987569b1.variorum.json",
+      "seconds": 2.3
+    },
+    "javafx_sdk-2_1_1-windows-x64.exe": {
+      "slug": "javafx",
+      "bytes": 22472672,
+      "sha256": "6bdaf29547b6b101f71a4fa856d5e6745e6e0989a7ad9cfd2abbc13d76058274",
+      "size_ok": true,
+      "hash_ok": true,
+      "record": "6bdaf29547b6.variorum.json",
+      "seconds": 2.6
+    },
+    "javafx-samples-2.2.21-tree.zip": {
+      "slug": "javafx",
+      "bytes": 20735114,
+      "sha256": "5349892b858c3a22bda5ea90faaba2cac1ad978c8ef660e58edc34a1e72cb3b3",
+      "size_ok": true,
+      "hash_ok": true,
+      "record": "5349892b858c.variorum.json",
+      "seconds": 2.5
+    },
+    "javafx_samples-2_2_21-macosx-universal.zip": {
+      "slug": "javafx",
+      "bytes": 20501567,
+      "sha256": "0a80609f69b66465d616261b68d824a59cd108766a91e58aeaa6e20cedb61e9a",
+      "size_ok": true,
+      "hash_ok": true,
+      "record": "0a80609f69b6.variorum.json",
+      "seconds": 2.4
+    }
+  }
+}

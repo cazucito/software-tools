@@ -1,0 +1,28 @@
+{
+  "variorum": "0.1",
+  "id": "urn:variorum:sha256:28b0ddca6a67cb0e858520e64afe1d6df42309b20798e59975eb357211dce92f",
+  "artifact": {
+    "digest": "sha256:28b0ddca6a67cb0e858520e64afe1d6df42309b20798e59975eb357211dce92f",
+    "size": 56627589,
+    "mediaType": "application/zip",
+    "name": "jdk-8u40-windows-x64-demos.zip"
+  },
+  "scheme": {
+    "name": "custom",
+    "version": "JDK 8u40"
+  },
+  "created": "2026-12-06T10:18:56-06:00",
+  "producer": {
+    "name": "software-tools",
+    "kind": "software",
+    "software": {
+      "name": "ops/tools/variorum_record.py",
+      "version": "1.0.0"
+    }
+  },
+  "extensions": {
+    "variorum:conformance": [
+      "core"
+    ]
+  }
+}

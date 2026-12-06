@@ -1,0 +1,28 @@
+{
+  "variorum": "0.1",
+  "id": "urn:variorum:sha256:30c61e33d07f553b673df4a5a2f7242d51d6d61b5a63b6924f0bd1dc042e8830",
+  "artifact": {
+    "digest": "sha256:30c61e33d07f553b673df4a5a2f7242d51d6d61b5a63b6924f0bd1dc042e8830",
+    "size": 83345288,
+    "mediaType": "application/x-msdownload",
+    "name": "jdk-7-fcs-bin-b147-windows-i586-27_jun_2011.exe"
+  },
+  "scheme": {
+    "name": "custom",
+    "version": "JDK 7 GA"
+  },
+  "created": "2026-12-06T10:12:51-06:00",
+  "producer": {
+    "name": "software-tools",
+    "kind": "software",
+    "software": {
+      "name": "ops/tools/variorum_record.py",
+      "version": "1.0.0"
+    }
+  },
+  "extensions": {
+    "variorum:conformance": [
+      "core"
+    ]
+  }
+}

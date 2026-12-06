@@ -1,0 +1,28 @@
+{
+  "variorum": "0.1",
+  "id": "urn:variorum:sha256:059585c07cd55f706c76d8c83c1ff6b512f953ae8cd597e07c56e8c9b6f99df0",
+  "artifact": {
+    "digest": "sha256:059585c07cd55f706c76d8c83c1ff6b512f953ae8cd597e07c56e8c9b6f99df0",
+    "size": 199087036,
+    "mediaType": "application/zip",
+    "name": "jdk-11.0.12.7-hotspot-windows-x64-tree.zip"
+  },
+  "scheme": {
+    "name": "custom",
+    "version": "OpenJDK 11.0.12"
+  },
+  "created": "2026-12-06T10:20:33-06:00",
+  "producer": {
+    "name": "software-tools",
+    "kind": "software",
+    "software": {
+      "name": "ops/tools/variorum_record.py",
+      "version": "1.0.0"
+    }
+  },
+  "extensions": {
+    "variorum:conformance": [
+      "core"
+    ]
+  }
+}

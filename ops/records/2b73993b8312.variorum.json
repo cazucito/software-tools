@@ -1,0 +1,28 @@
+{
+  "variorum": "0.1",
+  "id": "urn:variorum:sha256:2b73993b8312091463c0eb3918496160b39731e2c57503b799a8223e5fe9ef0f",
+  "artifact": {
+    "digest": "sha256:2b73993b8312091463c0eb3918496160b39731e2c57503b799a8223e5fe9ef0f",
+    "size": 8717824,
+    "mediaType": "application/x-msdownload",
+    "name": "javaws-1_0_1_02-win-int-rt.exe"
+  },
+  "scheme": {
+    "name": "custom",
+    "version": "Java Web Start 1.0.1_02"
+  },
+  "created": "2026-12-06T10:19:59-06:00",
+  "producer": {
+    "name": "software-tools",
+    "kind": "software",
+    "software": {
+      "name": "ops/tools/variorum_record.py",
+      "version": "1.0.0"
+    }
+  },
+  "extensions": {
+    "variorum:conformance": [
+      "core"
+    ]
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "variorum": "0.1",
+  "id": "urn:variorum:sha256:6563c937e146385a89860cabc83c15c9401bfd58c1978d9505f88b8f07a4ccc9",
+  "artifact": {
+    "digest": "sha256:6563c937e146385a89860cabc83c15c9401bfd58c1978d9505f88b8f07a4ccc9",
+    "size": 134179997,
+    "mediaType": "application/x-msdownload",
+    "name": "jdk-1_5_0_05-nb-4_1-win-ml.exe"
+  },
+  "scheme": {
+    "name": "custom",
+    "version": "JDK 5u5"
+  },
+  "created": "2026-12-06T10:10:46-06:00",
+  "producer": {
+    "name": "software-tools",
+    "kind": "software",
+    "software": {
+      "name": "ops/tools/variorum_record.py",
+      "version": "1.0.0"
+    }
+  },
+  "extensions": {
+    "variorum:conformance": [
+      "core"
+    ]
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "variorum": "0.1",
+  "id": "urn:variorum:sha256:74b53da7dd086e4eeb09a4eafef9864f292cd7975c5af36bbf47a673ec7760ae",
+  "artifact": {
+    "digest": "sha256:74b53da7dd086e4eeb09a4eafef9864f292cd7975c5af36bbf47a673ec7760ae",
+    "size": 106506791,
+    "mediaType": "application/zip",
+    "name": "OpenJDK8U-jdk_x64_windows_hotspot_8u402b06.zip"
+  },
+  "scheme": {
+    "name": "custom",
+    "version": "OpenJDK 8u402"
+  },
+  "created": "2026-12-06T10:22:02-06:00",
+  "producer": {
+    "name": "software-tools",
+    "kind": "software",
+    "software": {
+      "name": "ops/tools/variorum_record.py",
+      "version": "1.0.0"
+    }
+  },
+  "extensions": {
+    "variorum:conformance": [
+      "core"
+    ]
+  }
+}

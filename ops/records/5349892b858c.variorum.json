@@ -1,0 +1,28 @@
+{
+  "variorum": "0.1",
+  "id": "urn:variorum:sha256:5349892b858c3a22bda5ea90faaba2cac1ad978c8ef660e58edc34a1e72cb3b3",
+  "artifact": {
+    "digest": "sha256:5349892b858c3a22bda5ea90faaba2cac1ad978c8ef660e58edc34a1e72cb3b3",
+    "size": 20735114,
+    "mediaType": "application/zip",
+    "name": "javafx-samples-2.2.21-tree.zip"
+  },
+  "scheme": {
+    "name": "custom",
+    "version": "JavaFX 2.2.21"
+  },
+  "created": "2026-12-06T10:22:16-06:00",
+  "producer": {
+    "name": "software-tools",
+    "kind": "software",
+    "software": {
+      "name": "ops/tools/variorum_record.py",
+      "version": "1.0.0"
+    }
+  },
+  "extensions": {
+    "variorum:conformance": [
+      "core"
+    ]
+  }
+}

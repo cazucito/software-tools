@@ -1,0 +1,28 @@
+{
+  "variorum": "0.1",
+  "id": "urn:variorum:sha256:f2c6657812986aa4b992173da495cdc3620edcdc26927860d7d920958f12575c",
+  "artifact": {
+    "digest": "sha256:f2c6657812986aa4b992173da495cdc3620edcdc26927860d7d920958f12575c",
+    "size": 200214072,
+    "mediaType": "application/x-msdownload",
+    "name": "jdk-8u144-windows-i586.exe"
+  },
+  "scheme": {
+    "name": "custom",
+    "version": "JDK 8u144"
+  },
+  "created": "2026-12-06T10:16:20-06:00",
+  "producer": {
+    "name": "software-tools",
+    "kind": "software",
+    "software": {
+      "name": "ops/tools/variorum_record.py",
+      "version": "1.0.0"
+    }
+  },
+  "extensions": {
+    "variorum:conformance": [
+      "core"
+    ]
+  }
+}

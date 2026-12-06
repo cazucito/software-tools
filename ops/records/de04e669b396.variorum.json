@@ -1,0 +1,28 @@
+{
+  "variorum": "0.1",
+  "id": "urn:variorum:sha256:de04e669b396815d3dc10e2837ec25b67eec51660d8c8b8b542a02b11ef751fe",
+  "artifact": {
+    "digest": "sha256:de04e669b396815d3dc10e2837ec25b67eec51660d8c8b8b542a02b11ef751fe",
+    "size": 37994678,
+    "mediaType": "application/x-msdownload",
+    "name": "j2sdk-1_4_1_02-windows-i586.exe"
+  },
+  "scheme": {
+    "name": "custom",
+    "version": "JDK 1.4.1_02"
+  },
+  "created": "2026-12-06T10:09:27-06:00",
+  "producer": {
+    "name": "software-tools",
+    "kind": "software",
+    "software": {
+      "name": "ops/tools/variorum_record.py",
+      "version": "1.0.0"
+    }
+  },
+  "extensions": {
+    "variorum:conformance": [
+      "core"
+    ]
+  }
+}

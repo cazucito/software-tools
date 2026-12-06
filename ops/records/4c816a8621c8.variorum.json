@@ -1,0 +1,28 @@
+{
+  "variorum": "0.1",
+  "id": "urn:variorum:sha256:4c816a8621c8b5f7285fb90bf5f268132de0b6386704b5fcac2a380d57ed0586",
+  "artifact": {
+    "digest": "sha256:4c816a8621c8b5f7285fb90bf5f268132de0b6386704b5fcac2a380d57ed0586",
+    "size": 97293845,
+    "mediaType": "application/x-msdownload",
+    "name": "j2sdk-1_4_2_04-nb-3_6-bin-windows.exe"
+  },
+  "scheme": {
+    "name": "custom",
+    "version": "JDK 1.4.2_04"
+  },
+  "created": "2026-12-06T10:09:36-06:00",
+  "producer": {
+    "name": "software-tools",
+    "kind": "software",
+    "software": {
+      "name": "ops/tools/variorum_record.py",
+      "version": "1.0.0"
+    }
+  },
+  "extensions": {
+    "variorum:conformance": [
+      "core"
+    ]
+  }
+}

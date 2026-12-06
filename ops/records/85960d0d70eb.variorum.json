@@ -1,0 +1,28 @@
+{
+  "variorum": "0.1",
+  "id": "urn:variorum:sha256:85960d0d70ebf981bdb6e8e19b462821120f7d6735975b102c5d5bf26a9b3124",
+  "artifact": {
+    "digest": "sha256:85960d0d70ebf981bdb6e8e19b462821120f7d6735975b102c5d5bf26a9b3124",
+    "size": 60351373,
+    "mediaType": "application/zip",
+    "name": "jdk-7u2-apidocs.zip"
+  },
+  "scheme": {
+    "name": "custom",
+    "version": "JDK 7u2 docs"
+  },
+  "created": "2026-12-06T10:13:32-06:00",
+  "producer": {
+    "name": "software-tools",
+    "kind": "software",
+    "software": {
+      "name": "ops/tools/variorum_record.py",
+      "version": "1.0.0"
+    }
+  },
+  "extensions": {
+    "variorum:conformance": [
+      "core"
+    ]
+  }
+}

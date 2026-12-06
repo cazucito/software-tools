@@ -1,0 +1,28 @@
+{
+  "variorum": "0.1",
+  "id": "urn:variorum:sha256:701d73d1e917a084665170b60d2ba4d4a91f623c9e6bc8e3dbd26bc16353a325",
+  "artifact": {
+    "digest": "sha256:701d73d1e917a084665170b60d2ba4d4a91f623c9e6bc8e3dbd26bc16353a325",
+    "size": 226735466,
+    "mediaType": "application/x-msdownload",
+    "name": "java_ee_sdk-7-jdk7-windows-x64-ml.exe"
+  },
+  "scheme": {
+    "name": "custom",
+    "version": "Java EE 7"
+  },
+  "created": "2026-12-06T10:07:23-06:00",
+  "producer": {
+    "name": "software-tools",
+    "kind": "software",
+    "software": {
+      "name": "ops/tools/variorum_record.py",
+      "version": "1.0.0"
+    }
+  },
+  "extensions": {
+    "variorum:conformance": [
+      "core"
+    ]
+  }
+}

@@ -8,7 +8,7 @@ context: "El estándar empresarial que estudié y enseñé durante mis años de 
 usedUntil: null
 successor: null
 successorSlug: null
-related: ["oracle-sql-developer", "netbeans", "datagrip", "ms-access"]
+related: ["oracle-sql-developer", "netbeans", "datagrip", "ms-access", "java-ee"]
 published: true
 ---
 

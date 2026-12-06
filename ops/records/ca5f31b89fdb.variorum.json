@@ -1,0 +1,28 @@
+{
+  "variorum": "0.1",
+  "id": "urn:variorum:sha256:ca5f31b89fdb00b64e4438f55a8bfd3c9a28af3961bd8fc59e2892ec575b0536",
+  "artifact": {
+    "digest": "sha256:ca5f31b89fdb00b64e4438f55a8bfd3c9a28af3961bd8fc59e2892ec575b0536",
+    "size": 129487776,
+    "mediaType": "application/x-msdownload",
+    "name": "jdk-7u45-windows-i586.exe"
+  },
+  "scheme": {
+    "name": "custom",
+    "version": "JDK 7u45"
+  },
+  "created": "2026-12-06T10:14:20-06:00",
+  "producer": {
+    "name": "software-tools",
+    "kind": "software",
+    "software": {
+      "name": "ops/tools/variorum_record.py",
+      "version": "1.0.0"
+    }
+  },
+  "extensions": {
+    "variorum:conformance": [
+      "core"
+    ]
+  }
+}

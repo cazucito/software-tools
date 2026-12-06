@@ -1,0 +1,28 @@
+{
+  "variorum": "0.1",
+  "id": "urn:variorum:sha256:656083e25bfc576416cd0ab7797efe5008063646b23c0333b149ed1ce3f81d38",
+  "artifact": {
+    "digest": "sha256:656083e25bfc576416cd0ab7797efe5008063646b23c0333b149ed1ce3f81d38",
+    "size": 55270927,
+    "mediaType": "application/x-rpm",
+    "name": "jdk-8u72-linux-x64-demos.rpm"
+  },
+  "scheme": {
+    "name": "custom",
+    "version": "JDK 8u72"
+  },
+  "created": "2026-12-06T10:19:25-06:00",
+  "producer": {
+    "name": "software-tools",
+    "kind": "software",
+    "software": {
+      "name": "ops/tools/variorum_record.py",
+      "version": "1.0.0"
+    }
+  },
+  "extensions": {
+    "variorum:conformance": [
+      "core"
+    ]
+  }
+}

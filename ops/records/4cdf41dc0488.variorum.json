@@ -1,0 +1,28 @@
+{
+  "variorum": "0.1",
+  "id": "urn:variorum:sha256:4cdf41dc0488ad59bb70b9544f50b36bd7075b48ec40e157cd776bcd27d8b4f8",
+  "artifact": {
+    "digest": "sha256:4cdf41dc0488ad59bb70b9544f50b36bd7075b48ec40e157cd776bcd27d8b4f8",
+    "size": 77125400,
+    "mediaType": "application/x-msdownload",
+    "name": "jdk-6u17-windows-i586.exe"
+  },
+  "scheme": {
+    "name": "custom",
+    "version": "JDK 6u17"
+  },
+  "created": "2026-12-06T10:12:21-06:00",
+  "producer": {
+    "name": "software-tools",
+    "kind": "software",
+    "software": {
+      "name": "ops/tools/variorum_record.py",
+      "version": "1.0.0"
+    }
+  },
+  "extensions": {
+    "variorum:conformance": [
+      "core"
+    ]
+  }
+}

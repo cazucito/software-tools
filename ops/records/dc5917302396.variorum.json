@@ -1,0 +1,28 @@
+{
+  "variorum": "0.1",
+  "id": "urn:variorum:sha256:dc591730239668f9b832e0d285b6968114b0836ca2723a7020a9ddaffb7aecf7",
+  "artifact": {
+    "digest": "sha256:dc591730239668f9b832e0d285b6968114b0836ca2723a7020a9ddaffb7aecf7",
+    "size": 178639264,
+    "mediaType": "application/x-msdownload",
+    "name": "jdk-8u31-windows-x64.exe"
+  },
+  "scheme": {
+    "name": "custom",
+    "version": "JDK 8u31"
+  },
+  "created": "2026-12-06T10:18:50-06:00",
+  "producer": {
+    "name": "software-tools",
+    "kind": "software",
+    "software": {
+      "name": "ops/tools/variorum_record.py",
+      "version": "1.0.0"
+    }
+  },
+  "extensions": {
+    "variorum:conformance": [
+      "core"
+    ]
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "variorum": "0.1",
+  "id": "urn:variorum:sha256:48b98ef0746278da2c6a32649608ec06729529fc4c9ea5d8584aa2b1acf0634e",
+  "artifact": {
+    "digest": "sha256:48b98ef0746278da2c6a32649608ec06729529fc4c9ea5d8584aa2b1acf0634e",
+    "size": 45635523,
+    "mediaType": "application/zip",
+    "name": "jdk-1_5_0-doc.zip"
+  },
+  "scheme": {
+    "name": "custom",
+    "version": "JDK 5 docs"
+  },
+  "created": "2026-12-06T10:10:23-06:00",
+  "producer": {
+    "name": "software-tools",
+    "kind": "software",
+    "software": {
+      "name": "ops/tools/variorum_record.py",
+      "version": "1.0.0"
+    }
+  },
+  "extensions": {
+    "variorum:conformance": [
+      "core"
+    ]
+  }
+}

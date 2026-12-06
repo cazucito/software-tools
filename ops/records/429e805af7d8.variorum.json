@@ -1,0 +1,28 @@
+{
+  "variorum": "0.1",
+  "id": "urn:variorum:sha256:429e805af7d8c01f357e3ae2c600a0913b17f207b35f7f9f3b22cdcea6476481",
+  "artifact": {
+    "digest": "sha256:429e805af7d8c01f357e3ae2c600a0913b17f207b35f7f9f3b22cdcea6476481",
+    "size": 58890428,
+    "mediaType": "application/zip",
+    "name": "jdk-6u10-docs.zip"
+  },
+  "scheme": {
+    "name": "custom",
+    "version": "JDK 6u10 docs"
+  },
+  "created": "2026-12-06T10:11:32-06:00",
+  "producer": {
+    "name": "software-tools",
+    "kind": "software",
+    "software": {
+      "name": "ops/tools/variorum_record.py",
+      "version": "1.0.0"
+    }
+  },
+  "extensions": {
+    "variorum:conformance": [
+      "core"
+    ]
+  }
+}

@@ -159,6 +159,90 @@ Este directorio guarda un registro por cada artefacto del archivo que se ha podi
 | [`24eaaae5f625.variorum.json`](24eaaae5f625.variorum.json) | `graphedit.zip` — GraphEdit + filtros DirectShow sin versión | `custom` sin versión | 491 601 B |
 | [`0482805e84f3.variorum.json`](0482805e84f3.variorum.json) | `oggds-0.9.9.5.exe` — OggDS 0.9.9.5 | `custom` 0.9.9.5 | 475 844 B |
 | [`63d352c2a5ac.variorum.json`](63d352c2a5ac.variorum.json) | `subrip-suelto.exe` — SubRip (ejecutable suelto) sin identificar | `custom` sin identificar | 714 752 B |
+| [`b228ffb92f13.variorum.json`](b228ffb92f13.variorum.json) | `j2eesdk-1_4_2005Q1-windows.exe` — J2EE 1.4 (2005Q1) (2005) | `custom` J2EE 1.4 (2005Q1) | 115 129 045 B |
+| [`de04e669b396.variorum.json`](de04e669b396.variorum.json) | `j2sdk-1_4_1_02-windows-i586.exe` — JDK 1.4.1_02 (2002) | `custom` JDK 1.4.1_02 | 37 994 678 B |
+| [`4c816a8621c8.variorum.json`](4c816a8621c8.variorum.json) | `j2sdk-1_4_2_04-nb-3_6-bin-windows.exe` — JDK 1.4.2_04 (2003) | `custom` JDK 1.4.2_04 | 97 293 845 B |
+| [`9ae0c7a90c56.variorum.json`](9ae0c7a90c56.variorum.json) | `j2sdk-1_4_2_05-windows-i586-p.exe` — JDK 1.4.2_05 (2004) | `custom` JDK 1.4.2_05 | 53 570 421 B |
+| [`f9aaa3e3b0f5.variorum.json`](f9aaa3e3b0f5.variorum.json) | `java_app_platform_sdk-5_08-windows-nojdk.exe` — Java EE 5 SDK (2006) | `custom` Java EE 5 SDK | 140 967 916 B |
+| [`701d73d1e917.variorum.json`](701d73d1e917.variorum.json) | `java_ee_sdk-7-jdk7-windows-x64-ml.exe` — Java EE 7 (2013) | `custom` Java EE 7 | 226 735 466 B |
+| [`9c2db655de94.variorum.json`](9c2db655de94.variorum.json) | `java_ee_sdk-7-windows-ml.exe` — Java EE 7 (2013) | `custom` Java EE 7 | 105 337 570 B |
+| [`c6c056174e79.variorum.json`](c6c056174e79.variorum.json) | `java_es-5-ga-windows-x86.zip` — Java ES 5 (2005) | `custom` Java ES 5 | 513 222 539 B |
+| [`85c57b9a3b93.variorum.json`](85c57b9a3b93.variorum.json) | `java_es-5u1-ga-solaris-x86.zip` — Java ES 5u1 (2006) | `custom` Java ES 5u1 | 714 689 438 B |
+| [`56f59618de77.variorum.json`](56f59618de77.variorum.json) | `javaee-5_0-fr-spec.zip` — Java EE 5 (2006) | `custom` Java EE 5 | 763 877 B |
+| [`65447d3b3ca8.variorum.json`](65447d3b3ca8.variorum.json) | `javafx-2_1_1-windows-x64.exe` — JavaFX 2.1.1 (2012) | `custom` JavaFX 2.1.1 | 14 077 400 B |
+| [`774322ea7428.variorum.json`](774322ea7428.variorum.json) | `javafx-app-dev-solutions_13702747371436231.zip` — JavaFX (sin versión) (2013) | `custom` JavaFX (sin versión) | 85 159 B |
+| [`5349892b858c.variorum.json`](5349892b858c.variorum.json) | `javafx-samples-2.2.21-tree.zip` — JavaFX 2.2.21 (2014) | `custom` JavaFX 2.2.21 | 20 735 114 B |
+| [`6270987569b1.variorum.json`](6270987569b1.variorum.json) | `javafx_samples-2_1_1-windows.zip` — JavaFX 2.1.1 (2012) | `custom` JavaFX 2.1.1 | 19 246 778 B |
+| [`0a80609f69b6.variorum.json`](0a80609f69b6.variorum.json) | `javafx_samples-2_2_21-macosx-universal.zip` — JavaFX 2.2.21 (2014) | `custom` JavaFX 2.2.21 | 20 501 567 B |
+| [`6bdaf29547b6.variorum.json`](6bdaf29547b6.variorum.json) | `javafx_sdk-2_1_1-windows-x64.exe` — JavaFX 2.1.1 (2012) | `custom` JavaFX 2.1.1 | 22 472 672 B |
+| [`2b73993b8312.variorum.json`](2b73993b8312.variorum.json) | `javaws-1_0_1_02-win-int-rt.exe` — Java Web Start 1.0.1_02 (2002) | `custom` Java Web Start 1.0.1_02 | 8 717 824 B |
+| [`bd2aa173db14.variorum.json`](bd2aa173db14.variorum.json) | `jdk-10.0.2_windows-x64_bin.exe` — JDK 10.0.2 (2018) | `custom` JDK 10.0.2 | 409 204 592 B |
+| [`059585c07cd5.variorum.json`](059585c07cd5.variorum.json) | `jdk-11.0.12.7-hotspot-windows-x64-tree.zip` — OpenJDK 11.0.12 (2021) | `custom` OpenJDK 11.0.12 | 199 087 036 B |
+| [`48b98ef07462.variorum.json`](48b98ef07462.variorum.json) | `jdk-1_5_0-doc.zip` — JDK 5 docs (2004) | `custom` JDK 5 docs | 45 635 523 B |
+| [`6563c937e146.variorum.json`](6563c937e146.variorum.json) | `jdk-1_5_0_05-nb-4_1-win-ml.exe` — JDK 5u5 (2005) | `custom` JDK 5u5 | 134 179 997 B |
+| [`04e0e238bccf.variorum.json`](04e0e238bccf.variorum.json) | `jdk-1_5_0_05-windows-i586-p.exe` — JDK 5u5 (2005) | `custom` JDK 5u5 | 60 278 544 B |
+| [`a646c2738425.variorum.json`](a646c2738425.variorum.json) | `jdk-1_5_0_06-windows-i586-p.exe` — JDK 5u6 (2005) | `custom` JDK 5u6 | 62 765 328 B |
+| [`9fb3ebf5c54e.variorum.json`](9fb3ebf5c54e.variorum.json) | `jdk-1_5_0_07-nb-5_0-win-ml.exe` — JDK 5u7 (2006) | `custom` JDK 5u7 | 160 674 865 B |
+| [`afcacb8351bc.variorum.json`](afcacb8351bc.variorum.json) | `jdk-1_5_0_10-windows-i586-p.exe` — JDK 5u10 (2006) | `custom` JDK 5u10 | 53 078 048 B |
+| [`8d5198d3e368.variorum.json`](8d5198d3e368.variorum.json) | `jdk-1_5_0_16-windows-i586-p.exe` — JDK 5u16 (2008) | `custom` JDK 5u16 | 54 333 208 B |
+| [`30df77761591.variorum.json`](30df77761591.variorum.json) | `jdk-6-doc.zip` — JDK 6 docs (2006) | `custom` JDK 6 docs | 54 898 268 B |
+| [`429e805af7d8.variorum.json`](429e805af7d8.variorum.json) | `jdk-6u10-docs.zip` — JDK 6u10 docs (2008) | `custom` JDK 6u10 docs | 58 890 428 B |
+| [`d13bf8a9cd49.variorum.json`](d13bf8a9cd49.variorum.json) | `jdk-6u10-windows-i586-p.exe` — JDK 6u10 (2008) | `custom` JDK 6u10 | 76 502 424 B |
+| [`292d4389bdc6.variorum.json`](292d4389bdc6.variorum.json) | `jdk-6u12-linux-x64.bin` — JDK 6u12 (2009) | `custom` JDK 6u12 | 80 238 916 B |
+| [`57b15ddecd98.variorum.json`](57b15ddecd98.variorum.json) | `jdk-6u13-javafx-1_1_1-windows-i586.exe` — JDK 6u13 (2009) | `custom` JDK 6u13 | 120 546 656 B |
+| [`0463bd7a72ee.variorum.json`](0463bd7a72ee.variorum.json) | `jdk-6u13-windows-i586-p.exe` — JDK 6u13 (2009) | `custom` JDK 6u13 | 76 658 072 B |
+| [`8866e4a41be6.variorum.json`](8866e4a41be6.variorum.json) | `jdk-6u14-javafx-1_2-windows-i586.exe` — JDK 6u14 (2009) | `custom` JDK 6u14 | 124 216 720 B |
+| [`4cdf41dc0488.variorum.json`](4cdf41dc0488.variorum.json) | `jdk-6u17-windows-i586.exe` — JDK 6u17 (2009) | `custom` JDK 6u17 | 77 125 400 B |
+| [`739325f051e2.variorum.json`](739325f051e2.variorum.json) | `jdk-6u17-windows-x64.exe` — JDK 6u17 (2009) | `custom` JDK 6u17 | 68 336 920 B |
+| [`b5b3eb87d7cd.variorum.json`](b5b3eb87d7cd.variorum.json) | `jdk-6u3-windows-i586-p.exe` — JDK 6u3 (2007) | `custom` JDK 6u3 | 68 830 616 B |
+| [`c77f8634ab71.variorum.json`](c77f8634ab71.variorum.json) | `jdk-6u7-windows-i586-p.exe` — JDK 6u7 (2008) | `custom` JDK 6u7 | 81 208 728 B |
+| [`30c61e33d07f.variorum.json`](30c61e33d07f.variorum.json) | `jdk-7-fcs-bin-b147-windows-i586-27_jun_2011.exe` — JDK 7 GA (2011) | `custom` JDK 7 GA | 83 345 288 B |
+| [`51afca2ed6d7.variorum.json`](51afca2ed6d7.variorum.json) | `jdk-7-fcs-bin-b147-windows-x64-27_jun_2011.exe` — JDK 7 GA (2011) | `custom` JDK 7 GA | 84 144 520 B |
+| [`3159bd768c4c.variorum.json`](3159bd768c4c.variorum.json) | `jdk-7u11-windows-x64.exe` — JDK 7u11 (2013) | `custom` JDK 7u11 | 94 800 280 B |
+| [`85960d0d70eb.variorum.json`](85960d0d70eb.variorum.json) | `jdk-7u2-apidocs.zip` — JDK 7u2 docs (2011) | `custom` JDK 7u2 docs | 60 351 373 B |
+| [`743428c4047f.variorum.json`](743428c4047f.variorum.json) | `jdk-7u2-windows-i586.exe` — JDK 7u2 (2011) | `custom` JDK 7u2 | 88 125 328 B |
+| [`01cd8e27ab5c.variorum.json`](01cd8e27ab5c.variorum.json) | `jdk-7u2-windows-x64.exe` — JDK 7u2 (2011) | `custom` JDK 7u2 | 91 590 032 B |
+| [`563b79619b8d.variorum.json`](563b79619b8d.variorum.json) | `jdk-7u21-windows-i586.exe` — JDK 7u21 (2013) | `custom` JDK 7u21 | 93 300 120 B |
+| [`fe70ca8ea1a8.variorum.json`](fe70ca8ea1a8.variorum.json) | `jdk-7u21-windows-x64.exe` — JDK 7u21 (2013) | `custom` JDK 7u21 | 94 973 848 B |
+| [`f00f0a800501.variorum.json`](f00f0a800501.variorum.json) | `jdk-7u4-windows-i586.exe` — JDK 7u4 (2012) | `custom` JDK 7u4 | 92 242 888 B |
+| [`06af435562b9.variorum.json`](06af435562b9.variorum.json) | `jdk-7u4-windows-x64.exe` — JDK 7u4 (2012) | `custom` JDK 7u4 | 96 813 000 B |
+| [`ca5f31b89fdb.variorum.json`](ca5f31b89fdb.variorum.json) | `jdk-7u45-windows-i586.exe` — JDK 7u45 (2013) | `custom` JDK 7u45 | 129 487 776 B |
+| [`fb2d206a0378.variorum.json`](fb2d206a0378.variorum.json) | `jdk-7u5-windows-x64.exe` — JDK 7u5 (2012) | `custom` JDK 7u5 | 96 842 240 B |
+| [`0be446aaeb44.variorum.json`](0be446aaeb44.variorum.json) | `jdk-7u67-windows-x64.exe` — JDK 7u67 (2014) | `custom` JDK 7u67 | 135 998 368 B |
+| [`6c73c6e568c9.variorum.json`](6c73c6e568c9.variorum.json) | `jdk-7u75-windows-x64.exe` — JDK 7u75 (2015) | `custom` JDK 7u75 | 135 816 096 B |
+| [`2e7b7976e592.variorum.json`](2e7b7976e592.variorum.json) | `jdk-7u80-windows-i586.exe` — JDK 7u80 (2015) | `custom` JDK 7u80 | 145 071 008 B |
+| [`4a0f77910f13.variorum.json`](4a0f77910f13.variorum.json) | `jdk-7u80-windows-x64.exe` — JDK 7u80 (2015) | `custom` JDK 7u80 | 146 893 216 B |
+| [`ba010966c485.variorum.json`](ba010966c485.variorum.json) | `jdk-8-windows-x64-demos.zip` — JDK 8 GA (2014) | `custom` JDK 8 GA | 57 180 603 B |
+| [`d955be6b2bcf.variorum.json`](d955be6b2bcf.variorum.json) | `jdk-8-windows-x64.exe` — JDK 8 GA (2014) | `custom` JDK 8 GA | 162 675 600 B |
+| [`259caf105267.variorum.json`](259caf105267.variorum.json) | `jdk-8u111-windows-x64.exe` — JDK 8u111 (2016) | `custom` JDK 8u111 | 204 090 936 B |
+| [`f2c665781298.variorum.json`](f2c665781298.variorum.json) | `jdk-8u144-windows-i586.exe` — JDK 8u144 (2017) | `custom` JDK 8u144 | 200 214 072 B |
+| [`be9f6e920f81.variorum.json`](be9f6e920f81.variorum.json) | `jdk-8u144-windows-x64.exe` — JDK 8u144 (2017) | `custom` JDK 8u144 | 207 382 584 B |
+| [`fd672c4dddd4.variorum.json`](fd672c4dddd4.variorum.json) | `jdk-8u20-windows-i586-demos.zip` — JDK 8u20 (2014) | `custom` JDK 8u20 | 63 256 767 B |
+| [`ab219d572bbe.variorum.json`](ab219d572bbe.variorum.json) | `jdk-8u20-windows-i586.exe` — JDK 8u20 (2014) | `custom` JDK 8u20 | 168 905 120 B |
+| [`f51bdecc3361.variorum.json`](f51bdecc3361.variorum.json) | `jdk-8u20-windows-x64-demos.zip` — JDK 8u20 (2014) | `custom` JDK 8u20 | 63 367 099 B |
+| [`0032682fe2c1.variorum.json`](0032682fe2c1.variorum.json) | `jdk-8u20-windows-x64.exe` — JDK 8u20 (2014) | `custom` JDK 8u20 | 181 484 960 B |
+| [`405700bc89e3.variorum.json`](405700bc89e3.variorum.json) | `jdk-8u221-windows-x64.exe` — JDK 8u221 (2019) | `custom` JDK 8u221 | 225 811 416 B |
+| [`b68acf304867.variorum.json`](b68acf304867.variorum.json) | `jdk-8u25-windows-x64.exe` — JDK 8u25 (2014) | `custom` JDK 8u25 | 177 856 928 B |
+| [`5517cfb640fa.variorum.json`](5517cfb640fa.variorum.json) | `jdk-8u261-windows-x64.exe` — JDK 8u261 (2020) | `custom` JDK 8u261 | 174 353 032 B |
+| [`9372a0abf33b.variorum.json`](9372a0abf33b.variorum.json) | `jdk-8u291-windows-x64.exe` — JDK 8u291 (2021) | `custom` JDK 8u291 | 176 876 296 B |
+| [`dc5917302396.variorum.json`](dc5917302396.variorum.json) | `jdk-8u31-windows-x64.exe` — JDK 8u31 (2015) | `custom` JDK 8u31 | 178 639 264 B |
+| [`28b0ddca6a67.variorum.json`](28b0ddca6a67.variorum.json) | `jdk-8u40-windows-x64-demos.zip` — JDK 8u40 (2015) | `custom` JDK 8u40 | 56 627 589 B |
+| [`eace547fb451.variorum.json`](eace547fb451.variorum.json) | `jdk-8u40-windows-x64.exe` — JDK 8u40 (2015) | `custom` JDK 8u40 | 188 943 264 B |
+| [`656083e25bfc.variorum.json`](656083e25bfc.variorum.json) | `jdk-8u72-linux-x64-demos.rpm` — JDK 8u72 (2016) | `custom` JDK 8u72 | 55 270 927 B |
+| [`73c3815e3944.variorum.json`](73c3815e3944.variorum.json) | `jdk-8u72-linux-x64.rpm` — JDK 8u72 (2016) | `custom` JDK 8u72 | 160 172 211 B |
+| [`5e1521e15534.variorum.json`](5e1521e15534.variorum.json) | `jdk-8u77-windows-amd64-glassfish-tree.zip` — JDK 8u77 (2016) | `custom` JDK 8u77 | 192 439 619 B |
+| [`43fce99a70cf.variorum.json`](43fce99a70cf.variorum.json) | `jre-6u12-linux-x64.bin` — JDK 6u12 (2009) | `custom` JDK 6u12 | 19 648 520 B |
+| [`40e0b9ba6dcd.variorum.json`](40e0b9ba6dcd.variorum.json) | `jre-8u60-windows-x64.exe` — JDK 8u60 (2015) | `custom` JDK 8u60 | 56 501 344 B |
+| [`80546d8a36ad.variorum.json`](80546d8a36ad.variorum.json) | `OpenJDK11U-jdk_x64_windows_hotspot_11.0.12_7.msi` — OpenJDK 11.0.12 (2021) | `custom` OpenJDK 11.0.12 | 174 997 504 B |
+| [`e94c4fd8d408.variorum.json`](e94c4fd8d408.variorum.json) | `OpenJDK11U-jdk_x64_windows_hotspot_11.0.22_7.zip` — OpenJDK 11.0.22 (2024) | `custom` OpenJDK 11.0.22 | 198 761 499 B |
+| [`a2f404d6ce8a.variorum.json`](a2f404d6ce8a.variorum.json) | `OpenJDK11U-jre_x64_windows_hotspot_11.0.22_7.zip` — OpenJDK 11.0.22 (2024) | `custom` OpenJDK 11.0.22 | 43 300 460 B |
+| [`fa963bc6fa54.variorum.json`](fa963bc6fa54.variorum.json) | `OpenJDK17U-jdk_x64_windows_hotspot_17.0.10_7.zip` — OpenJDK 17.0.10 (2024) | `custom` OpenJDK 17.0.10 | 190 017 592 B |
+| [`c67cecead5f8.variorum.json`](c67cecead5f8.variorum.json) | `OpenJDK17U-jre_x64_windows_hotspot_17.0.10_7.zip` — OpenJDK 17.0.10 (2024) | `custom` OpenJDK 17.0.10 | 43 478 873 B |
+| [`8780b07ae0a9.variorum.json`](8780b07ae0a9.variorum.json) | `OpenJDK21U-jdk_x64_windows_hotspot_21.0.2_13.zip` — OpenJDK 21.0.2 (2024) | `custom` OpenJDK 21.0.2 | 204 413 373 B |
+| [`a29b88541bc1.variorum.json`](a29b88541bc1.variorum.json) | `OpenJDK21U-jre_x64_windows_hotspot_21.0.2_13.zip` — OpenJDK 21.0.2 (2024) | `custom` OpenJDK 21.0.2 | 48 763 644 B |
+| [`72d1c29f047a.variorum.json`](72d1c29f047a.variorum.json) | `OpenJDK8U-jdk_x64_windows_8u222b10.zip` — OpenJDK 8u222 (2019) | `custom` OpenJDK 8u222 | 104 159 441 B |
+| [`74b53da7dd08.variorum.json`](74b53da7dd08.variorum.json) | `OpenJDK8U-jdk_x64_windows_hotspot_8u402b06.zip` — OpenJDK 8u402 (2024) | `custom` OpenJDK 8u402 | 106 506 791 B |
+| [`618c71eb71e1.variorum.json`](618c71eb71e1.variorum.json) | `OpenJDK8U-jre_x64_windows_hotspot_8u402b06.zip` — OpenJDK 8u402 (2024) | `custom` OpenJDK 8u402 | 40 363 784 B |
 
 ## Cómo se emite
 

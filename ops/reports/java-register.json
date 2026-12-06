@@ -1,0 +1,508 @@
+{
+  "items": {
+    "j2eesdk-1_4_2005Q1-windows.exe": {
+      "slug": "java-ee",
+      "ok": true,
+      "message": "Archivo registrado.",
+      "checked_at": "2026-12-06T16:01:51+00:00"
+    },
+    "javaee-5_0-fr-spec.zip": {
+      "slug": "java-ee",
+      "ok": true,
+      "message": "Archivo registrado.",
+      "checked_at": "2026-12-06T16:01:51+00:00"
+    },
+    "java_app_platform_sdk-5_08-windows-nojdk.exe": {
+      "slug": "java-ee",
+      "ok": true,
+      "message": "Archivo registrado.",
+      "checked_at": "2026-12-06T16:01:52+00:00"
+    },
+    "java_ee_sdk-7-jdk7-windows-x64-ml.exe": {
+      "slug": "java-ee",
+      "ok": true,
+      "message": "Archivo registrado.",
+      "checked_at": "2026-12-06T16:01:54+00:00"
+    },
+    "java_ee_sdk-7-windows-ml.exe": {
+      "slug": "java-ee",
+      "ok": true,
+      "message": "Archivo registrado.",
+      "checked_at": "2026-12-06T16:01:55+00:00"
+    },
+    "java_es-5-ga-windows-x86.zip": {
+      "slug": "java-ee",
+      "ok": true,
+      "message": "Archivo registrado.",
+      "checked_at": "2026-12-06T16:01:57+00:00"
+    },
+    "java_es-5u1-ga-solaris-x86.zip": {
+      "slug": "java-ee",
+      "ok": true,
+      "message": "Archivo registrado.",
+      "checked_at": "2026-12-06T16:02:01+00:00"
+    },
+    "j2sdk-1_4_1_02-windows-i586.exe": {
+      "slug": "java-se",
+      "ok": true,
+      "message": "Archivo registrado.",
+      "checked_at": "2026-12-06T16:02:02+00:00"
+    },
+    "j2sdk-1_4_2_04-nb-3_6-bin-windows.exe": {
+      "slug": "java-se",
+      "ok": true,
+      "message": "Archivo registrado.",
+      "checked_at": "2026-12-06T16:02:02+00:00"
+    },
+    "j2sdk-1_4_2_05-windows-i586-p.exe": {
+      "slug": "java-se",
+      "ok": true,
+      "message": "Archivo registrado.",
+      "checked_at": "2026-12-06T16:02:03+00:00"
+    },
+    "jdk-10.0.2_windows-x64_bin.exe": {
+      "slug": "java-se",
+      "ok": true,
+      "message": "Archivo registrado.",
+      "checked_at": "2026-12-06T16:02:05+00:00"
+    },
+    "jdk-1_5_0-doc.zip": {
+      "slug": "java-se",
+      "ok": true,
+      "message": "Archivo registrado.",
+      "checked_at": "2026-12-06T16:02:06+00:00"
+    },
+    "jdk-1_5_0_10-windows-i586-p.exe": {
+      "slug": "java-se",
+      "ok": true,
+      "message": "Archivo registrado.",
+      "checked_at": "2026-12-06T16:02:07+00:00"
+    },
+    "jdk-1_5_0_16-windows-i586-p.exe": {
+      "slug": "java-se",
+      "ok": true,
+      "message": "Archivo registrado.",
+      "checked_at": "2026-12-06T16:02:08+00:00"
+    },
+    "jdk-1_5_0_05-nb-4_1-win-ml.exe": {
+      "slug": "java-se",
+      "ok": true,
+      "message": "Archivo registrado.",
+      "checked_at": "2026-12-06T16:02:09+00:00"
+    },
+    "jdk-1_5_0_05-windows-i586-p.exe": {
+      "slug": "java-se",
+      "ok": true,
+      "message": "Archivo registrado.",
+      "checked_at": "2026-12-06T16:02:09+00:00"
+    },
+    "jdk-1_5_0_06-windows-i586-p.exe": {
+      "slug": "java-se",
+      "ok": true,
+      "message": "Archivo registrado.",
+      "checked_at": "2026-12-06T16:02:10+00:00"
+    },
+    "jdk-1_5_0_07-nb-5_0-win-ml.exe": {
+      "slug": "java-se",
+      "ok": true,
+      "message": "Archivo registrado.",
+      "checked_at": "2026-12-06T16:02:11+00:00"
+    },
+    "jdk-6-doc.zip": {
+      "slug": "java-se",
+      "ok": true,
+      "message": "Archivo registrado.",
+      "checked_at": "2026-12-06T16:02:12+00:00"
+    },
+    "jdk-6u10-windows-i586-p.exe": {
+      "slug": "java-se",
+      "ok": true,
+      "message": "Archivo registrado.",
+      "checked_at": "2026-12-06T16:02:13+00:00"
+    },
+    "jdk-6u10-docs.zip": {
+      "slug": "java-se",
+      "ok": true,
+      "message": "Archivo registrado.",
+      "checked_at": "2026-12-06T16:02:14+00:00"
+    },
+    "jdk-6u12-linux-x64.bin": {
+      "slug": "java-se",
+      "ok": true,
+      "message": "Archivo registrado.",
+      "checked_at": "2026-12-06T16:02:15+00:00"
+    },
+    "jre-6u12-linux-x64.bin": {
+      "slug": "java-se",
+      "ok": true,
+      "message": "Archivo registrado.",
+      "checked_at": "2026-12-06T16:02:15+00:00"
+    },
+    "jdk-6u13-javafx-1_1_1-windows-i586.exe": {
+      "slug": "java-se",
+      "ok": true,
+      "message": "Archivo registrado.",
+      "checked_at": "2026-12-06T16:02:16+00:00"
+    },
+    "jdk-6u13-windows-i586-p.exe": {
+      "slug": "java-se",
+      "ok": true,
+      "message": "Archivo registrado.",
+      "checked_at": "2026-12-06T16:02:17+00:00"
+    },
+    "jdk-6u14-javafx-1_2-windows-i586.exe": {
+      "slug": "java-se",
+      "ok": true,
+      "message": "Archivo registrado.",
+      "checked_at": "2026-12-06T16:02:18+00:00"
+    },
+    "jdk-6u17-windows-i586.exe": {
+      "slug": "java-se",
+      "ok": true,
+      "message": "Archivo registrado.",
+      "checked_at": "2026-12-06T16:02:19+00:00"
+    },
+    "jdk-6u17-windows-x64.exe": {
+      "slug": "java-se",
+      "ok": true,
+      "message": "Archivo registrado.",
+      "checked_at": "2026-12-06T16:02:20+00:00"
+    },
+    "jdk-6u3-windows-i586-p.exe": {
+      "slug": "java-se",
+      "ok": true,
+      "message": "Archivo registrado.",
+      "checked_at": "2026-12-06T16:02:21+00:00"
+    },
+    "jdk-6u7-windows-i586-p.exe": {
+      "slug": "java-se",
+      "ok": true,
+      "message": "Archivo registrado.",
+      "checked_at": "2026-12-06T16:02:22+00:00"
+    },
+    "jdk-7-fcs-bin-b147-windows-i586-27_jun_2011.exe": {
+      "slug": "java-se",
+      "ok": true,
+      "message": "Archivo registrado.",
+      "checked_at": "2026-12-06T16:02:23+00:00"
+    },
+    "jdk-7-fcs-bin-b147-windows-x64-27_jun_2011.exe": {
+      "slug": "java-se",
+      "ok": true,
+      "message": "Archivo registrado.",
+      "checked_at": "2026-12-06T16:02:24+00:00"
+    },
+    "jdk-7u11-windows-x64.exe": {
+      "slug": "java-se",
+      "ok": true,
+      "message": "Archivo registrado.",
+      "checked_at": "2026-12-06T16:02:25+00:00"
+    },
+    "jdk-7u2-windows-i586.exe": {
+      "slug": "java-se",
+      "ok": true,
+      "message": "Archivo registrado.",
+      "checked_at": "2026-12-06T16:02:26+00:00"
+    },
+    "jdk-7u2-windows-x64.exe": {
+      "slug": "java-se",
+      "ok": true,
+      "message": "Archivo registrado.",
+      "checked_at": "2026-12-06T16:02:27+00:00"
+    },
+    "jdk-7u2-apidocs.zip": {
+      "slug": "java-se",
+      "ok": true,
+      "message": "Archivo registrado.",
+      "checked_at": "2026-12-06T16:02:27+00:00"
+    },
+    "jdk-7u21-windows-i586.exe": {
+      "slug": "java-se",
+      "ok": true,
+      "message": "Archivo registrado.",
+      "checked_at": "2026-12-06T16:02:28+00:00"
+    },
+    "jdk-7u21-windows-x64.exe": {
+      "slug": "java-se",
+      "ok": true,
+      "message": "Archivo registrado.",
+      "checked_at": "2026-12-06T16:02:29+00:00"
+    },
+    "jdk-7u4-windows-i586.exe": {
+      "slug": "java-se",
+      "ok": true,
+      "message": "Archivo registrado.",
+      "checked_at": "2026-12-06T16:02:30+00:00"
+    },
+    "jdk-7u4-windows-x64.exe": {
+      "slug": "java-se",
+      "ok": true,
+      "message": "Archivo registrado.",
+      "checked_at": "2026-12-06T16:02:31+00:00"
+    },
+    "jdk-7u45-windows-i586.exe": {
+      "slug": "java-se",
+      "ok": true,
+      "message": "Archivo registrado.",
+      "checked_at": "2026-12-06T16:02:32+00:00"
+    },
+    "jdk-7u5-windows-x64.exe": {
+      "slug": "java-se",
+      "ok": true,
+      "message": "Archivo registrado.",
+      "checked_at": "2026-12-06T16:02:33+00:00"
+    },
+    "jdk-7u67-windows-x64.exe": {
+      "slug": "java-se",
+      "ok": true,
+      "message": "Archivo registrado.",
+      "checked_at": "2026-12-06T16:02:34+00:00"
+    },
+    "jdk-7u75-windows-x64.exe": {
+      "slug": "java-se",
+      "ok": true,
+      "message": "Archivo registrado.",
+      "checked_at": "2026-12-06T16:02:35+00:00"
+    },
+    "jdk-7u80-windows-i586.exe": {
+      "slug": "java-se",
+      "ok": true,
+      "message": "Archivo registrado.",
+      "checked_at": "2026-12-06T16:02:36+00:00"
+    },
+    "jdk-7u80-windows-x64.exe": {
+      "slug": "java-se",
+      "ok": true,
+      "message": "Archivo registrado.",
+      "checked_at": "2026-12-06T16:02:37+00:00"
+    },
+    "jdk-8-windows-x64-demos.zip": {
+      "slug": "java-se",
+      "ok": true,
+      "message": "Archivo registrado.",
+      "checked_at": "2026-12-06T16:02:38+00:00"
+    },
+    "jdk-8-windows-x64.exe": {
+      "slug": "java-se",
+      "ok": true,
+      "message": "Archivo registrado.",
+      "checked_at": "2026-12-06T16:02:39+00:00"
+    },
+    "jdk-8u111-windows-x64.exe": {
+      "slug": "java-se",
+      "ok": true,
+      "message": "Archivo registrado.",
+      "checked_at": "2026-12-06T16:02:41+00:00"
+    },
+    "jdk-8u144-windows-i586.exe": {
+      "slug": "java-se",
+      "ok": true,
+      "message": "Archivo registrado.",
+      "checked_at": "2026-12-06T16:02:42+00:00"
+    },
+    "jdk-8u144-windows-x64.exe": {
+      "slug": "java-se",
+      "ok": true,
+      "message": "Archivo registrado.",
+      "checked_at": "2026-12-06T16:02:44+00:00"
+    },
+    "jdk-8u20-windows-i586-demos.zip": {
+      "slug": "java-se",
+      "ok": true,
+      "message": "Archivo registrado.",
+      "checked_at": "2026-12-06T16:02:44+00:00"
+    },
+    "jdk-8u20-windows-i586.exe": {
+      "slug": "java-se",
+      "ok": true,
+      "message": "Archivo registrado.",
+      "checked_at": "2026-12-06T16:02:46+00:00"
+    },
+    "jdk-8u20-windows-x64-demos.zip": {
+      "slug": "java-se",
+      "ok": true,
+      "message": "Archivo registrado.",
+      "checked_at": "2026-12-06T16:02:46+00:00"
+    },
+    "jdk-8u20-windows-x64.exe": {
+      "slug": "java-se",
+      "ok": true,
+      "message": "Archivo registrado.",
+      "checked_at": "2026-12-06T16:02:48+00:00"
+    },
+    "jdk-8u221-windows-x64.exe": {
+      "slug": "java-se",
+      "ok": true,
+      "message": "Archivo registrado.",
+      "checked_at": "2026-12-06T16:02:49+00:00"
+    },
+    "jdk-8u25-windows-x64.exe": {
+      "slug": "java-se",
+      "ok": true,
+      "message": "Archivo registrado.",
+      "checked_at": "2026-12-06T16:02:50+00:00"
+    },
+    "jdk-8u261-windows-x64.exe": {
+      "slug": "java-se",
+      "ok": true,
+      "message": "Archivo registrado.",
+      "checked_at": "2026-12-06T16:02:51+00:00"
+    },
+    "jdk-8u291-windows-x64.exe": {
+      "slug": "java-se",
+      "ok": true,
+      "message": "Archivo registrado.",
+      "checked_at": "2026-12-06T16:02:53+00:00"
+    },
+    "jdk-8u31-windows-x64.exe": {
+      "slug": "java-se",
+      "ok": true,
+      "message": "Archivo registrado.",
+      "checked_at": "2026-12-06T16:02:54+00:00"
+    },
+    "jdk-8u40-windows-x64-demos.zip": {
+      "slug": "java-se",
+      "ok": true,
+      "message": "Archivo registrado.",
+      "checked_at": "2026-12-06T16:02:55+00:00"
+    },
+    "jdk-8u40-windows-x64.exe": {
+      "slug": "java-se",
+      "ok": true,
+      "message": "Archivo registrado.",
+      "checked_at": "2026-12-06T16:02:56+00:00"
+    },
+    "jre-8u60-windows-x64.exe": {
+      "slug": "java-se",
+      "ok": true,
+      "message": "Archivo registrado.",
+      "checked_at": "2026-12-06T16:02:57+00:00"
+    },
+    "jdk-8u72-linux-x64-demos.rpm": {
+      "slug": "java-se",
+      "ok": true,
+      "message": "Archivo registrado.",
+      "checked_at": "2026-12-06T16:04:55+00:00"
+    },
+    "jdk-8u72-linux-x64.rpm": {
+      "slug": "java-se",
+      "ok": true,
+      "message": "Archivo registrado.",
+      "checked_at": "2026-12-06T16:04:56+00:00"
+    },
+    "jdk-8u77-windows-amd64-glassfish-tree.zip": {
+      "slug": "java-se",
+      "ok": true,
+      "message": "Archivo registrado.",
+      "checked_at": "2026-12-06T16:02:59+00:00"
+    },
+    "javaws-1_0_1_02-win-int-rt.exe": {
+      "slug": "java-se",
+      "ok": true,
+      "message": "Archivo registrado.",
+      "checked_at": "2026-12-06T16:03:00+00:00"
+    },
+    "OpenJDK11U-jdk_x64_windows_hotspot_11.0.12_7.msi": {
+      "slug": "java-se",
+      "ok": true,
+      "message": "Archivo registrado.",
+      "checked_at": "2026-12-06T16:03:01+00:00"
+    },
+    "jdk-11.0.12.7-hotspot-windows-x64-tree.zip": {
+      "slug": "java-se",
+      "ok": true,
+      "message": "Archivo registrado.",
+      "checked_at": "2026-12-06T16:03:02+00:00"
+    },
+    "OpenJDK11U-jdk_x64_windows_hotspot_11.0.22_7.zip": {
+      "slug": "java-se",
+      "ok": true,
+      "message": "Archivo registrado.",
+      "checked_at": "2026-12-06T16:03:04+00:00"
+    },
+    "OpenJDK11U-jre_x64_windows_hotspot_11.0.22_7.zip": {
+      "slug": "java-se",
+      "ok": true,
+      "message": "Archivo registrado.",
+      "checked_at": "2026-12-06T16:03:04+00:00"
+    },
+    "OpenJDK17U-jdk_x64_windows_hotspot_17.0.10_7.zip": {
+      "slug": "java-se",
+      "ok": true,
+      "message": "Archivo registrado.",
+      "checked_at": "2026-12-06T16:03:06+00:00"
+    },
+    "OpenJDK17U-jre_x64_windows_hotspot_17.0.10_7.zip": {
+      "slug": "java-se",
+      "ok": true,
+      "message": "Archivo registrado.",
+      "checked_at": "2026-12-06T16:03:07+00:00"
+    },
+    "OpenJDK21U-jdk_x64_windows_hotspot_21.0.2_13.zip": {
+      "slug": "java-se",
+      "ok": true,
+      "message": "Archivo registrado.",
+      "checked_at": "2026-12-06T16:03:08+00:00"
+    },
+    "OpenJDK21U-jre_x64_windows_hotspot_21.0.2_13.zip": {
+      "slug": "java-se",
+      "ok": true,
+      "message": "Archivo registrado.",
+      "checked_at": "2026-12-06T16:03:09+00:00"
+    },
+    "OpenJDK8U-jdk_x64_windows_8u222b10.zip": {
+      "slug": "java-se",
+      "ok": true,
+      "message": "Archivo registrado.",
+      "checked_at": "2026-12-06T16:03:10+00:00"
+    },
+    "OpenJDK8U-jdk_x64_windows_hotspot_8u402b06.zip": {
+      "slug": "java-se",
+      "ok": true,
+      "message": "Archivo registrado.",
+      "checked_at": "2026-12-06T16:03:11+00:00"
+    },
+    "OpenJDK8U-jre_x64_windows_hotspot_8u402b06.zip": {
+      "slug": "java-se",
+      "ok": true,
+      "message": "Archivo registrado.",
+      "checked_at": "2026-12-06T16:03:12+00:00"
+    },
+    "javafx-app-dev-solutions_13702747371436231.zip": {
+      "slug": "javafx",
+      "ok": true,
+      "message": "Archivo registrado.",
+      "checked_at": "2026-12-06T16:03:12+00:00"
+    },
+    "javafx-2_1_1-windows-x64.exe": {
+      "slug": "javafx",
+      "ok": true,
+      "message": "Archivo registrado.",
+      "checked_at": "2026-12-06T16:03:13+00:00"
+    },
+    "javafx_samples-2_1_1-windows.zip": {
+      "slug": "javafx",
+      "ok": true,
+      "message": "Archivo registrado.",
+      "checked_at": "2026-12-06T16:03:14+00:00"
+    },
+    "javafx_sdk-2_1_1-windows-x64.exe": {
+      "slug": "javafx",
+      "ok": true,
+      "message": "Archivo registrado.",
+      "checked_at": "2026-12-06T16:03:14+00:00"
+    },
+    "javafx-samples-2.2.21-tree.zip": {
+      "slug": "javafx",
+      "ok": true,
+      "message": "Archivo registrado.",
+      "checked_at": "2026-12-06T16:03:15+00:00"
+    },
+    "javafx_samples-2_2_21-macosx-universal.zip": {
+      "slug": "javafx",
+      "ok": true,
+      "message": "Archivo registrado.",
+      "checked_at": "2026-12-06T16:03:15+00:00"
+    }
+  }
+}

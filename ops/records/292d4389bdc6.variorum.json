@@ -1,0 +1,28 @@
+{
+  "variorum": "0.1",
+  "id": "urn:variorum:sha256:292d4389bdc6a53c24ea66410284e29a43cc0609b922833329c40865ce1b79b6",
+  "artifact": {
+    "digest": "sha256:292d4389bdc6a53c24ea66410284e29a43cc0609b922833329c40865ce1b79b6",
+    "size": 80238916,
+    "mediaType": "application/octet-stream",
+    "name": "jdk-6u12-linux-x64.bin"
+  },
+  "scheme": {
+    "name": "custom",
+    "version": "JDK 6u12"
+  },
+  "created": "2026-12-06T10:11:40-06:00",
+  "producer": {
+    "name": "software-tools",
+    "kind": "software",
+    "software": {
+      "name": "ops/tools/variorum_record.py",
+      "version": "1.0.0"
+    }
+  },
+  "extensions": {
+    "variorum:conformance": [
+      "core"
+    ]
+  }
+}

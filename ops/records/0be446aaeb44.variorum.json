@@ -1,0 +1,28 @@
+{
+  "variorum": "0.1",
+  "id": "urn:variorum:sha256:0be446aaeb448fa3e281a747a914b9d51249a3148b8787814663091553f51e39",
+  "artifact": {
+    "digest": "sha256:0be446aaeb448fa3e281a747a914b9d51249a3148b8787814663091553f51e39",
+    "size": 135998368,
+    "mediaType": "application/x-msdownload",
+    "name": "jdk-7u67-windows-x64.exe"
+  },
+  "scheme": {
+    "name": "custom",
+    "version": "JDK 7u67"
+  },
+  "created": "2026-12-06T10:14:42-06:00",
+  "producer": {
+    "name": "software-tools",
+    "kind": "software",
+    "software": {
+      "name": "ops/tools/variorum_record.py",
+      "version": "1.0.0"
+    }
+  },
+  "extensions": {
+    "variorum:conformance": [
+      "core"
+    ]
+  }
+}

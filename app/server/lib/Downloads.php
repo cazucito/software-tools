@@ -15,7 +15,7 @@ final class Downloads
 {
     /** Extensiones aceptadas para archivos de descarga (whitelist). */
     public const ALLOWED_EXT = [
-        'zip', 'rar', '7z', 'tar', 'gz', 'tgz', 'xz', 'bz2', 'jar', 'whl', 'sh', 'nbm', 'link',
+        'zip', 'rar', '7z', 'tar', 'gz', 'tgz', 'xz', 'bz2', 'rpm', 'jar', 'whl', 'sh', 'nbm', 'link',
         'exe', 'msi', 'dmg', 'iso', 'bin', 'img', 'dsk', 'cab', 'sit', 'hqx',
         'pdf', 'txt', 'md', 'nfo', 'jpg', 'jpeg', 'png', 'webp', 'mp4',
     ];
