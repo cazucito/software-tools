@@ -1,0 +1,28 @@
+{
+  "variorum": "0.1",
+  "id": "urn:variorum:sha256:482a84830f235f4843f7be3c50487cb71e50ef32e2094b65ab086a607bebdfca",
+  "artifact": {
+    "digest": "sha256:482a84830f235f4843f7be3c50487cb71e50ef32e2094b65ab086a607bebdfca",
+    "size": 4980855,
+    "mediaType": "application/octet-stream",
+    "name": "com-sun-idm-ide_8.1.0.20080630.nbm"
+  },
+  "scheme": {
+    "name": "custom",
+    "version": "Identity Manager IDE 8.1.0"
+  },
+  "created": "2026-12-07T09:15:04-06:00",
+  "producer": {
+    "name": "software-tools",
+    "kind": "software",
+    "software": {
+      "name": "ops/tools/variorum_record.py",
+      "version": "1.0.0"
+    }
+  },
+  "extensions": {
+    "variorum:conformance": [
+      "core"
+    ]
+  }
+}

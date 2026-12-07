@@ -1,0 +1,28 @@
+{
+  "variorum": "0.1",
+  "id": "urn:variorum:sha256:1e0adb23af1a7d91602be1bd7ed29c02e66c5eb4306f8185cf76f69c5fb78a34",
+  "artifact": {
+    "digest": "sha256:1e0adb23af1a7d91602be1bd7ed29c02e66c5eb4306f8185cf76f69c5fb78a34",
+    "size": 219506793,
+    "mediaType": "application/x-msdownload",
+    "name": "wampserver3.0.6_x64_apache2.4.23_mysql5.7.14_php5.6.25-7.0.10.exe"
+  },
+  "scheme": {
+    "name": "custom",
+    "version": "WampServer 3.0.6 x64"
+  },
+  "created": "2026-12-07T09:25:15-06:00",
+  "producer": {
+    "name": "software-tools",
+    "kind": "software",
+    "software": {
+      "name": "ops/tools/variorum_record.py",
+      "version": "1.0.0"
+    }
+  },
+  "extensions": {
+    "variorum:conformance": [
+      "core"
+    ]
+  }
+}

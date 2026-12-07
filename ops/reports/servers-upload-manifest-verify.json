@@ -1,0 +1,334 @@
+{
+  "items": {
+    "oracle-access-manager/AccessManager7_1update1.zip": {
+      "bytes": 174794345,
+      "sha256": "1dacc51621a91d85af0d289edda5a988517070fabb2112967ce1e836286a2c9e",
+      "ok": true,
+      "record": "1dacc51621a9.variorum.json"
+    },
+    "oracle-identity-manager/IdM6-2008.rar": {
+      "bytes": 119491104,
+      "sha256": "13ef3642f816616430795b490cdf29b49ba635193131b9a37e6c21e476109d17",
+      "ok": true,
+      "record": "13ef3642f816.variorum.json"
+    },
+    "oracle-identity-manager/IDM_7_0_0.zip": {
+      "bytes": 279391360,
+      "sha256": "4b11c825f5365e74095a93ec04eea3958927dbf55afdec62fd8d00da92f80158",
+      "ok": true,
+      "record": "4b11c825f536.variorum.json"
+    },
+    "oracle-identity-manager/IDM_7_0_0.rar": {
+      "bytes": 206803081,
+      "sha256": "9bfeacd75cd2a3632acb17cf2bfc8aa73322c2f69f9d2ea22942e430ca15bba2",
+      "ok": true,
+      "record": "9bfeacd75cd2.variorum.json"
+    },
+    "oracle-identity-manager/IDM_8_0_0_0.zip": {
+      "bytes": 151269756,
+      "sha256": "4da26701685acf66600041cba1324c89dad31707416422b68e016c839ed7f91e",
+      "ok": true,
+      "record": "4da26701685a.variorum.json"
+    },
+    "oracle-identity-manager/IDM_8_0_L10N_RTM.zip": {
+      "bytes": 31681054,
+      "sha256": "1bffa7c0a51954bfe5ed292b485d0480abe25edbbb7bc8e8a3038427c4bc88e3",
+      "ok": true,
+      "record": "1bffa7c0a519.variorum.json"
+    },
+    "oracle-identity-manager/IDM8_Installing.zip": {
+      "bytes": 4065928,
+      "sha256": "35c34c29e262b1f18b319e2c4a43ef148df29a6c1b7dacfb2ee0c874aaec891f",
+      "ok": true,
+      "record": "35c34c29e262.variorum.json"
+    },
+    "oracle-identity-manager/com-sun-idm-ide_8.1.0.20080630.nbm": {
+      "bytes": 4980855,
+      "sha256": "482a84830f235f4843f7be3c50487cb71e50ef32e2094b65ab086a607bebdfca",
+      "ok": true,
+      "record": "482a84830f23.variorum.json"
+    },
+    "oracle-identity-manager/com.sun.idm.ide_8.1.0.20080630.jar": {
+      "bytes": 4679159,
+      "sha256": "179e9828897dd05aedb1c32075a6585ed487cf8b50f171ffa3714d7940e241da",
+      "ok": true,
+      "record": "179e9828897d.variorum.json"
+    },
+    "oracle-identity-manager/REF.zip": {
+      "bytes": 28765474,
+      "sha256": "b417f5a7bb6911bf20d5c02608a53b654dfc5557f5f19833a54105e309e69cd1",
+      "ok": true,
+      "record": "b417f5a7bb69.variorum.json"
+    },
+    "oracle-weblogic-server/wls1211_dev.zip": {
+      "bytes": 191556911,
+      "sha256": "0c90177cfb339c41248240932f8cc08ee48bab4743960c54fc17258a6e5edffb",
+      "ok": true,
+      "record": "0c90177cfb33.variorum.json"
+    },
+    "oracle-weblogic-server/wls1211_win32.exe": {
+      "bytes": 838820831,
+      "sha256": "070c1abce00ea6e241e4563457424e0c4d4c6e20ffc2ce0f9c40085c04636142",
+      "ok": true,
+      "record": "070c1abce00e.variorum.json"
+    },
+    "oracle-weblogic-server/wls1212_dev.zip": {
+      "bytes": 190441541,
+      "sha256": "7dfd73617cbffc95b60a83c78815160c67679b7e7bd00b7c5736f9007d36ec60",
+      "ok": true,
+      "record": "7dfd73617cbf.variorum.json"
+    },
+    "oracle-weblogic-server/wls_121200.jar": {
+      "bytes": 922778165,
+      "sha256": "e6efe85f3aec005ce037bd740f512e23c136635c63e20e02589ee0d0c50c065c",
+      "ok": true,
+      "record": "e6efe85f3aec.variorum.json"
+    },
+    "oracle-weblogic-server/wls1213_dev.zip": {
+      "bytes": 198730413,
+      "sha256": "2d4ab20b6e6222f90121520db4149f500612aeaa170704841e61fd00ce242519",
+      "ok": true,
+      "record": "2d4ab20b6e62.variorum.json"
+    },
+    "oracle-weblogic-server/wls1213_dev_update3.zip": {
+      "bytes": 198860573,
+      "sha256": "9fae17beb862f49c8c1ca21a95711c9527fb4620777264c00153ffdec3e367ab",
+      "ok": true,
+      "record": "9fae17beb862.variorum.json"
+    },
+    "oracle-weblogic-server/fmw_12.1.3.0.0_wls.jar": {
+      "bytes": 923179081,
+      "sha256": "6a5367abb241d0f07385c64587cfa54a79aff4ad7c4e87e2e43a74ef16f90ba2",
+      "ok": true,
+      "record": "6a5367abb241.variorum.json"
+    },
+    "oracle-weblogic-server/fmw_12.2.1.0.0_wls_quick.jar": {
+      "bytes": 221573579,
+      "sha256": "8be0f0ada8f8b1fcf6236db1982a3ea01b36ea0b5abb6041ba70cc768e69c59d",
+      "ok": true,
+      "record": "8be0f0ada8f8.variorum.json"
+    },
+    "oracle-weblogic-server/fmw_12.2.1.1.0_wls_quick_Disk1_1of1.zip": {
+      "bytes": 218622956,
+      "sha256": "9b06ee0f80ee8bc880046fb9f7205425ed9349ef2ffcc88f6a365857b52f2a01",
+      "ok": true,
+      "record": "9b06ee0f80ee.variorum.json"
+    },
+    "oracle-weblogic-server/fmw_12.2.1.3.0_wls_quick_Disk1_1of1.zip": {
+      "bytes": 242143918,
+      "sha256": "1109ea6b21190f6f4e7dbcdfcfe35846a31b5fba04223863e4e002473c866511",
+      "ok": true,
+      "record": "1109ea6b2119.variorum.json"
+    },
+    "oracle-weblogic-server/fmw_12.2.1.4.0_wls.jar": {
+      "bytes": 866733871,
+      "sha256": "84570f047ac95eed7f101353c05b1c1b6b6313fc322925d4ae69cca1900da276",
+      "ok": true,
+      "record": "84570f047ac9.variorum.json"
+    },
+    "glassfish/glassfish-installer-v2-b41d.jar": {
+      "bytes": 55978375,
+      "sha256": "ac330ad4b60e42f942d3d93c61d23a0c570250c7420965464c0105e8ea6dc550",
+      "ok": true,
+      "record": "ac330ad4b60e.variorum.json"
+    },
+    "glassfish/glassfish-3.1-windows-ml.exe": {
+      "bytes": 64175169,
+      "sha256": "decd4ad2926b2a5c98d7d67d88beb87a7930a9cf5313c660ea80e4a2fbcd626c",
+      "ok": true,
+      "record": "decd4ad2926b.variorum.json"
+    },
+    "glassfish/glassfish-3.1.2-windows.exe": {
+      "bytes": 56426918,
+      "sha256": "883a2eed5150ca2bb00147288345d9ee2ec6db29c747527310767c435d34c08d",
+      "ok": true,
+      "record": "883a2eed5150.variorum.json"
+    },
+    "glassfish/glassfish-3.1.2.2-windows.exe": {
+      "bytes": 57276445,
+      "sha256": "7eb3107de71538538e7eed5cabd1c7046bc3e3cd9ce8ad3d024b4430db5210f0",
+      "ok": true,
+      "record": "7eb3107de715.variorum.json"
+    },
+    "glassfish/glassfish-4.1.1.zip": {
+      "bytes": 184901362,
+      "sha256": "d50ea72757be671a22235175762368b5cc2f5eb99a941f63f1de4cf526722601",
+      "ok": true,
+      "record": "d50ea72757be.variorum.json"
+    },
+    "glassfish/glassfish-4.1.2.zip": {
+      "bytes": 110017238,
+      "sha256": "68d5c0d95152a07e68e9b00535b11e7b8727646eb8bca05f918abdadebac7266",
+      "ok": true,
+      "record": "68d5c0d95152.variorum.json"
+    },
+    "glassfish/glassfish-5.0.zip": {
+      "bytes": 119735241,
+      "sha256": "85450f0cd4875729d64be6bcbf7ed8f61009ea0f23d3be453c6f3d1dbab02420",
+      "ok": true,
+      "record": "85450f0cd487.variorum.json"
+    },
+    "glassfish/glassfish-5.0-web.zip": {
+      "bytes": 68119038,
+      "sha256": "e27d3cf6ca13fb37d41420429300a1c4bb54bcf60e45aa08c58af8f493f967e5",
+      "ok": true,
+      "record": "e27d3cf6ca13.variorum.json"
+    },
+    "apache-tomcat/tomcat4118.zip": {
+      "bytes": 4651847,
+      "sha256": "280184f78725be00b944bbc64370c517dd71624ca8d2c10daa27867cc5a7d898",
+      "ok": true,
+      "record": "280184f78725.variorum.json"
+    },
+    "apache-tomcat/jakarta-tomcat-5.5.9.zip": {
+      "bytes": 6032752,
+      "sha256": "b86e9591e574cc9cafb909478ebe3671194c7e37ac8b68be0532f3e78bf08d13",
+      "ok": true,
+      "record": "b86e9591e574.variorum.json"
+    },
+    "apache-tomcat/jakarta-tomcat-5.5.9-admin.zip": {
+      "bytes": 2337377,
+      "sha256": "58d36366f2d0b6b55eae2d6ce35d6478559a4507a039f81959b63f1a80b30bb5",
+      "ok": true,
+      "record": "58d36366f2d0.variorum.json"
+    },
+    "apache-tomcat/jakarta-tomcat-5.5.9-embed.zip": {
+      "bytes": 2918189,
+      "sha256": "cb263853b1eb5d78f4618b62630b5c99d8a02f47e6ee812e0772d9d4147710d3",
+      "ok": true,
+      "record": "cb263853b1eb.variorum.json"
+    },
+    "apache-tomcat/tomcat559.zip": {
+      "bytes": 9210829,
+      "sha256": "ff12aab307c6a2d607444a72e9576357b3dcd188ed1edb3dd6d7d5f6f18f71e0",
+      "ok": true,
+      "record": "ff12aab307c6.variorum.json"
+    },
+    "apache-tomcat/apache-tomcat-8.0.27.zip": {
+      "bytes": 11266071,
+      "sha256": "d346b8edf9831a146b13b5e4b5391750c1b5ad5454f0361f7d90f4edb35c4f72",
+      "ok": true,
+      "record": "d346b8edf983.variorum.json"
+    },
+    "apache-tomcat/apache-tomcat-8.0.38-windows-x64.zip": {
+      "bytes": 10929940,
+      "sha256": "df26223af4abe53c520eb4a487921c9656ba3dcd5670e228f2c6061b95c78c57",
+      "ok": true,
+      "record": "df26223af4ab.variorum.json"
+    },
+    "apache-tomcat/apache-tomcat-8.5.51-windows-x64.zip": {
+      "bytes": 11616324,
+      "sha256": "c83aa60c2d117653fcf121bb0360e89d1f33c9200879c73de21ffc71d6310029",
+      "ok": true,
+      "record": "c83aa60c2d11.variorum.json"
+    },
+    "apache-tomcat/apache-tomcat-8.5.51.exe": {
+      "bytes": 11160112,
+      "sha256": "6dded25dd7b91c2bf45057eb37f83c38d42fae719443846938ff846b34716084",
+      "ok": true,
+      "record": "6dded25dd7b9.variorum.json"
+    },
+    "apache-tomcat/apache-tomcat-9.0.31-windows-x64.zip": {
+      "bytes": 12363716,
+      "sha256": "496f4eeb95489374877ee009185c297e9e2e5984f01a5decae3cc8793bf054e3",
+      "ok": true,
+      "record": "496f4eeb9548.variorum.json"
+    },
+    "apache-tomcat/apache-tomcat-9.0.31.exe": {
+      "bytes": 11871024,
+      "sha256": "41953b2845209917239d474a2fb6b51747a8cd04bb9b8637553f1abdec16a67a",
+      "ok": true,
+      "record": "41953b284520.variorum.json"
+    },
+    "apache-tomcat/apache-tomcat-10.0.0-M1-windows-x64.zip": {
+      "bytes": 12243742,
+      "sha256": "8270afc8f66754d847914490b8f07d58c93e88c02d06f3183772ddfc3557476c",
+      "ok": true,
+      "record": "8270afc8f667.variorum.json"
+    },
+    "apache-tomcat/apache-tomcat-10.0.0-M1.exe": {
+      "bytes": 11773320,
+      "sha256": "2b1f201fefeec721c6578526bde4ead385d10bfd42ea342d972d1b07b29d4a2c",
+      "ok": true,
+      "record": "2b1f201fefee.variorum.json"
+    },
+    "jboss/jboss-4.0.2.zip": {
+      "bytes": 62097402,
+      "sha256": "b5bf5662765405a2f0895cb259d9f39dafc7523ba33b3e71fef527434c927f34",
+      "ok": true,
+      "record": "b5bf56627654.variorum.json"
+    },
+    "jboss/jboss-eap-6.2.0-installer.jar": {
+      "bytes": 166035674,
+      "sha256": "26ce5f13948167b9bb7b9ce5bf59402f9c5b27d57ade3457463349ef5057d9bb",
+      "ok": true,
+      "record": "26ce5f139481.variorum.json"
+    },
+    "jboss/jboss4guide.zip": {
+      "bytes": 8220327,
+      "sha256": "8c30c7f7268c1e75765ee19c2dc32adbaf182e99333fd693eebfc2aa274a2d0c",
+      "ok": true,
+      "record": "8c30c7f7268c.variorum.json"
+    },
+    "jboss/startguide40.zip": {
+      "bytes": 899807,
+      "sha256": "83563226cbf53c58f6e7f6090399186810397ec0b9e250be0ffc764535378a9b",
+      "ok": true,
+      "record": "83563226cbf5.variorum.json"
+    },
+    "caucho-resin/resin-2.1.17.zip": {
+      "bytes": 3700898,
+      "sha256": "9652563659f76fc8622682ea8c967804af4313d56ea99c1167970437660dd709",
+      "ok": true,
+      "record": "9652563659f7.variorum.json"
+    },
+    "caucho-resin/resin-3.0.22.zip": {
+      "bytes": 8225612,
+      "sha256": "50d4a0a8e8fa63fb4209cdc1c100ca347b39ace05e2c2126eb57b48ae33cfd6c",
+      "ok": true,
+      "record": "50d4a0a8e8fa.variorum.json"
+    },
+    "caucho-resin/resin-3.1.7a.rar": {
+      "bytes": 16901318,
+      "sha256": "1d2bd855123cffade703f5fa5a585f8128e538627f68c8d24bdb3740f80843d1",
+      "ok": true,
+      "record": "1d2bd855123c.variorum.json"
+    },
+    "apache-ant/jakarta.zip": {
+      "bytes": 8575711,
+      "sha256": "285b2b3247a8c48fa494077ac3dcdab8521a8584e12b4e687e2deb61c72e4efe",
+      "ok": true,
+      "record": "285b2b3247a8.variorum.json"
+    },
+    "apache-ant/apache-ant-1.7.0-bin.zip": {
+      "bytes": 11390509,
+      "sha256": "830610c5fa2fb3c8ec93a4107a690acfc31eaec0b079f872aa43f3d129713706",
+      "ok": true,
+      "record": "830610c5fa2f.variorum.json"
+    },
+    "apache-ant/apache-ant-1.7.0-src.zip": {
+      "bytes": 9226947,
+      "sha256": "d2b24c91149bd59e8893dd3a3dc61e30b238792a2b970382facc2ccb76227124",
+      "ok": true,
+      "record": "d2b24c91149b.variorum.json"
+    },
+    "nodejs/node-v8.11.3-x64.msi": {
+      "bytes": 16662528,
+      "sha256": "d7e3057e921803159266ff1340283420a3e5053bad0c3ff951d8946a8f9aa66b",
+      "ok": true,
+      "record": "d7e3057e9218.variorum.json"
+    },
+    "payara-micro/payaramicro5194.jar": {
+      "bytes": 79432625,
+      "sha256": "4ce969e03593d80da75afe43ac923431b5a5b44221a114722c07e41ec9d92c3a",
+      "ok": true,
+      "record": "4ce969e03593.variorum.json"
+    },
+    "wampserver/wampserver3.0.6_x64_apache2.4.23_mysql5.7.14_php5.6.25-7.0.10.exe": {
+      "bytes": 219506793,
+      "sha256": "1e0adb23af1a7d91602be1bd7ed29c02e66c5eb4306f8185cf76f69c5fb78a34",
+      "ok": true,
+      "record": "1e0adb23af1a.variorum.json"
+    }
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "variorum": "0.1",
+  "id": "urn:variorum:sha256:2b1f201fefeec721c6578526bde4ead385d10bfd42ea342d972d1b07b29d4a2c",
+  "artifact": {
+    "digest": "sha256:2b1f201fefeec721c6578526bde4ead385d10bfd42ea342d972d1b07b29d4a2c",
+    "size": 11773320,
+    "mediaType": "application/x-msdownload",
+    "name": "apache-tomcat-10.0.0-M1.exe"
+  },
+  "scheme": {
+    "name": "custom",
+    "version": "Apache Tomcat 10.0.0-M1"
+  },
+  "created": "2026-12-07T09:24:12-06:00",
+  "producer": {
+    "name": "software-tools",
+    "kind": "software",
+    "software": {
+      "name": "ops/tools/variorum_record.py",
+      "version": "1.0.0"
+    }
+  },
+  "extensions": {
+    "variorum:conformance": [
+      "core"
+    ]
+  }
+}

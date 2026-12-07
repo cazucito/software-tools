@@ -1,0 +1,28 @@
+{
+  "variorum": "0.1",
+  "id": "urn:variorum:sha256:ac330ad4b60e42f942d3d93c61d23a0c570250c7420965464c0105e8ea6dc550",
+  "artifact": {
+    "digest": "sha256:ac330ad4b60e42f942d3d93c61d23a0c570250c7420965464c0105e8ea6dc550",
+    "size": 55978375,
+    "mediaType": "application/java-archive",
+    "name": "glassfish-installer-v2-b41d.jar"
+  },
+  "scheme": {
+    "name": "custom",
+    "version": "GlassFish 2 (b41d)"
+  },
+  "created": "2026-12-07T09:22:48-06:00",
+  "producer": {
+    "name": "software-tools",
+    "kind": "software",
+    "software": {
+      "name": "ops/tools/variorum_record.py",
+      "version": "1.0.0"
+    }
+  },
+  "extensions": {
+    "variorum:conformance": [
+      "core"
+    ]
+  }
+}

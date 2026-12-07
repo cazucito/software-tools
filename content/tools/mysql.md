@@ -8,7 +8,7 @@ context: "La base de datos relacional libre que acompañó la web de los 2000: l
 usedUntil: null
 successor: null
 successorSlug: null
-related: ["oracle-database", "oracle-sql-developer", "postgresql", "squirrel-sql", "sqlwave", "sql-assistant"]
+related: ["oracle-database", "oracle-sql-developer", "postgresql", "squirrel-sql", "sqlwave", "sql-assistant", "wampserver"]
 published: true
 ---
 

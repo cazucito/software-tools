@@ -1,0 +1,28 @@
+{
+  "variorum": "0.1",
+  "id": "urn:variorum:sha256:e6efe85f3aec005ce037bd740f512e23c136635c63e20e02589ee0d0c50c065c",
+  "artifact": {
+    "digest": "sha256:e6efe85f3aec005ce037bd740f512e23c136635c63e20e02589ee0d0c50c065c",
+    "size": 922778165,
+    "mediaType": "application/java-archive",
+    "name": "wls_121200.jar"
+  },
+  "scheme": {
+    "name": "custom",
+    "version": "WebLogic Server 12.1.2"
+  },
+  "created": "2026-12-07T09:18:26-06:00",
+  "producer": {
+    "name": "software-tools",
+    "kind": "software",
+    "software": {
+      "name": "ops/tools/variorum_record.py",
+      "version": "1.0.0"
+    }
+  },
+  "extensions": {
+    "variorum:conformance": [
+      "core"
+    ]
+  }
+}

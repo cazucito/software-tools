@@ -1,0 +1,28 @@
+{
+  "variorum": "0.1",
+  "id": "urn:variorum:sha256:830610c5fa2fb3c8ec93a4107a690acfc31eaec0b079f872aa43f3d129713706",
+  "artifact": {
+    "digest": "sha256:830610c5fa2fb3c8ec93a4107a690acfc31eaec0b079f872aa43f3d129713706",
+    "size": 11390509,
+    "mediaType": "application/zip",
+    "name": "apache-ant-1.7.0-bin.zip"
+  },
+  "scheme": {
+    "name": "custom",
+    "version": "Apache Ant 1.7.0"
+  },
+  "created": "2026-12-07T09:24:43-06:00",
+  "producer": {
+    "name": "software-tools",
+    "kind": "software",
+    "software": {
+      "name": "ops/tools/variorum_record.py",
+      "version": "1.0.0"
+    }
+  },
+  "extensions": {
+    "variorum:conformance": [
+      "core"
+    ]
+  }
+}

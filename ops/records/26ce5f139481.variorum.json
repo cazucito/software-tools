@@ -1,0 +1,28 @@
+{
+  "variorum": "0.1",
+  "id": "urn:variorum:sha256:26ce5f13948167b9bb7b9ce5bf59402f9c5b27d57ade3457463349ef5057d9bb",
+  "artifact": {
+    "digest": "sha256:26ce5f13948167b9bb7b9ce5bf59402f9c5b27d57ade3457463349ef5057d9bb",
+    "size": 166035674,
+    "mediaType": "application/java-archive",
+    "name": "jboss-eap-6.2.0-installer.jar"
+  },
+  "scheme": {
+    "name": "custom",
+    "version": "JBoss EAP 6.2.0"
+  },
+  "created": "2026-12-07T09:24:34-06:00",
+  "producer": {
+    "name": "software-tools",
+    "kind": "software",
+    "software": {
+      "name": "ops/tools/variorum_record.py",
+      "version": "1.0.0"
+    }
+  },
+  "extensions": {
+    "variorum:conformance": [
+      "core"
+    ]
+  }
+}

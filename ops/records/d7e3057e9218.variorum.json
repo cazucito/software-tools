@@ -1,0 +1,28 @@
+{
+  "variorum": "0.1",
+  "id": "urn:variorum:sha256:d7e3057e921803159266ff1340283420a3e5053bad0c3ff951d8946a8f9aa66b",
+  "artifact": {
+    "digest": "sha256:d7e3057e921803159266ff1340283420a3e5053bad0c3ff951d8946a8f9aa66b",
+    "size": 16662528,
+    "mediaType": "application/x-msi",
+    "name": "node-v8.11.3-x64.msi"
+  },
+  "scheme": {
+    "name": "custom",
+    "version": "Node.js 8.11.3 LTS (Carbon)"
+  },
+  "created": "2026-12-07T09:24:47-06:00",
+  "producer": {
+    "name": "software-tools",
+    "kind": "software",
+    "software": {
+      "name": "ops/tools/variorum_record.py",
+      "version": "1.0.0"
+    }
+  },
+  "extensions": {
+    "variorum:conformance": [
+      "core"
+    ]
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "variorum": "0.1",
+  "id": "urn:variorum:sha256:4b11c825f5365e74095a93ec04eea3958927dbf55afdec62fd8d00da92f80158",
+  "artifact": {
+    "digest": "sha256:4b11c825f5365e74095a93ec04eea3958927dbf55afdec62fd8d00da92f80158",
+    "size": 279391360,
+    "mediaType": "application/zip",
+    "name": "IDM_7_0_0.zip"
+  },
+  "scheme": {
+    "name": "custom",
+    "version": "Identity Manager 7.0"
+  },
+  "created": "2026-12-07T09:14:25-06:00",
+  "producer": {
+    "name": "software-tools",
+    "kind": "software",
+    "software": {
+      "name": "ops/tools/variorum_record.py",
+      "version": "1.0.0"
+    }
+  },
+  "extensions": {
+    "variorum:conformance": [
+      "core"
+    ]
+  }
+}

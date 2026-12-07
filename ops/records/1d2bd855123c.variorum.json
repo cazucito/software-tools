@@ -1,0 +1,28 @@
+{
+  "variorum": "0.1",
+  "id": "urn:variorum:sha256:1d2bd855123cffade703f5fa5a585f8128e538627f68c8d24bdb3740f80843d1",
+  "artifact": {
+    "digest": "sha256:1d2bd855123cffade703f5fa5a585f8128e538627f68c8d24bdb3740f80843d1",
+    "size": 16901318,
+    "mediaType": "application/octet-stream",
+    "name": "resin-3.1.7a.rar"
+  },
+  "scheme": {
+    "name": "custom",
+    "version": "Resin 3.1.7a"
+  },
+  "created": "2026-12-07T09:24:40-06:00",
+  "producer": {
+    "name": "software-tools",
+    "kind": "software",
+    "software": {
+      "name": "ops/tools/variorum_record.py",
+      "version": "1.0.0"
+    }
+  },
+  "extensions": {
+    "variorum:conformance": [
+      "core"
+    ]
+  }
+}

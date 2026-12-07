@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T08:19:52",
+  "generated_at": "2026-12-07T09:16:07",
   "base_url": "https://software-tools.pcabrera.com",
   "tools": {
     "aare-converter": [
@@ -76,6 +76,41 @@
         "source_url": "http://web.archive.org/web/20030603213815/http://www.adobe.com:80/products/photoshop/"
       }
     ],
+    "apache-ant": [
+      {
+        "filename": "apache-ant-1.7.0-bin.zip",
+        "version": "Apache Ant 1.7.0",
+        "variant": "Binarios (ZIP)",
+        "year": "2006",
+        "visibility": "clave",
+        "size": "10.9 MB",
+        "sha256": "830610c5fa2fb3c8ec93a4107a690acfc31eaec0b079f872aa43f3d129713706",
+        "license": "Apache License 2.0.",
+        "source_url": ""
+      },
+      {
+        "filename": "apache-ant-1.7.0-src.zip",
+        "version": "Apache Ant 1.7.0",
+        "variant": "Fuentes (ZIP)",
+        "year": "2006",
+        "visibility": "clave",
+        "size": "8.8 MB",
+        "sha256": "d2b24c91149bd59e8893dd3a3dc61e30b238792a2b970382facc2ccb76227124",
+        "license": "Apache License 2.0.",
+        "source_url": ""
+      },
+      {
+        "filename": "jakarta.zip",
+        "version": "Jakarta Ant 1.4.1",
+        "variant": "Distribución histórica (ZIP)",
+        "year": "2001",
+        "visibility": "clave",
+        "size": "8.2 MB",
+        "sha256": "285b2b3247a8c48fa494077ac3dcdab8521a8584e12b4e687e2deb61c72e4efe",
+        "license": "Apache License 2.0.",
+        "source_url": ""
+      }
+    ],
     "apache-derby": [
       {
         "filename": "db-derby-10.14.2.0-bin.tar.gz",
@@ -96,6 +131,151 @@
         "visibility": "clave",
         "size": "20.2 MB",
         "sha256": "7e2b30219aecb535c0c8027c724b9092704f6eaf25ecd69a4871c57be9b5fa64",
+        "license": "Apache License 2.0.",
+        "source_url": ""
+      }
+    ],
+    "apache-tomcat": [
+      {
+        "filename": "apache-tomcat-10.0.0-M1-windows-x64.zip",
+        "version": "Apache Tomcat 10.0.0-M1",
+        "variant": "Windows x64 (ZIP)",
+        "year": "2019",
+        "visibility": "clave",
+        "size": "11.7 MB",
+        "sha256": "8270afc8f66754d847914490b8f07d58c93e88c02d06f3183772ddfc3557476c",
+        "license": "Apache License 2.0.",
+        "source_url": ""
+      },
+      {
+        "filename": "apache-tomcat-10.0.0-M1.exe",
+        "version": "Apache Tomcat 10.0.0-M1",
+        "variant": "Windows x64 (instalador)",
+        "year": "2019",
+        "visibility": "clave",
+        "size": "11.2 MB",
+        "sha256": "2b1f201fefeec721c6578526bde4ead385d10bfd42ea342d972d1b07b29d4a2c",
+        "license": "Apache License 2.0.",
+        "source_url": ""
+      },
+      {
+        "filename": "apache-tomcat-8.0.27.zip",
+        "version": "Apache Tomcat 8.0.27",
+        "variant": "Árbol portable sin logs",
+        "year": "2015",
+        "visibility": "clave",
+        "size": "10.7 MB",
+        "sha256": "d346b8edf9831a146b13b5e4b5391750c1b5ad5454f0361f7d90f4edb35c4f72",
+        "license": "Apache License 2.0.",
+        "source_url": ""
+      },
+      {
+        "filename": "apache-tomcat-8.0.38-windows-x64.zip",
+        "version": "Apache Tomcat 8.0.38",
+        "variant": "Windows x64 (ZIP)",
+        "year": "2016",
+        "visibility": "clave",
+        "size": "10.4 MB",
+        "sha256": "df26223af4abe53c520eb4a487921c9656ba3dcd5670e228f2c6061b95c78c57",
+        "license": "Apache License 2.0.",
+        "source_url": ""
+      },
+      {
+        "filename": "apache-tomcat-8.5.51-windows-x64.zip",
+        "version": "Apache Tomcat 8.5.51",
+        "variant": "Windows x64 (ZIP)",
+        "year": "2019",
+        "visibility": "clave",
+        "size": "11.1 MB",
+        "sha256": "c83aa60c2d117653fcf121bb0360e89d1f33c9200879c73de21ffc71d6310029",
+        "license": "Apache License 2.0.",
+        "source_url": ""
+      },
+      {
+        "filename": "apache-tomcat-8.5.51.exe",
+        "version": "Apache Tomcat 8.5.51",
+        "variant": "Windows x64 (instalador)",
+        "year": "2019",
+        "visibility": "clave",
+        "size": "10.6 MB",
+        "sha256": "6dded25dd7b91c2bf45057eb37f83c38d42fae719443846938ff846b34716084",
+        "license": "Apache License 2.0.",
+        "source_url": ""
+      },
+      {
+        "filename": "apache-tomcat-9.0.31-windows-x64.zip",
+        "version": "Apache Tomcat 9.0.31",
+        "variant": "Windows x64 (ZIP)",
+        "year": "2019",
+        "visibility": "clave",
+        "size": "11.8 MB",
+        "sha256": "496f4eeb95489374877ee009185c297e9e2e5984f01a5decae3cc8793bf054e3",
+        "license": "Apache License 2.0.",
+        "source_url": ""
+      },
+      {
+        "filename": "apache-tomcat-9.0.31.exe",
+        "version": "Apache Tomcat 9.0.31",
+        "variant": "Windows x64 (instalador)",
+        "year": "2019",
+        "visibility": "clave",
+        "size": "11.3 MB",
+        "sha256": "41953b2845209917239d474a2fb6b51747a8cd04bb9b8637553f1abdec16a67a",
+        "license": "Apache License 2.0.",
+        "source_url": ""
+      },
+      {
+        "filename": "jakarta-tomcat-5.5.9-admin.zip",
+        "version": "Apache Tomcat 5.5.9",
+        "variant": "Administración (ZIP)",
+        "year": "2005",
+        "visibility": "clave",
+        "size": "2.2 MB",
+        "sha256": "58d36366f2d0b6b55eae2d6ce35d6478559a4507a039f81959b63f1a80b30bb5",
+        "license": "Apache License 2.0.",
+        "source_url": ""
+      },
+      {
+        "filename": "jakarta-tomcat-5.5.9-embed.zip",
+        "version": "Apache Tomcat 5.5.9",
+        "variant": "Embebido (ZIP)",
+        "year": "2005",
+        "visibility": "clave",
+        "size": "2.8 MB",
+        "sha256": "cb263853b1eb5d78f4618b62630b5c99d8a02f47e6ee812e0772d9d4147710d3",
+        "license": "Apache License 2.0.",
+        "source_url": ""
+      },
+      {
+        "filename": "jakarta-tomcat-5.5.9.zip",
+        "version": "Apache Tomcat 5.5.9",
+        "variant": "Distribución (ZIP)",
+        "year": "2005",
+        "visibility": "clave",
+        "size": "5.8 MB",
+        "sha256": "b86e9591e574cc9cafb909478ebe3671194c7e37ac8b68be0532f3e78bf08d13",
+        "license": "Apache License 2.0.",
+        "source_url": ""
+      },
+      {
+        "filename": "tomcat4118.zip",
+        "version": "Apache Tomcat 4.1.18",
+        "variant": "Árbol portable sin logs",
+        "year": "2003",
+        "visibility": "clave",
+        "size": "4.4 MB",
+        "sha256": "280184f78725be00b944bbc64370c517dd71624ca8d2c10daa27867cc5a7d898",
+        "license": "Apache License 2.0.",
+        "source_url": ""
+      },
+      {
+        "filename": "tomcat559.zip",
+        "version": "Apache Tomcat 5.5.9",
+        "variant": "Distribución con documentación (ZIP)",
+        "year": "2005",
+        "visibility": "clave",
+        "size": "8.8 MB",
+        "sha256": "ff12aab307c6a2d607444a72e9576357b3dcd188ed1edb3dd6d7d5f6f18f71e0",
         "license": "Apache License 2.0.",
         "source_url": ""
       }
@@ -482,6 +662,41 @@
         "sha256": "f0a33324f4915be0659389330492b03a85f3161071275b262fb1490e5d42988e",
         "license": "Freeware (Imaginality Productions).",
         "source_url": "https://www.softpedia.com/get/Multimedia/Audio/Audio-Players/C-4-Multimedia-Player.shtml"
+      }
+    ],
+    "caucho-resin": [
+      {
+        "filename": "resin-2.1.17.zip",
+        "version": "Resin 2.1.17",
+        "variant": "ZIP",
+        "year": "2004",
+        "visibility": "clave",
+        "size": "3.5 MB",
+        "sha256": "9652563659f76fc8622682ea8c967804af4313d56ea99c1167970437660dd709",
+        "license": "Caucho: propietario (licencia de desarrollo). Archivo personal.",
+        "source_url": ""
+      },
+      {
+        "filename": "resin-3.0.22.zip",
+        "version": "Resin 3.0.22",
+        "variant": "ZIP",
+        "year": "2006",
+        "visibility": "clave",
+        "size": "7.8 MB",
+        "sha256": "50d4a0a8e8fa63fb4209cdc1c100ca347b39ace05e2c2126eb57b48ae33cfd6c",
+        "license": "Caucho: propietario (licencia de desarrollo). Archivo personal.",
+        "source_url": ""
+      },
+      {
+        "filename": "resin-3.1.7a.rar",
+        "version": "Resin 3.1.7a",
+        "variant": "RAR",
+        "year": "2008",
+        "visibility": "clave",
+        "size": "16.1 MB",
+        "sha256": "1d2bd855123cffade703f5fa5a585f8128e538627f68c8d24bdb3740f80843d1",
+        "license": "Caucho: propietario (licencia de desarrollo). Archivo personal.",
+        "source_url": ""
       }
     ],
     "cd-storage-master": [
@@ -1552,6 +1767,96 @@
         "source_url": "http://web.archive.org/web/20000608223906/http://getright.com:80/"
       }
     ],
+    "glassfish": [
+      {
+        "filename": "glassfish-3.1-windows-ml.exe",
+        "version": "GlassFish 3.1",
+        "variant": "Windows (multilenguaje)",
+        "year": "2010",
+        "visibility": "clave",
+        "size": "61.2 MB",
+        "sha256": "decd4ad2926b2a5c98d7d67d88beb87a7930a9cf5313c660ea80e4a2fbcd626c",
+        "license": "CDDL/GPL v2 (open source). Archivo personal.",
+        "source_url": ""
+      },
+      {
+        "filename": "glassfish-3.1.2-windows.exe",
+        "version": "GlassFish 3.1.2",
+        "variant": "Windows",
+        "year": "2011",
+        "visibility": "clave",
+        "size": "53.8 MB",
+        "sha256": "883a2eed5150ca2bb00147288345d9ee2ec6db29c747527310767c435d34c08d",
+        "license": "CDDL/GPL v2 (open source). Archivo personal.",
+        "source_url": ""
+      },
+      {
+        "filename": "glassfish-3.1.2.2-windows.exe",
+        "version": "GlassFish 3.1.2.2",
+        "variant": "Windows",
+        "year": "2012",
+        "visibility": "clave",
+        "size": "54.6 MB",
+        "sha256": "7eb3107de71538538e7eed5cabd1c7046bc3e3cd9ce8ad3d024b4430db5210f0",
+        "license": "CDDL/GPL v2 (open source). Archivo personal.",
+        "source_url": ""
+      },
+      {
+        "filename": "glassfish-4.1.1.zip",
+        "version": "GlassFish 4.1.1",
+        "variant": "ZIP",
+        "year": "2015",
+        "visibility": "clave",
+        "size": "176.3 MB",
+        "sha256": "d50ea72757be671a22235175762368b5cc2f5eb99a941f63f1de4cf526722601",
+        "license": "CDDL/GPL v2 (open source). Archivo personal.",
+        "source_url": ""
+      },
+      {
+        "filename": "glassfish-4.1.2.zip",
+        "version": "GlassFish 4.1.2",
+        "variant": "ZIP",
+        "year": "2016",
+        "visibility": "clave",
+        "size": "104.9 MB",
+        "sha256": "68d5c0d95152a07e68e9b00535b11e7b8727646eb8bca05f918abdadebac7266",
+        "license": "CDDL/GPL v2 (open source). Archivo personal.",
+        "source_url": ""
+      },
+      {
+        "filename": "glassfish-5.0-web.zip",
+        "version": "GlassFish 5.0",
+        "variant": "Web Profile (ZIP)",
+        "year": "2017",
+        "visibility": "clave",
+        "size": "65.0 MB",
+        "sha256": "e27d3cf6ca13fb37d41420429300a1c4bb54bcf60e45aa08c58af8f493f967e5",
+        "license": "CDDL/GPL v2 (open source). Archivo personal.",
+        "source_url": ""
+      },
+      {
+        "filename": "glassfish-5.0.zip",
+        "version": "GlassFish 5.0",
+        "variant": "ZIP",
+        "year": "2017",
+        "visibility": "clave",
+        "size": "114.2 MB",
+        "sha256": "85450f0cd4875729d64be6bcbf7ed8f61009ea0f23d3be453c6f3d1dbab02420",
+        "license": "CDDL/GPL v2 (open source). Archivo personal.",
+        "source_url": ""
+      },
+      {
+        "filename": "glassfish-installer-v2-b41d.jar",
+        "version": "GlassFish 2 (b41d)",
+        "variant": "Instalador (JAR)",
+        "year": "2006",
+        "visibility": "clave",
+        "size": "53.4 MB",
+        "sha256": "ac330ad4b60e42f942d3d93c61d23a0c570250c7420965464c0105e8ea6dc550",
+        "license": "CDDL/GPL v2 (open source). Archivo personal.",
+        "source_url": ""
+      }
+    ],
     "graphedit": [
       {
         "filename": "graphedit.zip",
@@ -2617,6 +2922,52 @@
         "source_url": ""
       }
     ],
+    "jboss": [
+      {
+        "filename": "jboss-4.0.2.zip",
+        "version": "JBoss AS 4.0.2",
+        "variant": "Distribución (ZIP)",
+        "year": "2005",
+        "visibility": "clave",
+        "size": "59.2 MB",
+        "sha256": "b5bf5662765405a2f0895cb259d9f39dafc7523ba33b3e71fef527434c927f34",
+        "license": "LGPL. Archivo personal.",
+        "source_url": ""
+      },
+      {
+        "filename": "jboss-eap-6.2.0-installer.jar",
+        "version": "JBoss EAP 6.2.0",
+        "variant": "Instalador (JAR)",
+        "year": "2013",
+        "visibility": "clave",
+        "size": "158.3 MB",
+        "sha256": "26ce5f13948167b9bb7b9ce5bf59402f9c5b27d57ade3457463349ef5057d9bb",
+        "license": "Red Hat: suscripción. Archivo personal.",
+        "source_url": ""
+      },
+      {
+        "filename": "jboss4guide.zip",
+        "version": "JBoss AS 4.0",
+        "variant": "Guía (ZIP)",
+        "year": "2005",
+        "visibility": "clave",
+        "size": "7.8 MB",
+        "sha256": "8c30c7f7268c1e75765ee19c2dc32adbaf182e99333fd693eebfc2aa274a2d0c",
+        "license": "Documentación. Archivo personal.",
+        "source_url": ""
+      },
+      {
+        "filename": "startguide40.zip",
+        "version": "JBoss AS 4.0",
+        "variant": "Guía de inicio (ZIP)",
+        "year": "2005",
+        "visibility": "clave",
+        "size": "879 KB",
+        "sha256": "83563226cbf53c58f6e7f6090399186810397ec0b9e250be0ffc764535378a9b",
+        "license": "Documentación. Archivo personal.",
+        "source_url": ""
+      }
+    ],
     "jcreator": [
       {
         "filename": "JCreator-3.10-setup.exe",
@@ -3620,6 +3971,19 @@
         "source_url": "https://web.archive.org/web/20050108094649/http://www.fastream.com/"
       }
     ],
+    "nodejs": [
+      {
+        "filename": "node-v8.11.3-x64.msi",
+        "version": "Node.js 8.11.3 LTS (Carbon)",
+        "variant": "Windows x64 (MSI)",
+        "year": "2018",
+        "visibility": "clave",
+        "size": "15.9 MB",
+        "sha256": "d7e3057e921803159266ff1340283420a3e5053bad0c3ff951d8946a8f9aa66b",
+        "license": "MIT.",
+        "source_url": ""
+      }
+    ],
     "norton-ghost": [
       {
         "filename": "norton-ghost-11.0-portable.zip",
@@ -3680,6 +4044,19 @@
         "size": "465 KB",
         "sha256": "0482805e84f3b0ef9a64ba78ccbdb0a997c5510e10f9cc43b6db9a5effcaaf19",
         "license": "Freeware (filtro DirectShow).",
+        "source_url": ""
+      }
+    ],
+    "oracle-access-manager": [
+      {
+        "filename": "AccessManager7_1update1.zip",
+        "version": "Access Manager 7.1 Update 1",
+        "variant": "Windows (actualización)",
+        "year": "2007",
+        "visibility": "clave",
+        "size": "166.7 MB",
+        "sha256": "1dacc51621a91d85af0d289edda5a988517070fabb2112967ce1e836286a2c9e",
+        "license": "Oracle: propietario. Archivo personal.",
         "source_url": ""
       }
     ],
@@ -3839,6 +4216,107 @@
         "source_url": ""
       }
     ],
+    "oracle-identity-manager": [
+      {
+        "filename": "IDM8_Installing.zip",
+        "version": "Identity Manager 8.0",
+        "variant": "Guía de instalación (ZIP)",
+        "year": "2007",
+        "visibility": "clave",
+        "size": "3.9 MB",
+        "sha256": "35c34c29e262b1f18b319e2c4a43ef148df29a6c1b7dacfb2ee0c874aaec891f",
+        "license": "Oracle/Sun: documentación. Archivo personal.",
+        "source_url": ""
+      },
+      {
+        "filename": "IDM_7_0_0.rar",
+        "version": "Identity Manager 7.0",
+        "variant": "Kit de desarrollo/IDE (RAR)",
+        "year": "2006",
+        "visibility": "clave",
+        "size": "197.2 MB",
+        "sha256": "9bfeacd75cd2a3632acb17cf2bfc8aa73322c2f69f9d2ea22942e430ca15bba2",
+        "license": "Oracle/Sun: propietario. Archivo personal.",
+        "source_url": ""
+      },
+      {
+        "filename": "IDM_7_0_0.zip",
+        "version": "Identity Manager 7.0",
+        "variant": "Instalador completo (ZIP)",
+        "year": "2006",
+        "visibility": "clave",
+        "size": "266.4 MB",
+        "sha256": "4b11c825f5365e74095a93ec04eea3958927dbf55afdec62fd8d00da92f80158",
+        "license": "Oracle/Sun: propietario. Archivo personal.",
+        "source_url": ""
+      },
+      {
+        "filename": "IDM_8_0_0_0.zip",
+        "version": "Identity Manager 8.0",
+        "variant": "Instalador (ZIP)",
+        "year": "2007",
+        "visibility": "clave",
+        "size": "144.3 MB",
+        "sha256": "4da26701685acf66600041cba1324c89dad31707416422b68e016c839ed7f91e",
+        "license": "Oracle/Sun: propietario. Archivo personal.",
+        "source_url": ""
+      },
+      {
+        "filename": "IDM_8_0_L10N_RTM.zip",
+        "version": "Identity Manager 8.0",
+        "variant": "Localización (L10N, ZIP)",
+        "year": "2007",
+        "visibility": "clave",
+        "size": "30.2 MB",
+        "sha256": "1bffa7c0a51954bfe5ed292b485d0480abe25edbbb7bc8e8a3038427c4bc88e3",
+        "license": "Oracle/Sun: propietario. Archivo personal.",
+        "source_url": ""
+      },
+      {
+        "filename": "IdM6-2008.rar",
+        "version": "Identity Manager 6.0",
+        "variant": "Instalador (RAR)",
+        "year": "2008",
+        "visibility": "clave",
+        "size": "114.0 MB",
+        "sha256": "13ef3642f816616430795b490cdf29b49ba635193131b9a37e6c21e476109d17",
+        "license": "Oracle/Sun: propietario. Archivo personal.",
+        "source_url": ""
+      },
+      {
+        "filename": "REF.zip",
+        "version": "Identity Manager REF",
+        "variant": "Kit de referencia y ejemplos (ZIP)",
+        "year": "2007",
+        "visibility": "clave",
+        "size": "27.4 MB",
+        "sha256": "b417f5a7bb6911bf20d5c02608a53b654dfc5557f5f19833a54105e309e69cd1",
+        "license": "Oracle/Sun: propietario. Archivo personal.",
+        "source_url": ""
+      },
+      {
+        "filename": "com-sun-idm-ide_8.1.0.20080630.nbm",
+        "version": "Identity Manager IDE 8.1.0",
+        "variant": "Plugin NetBeans (NBM)",
+        "year": "2008",
+        "visibility": "clave",
+        "size": "4.8 MB",
+        "sha256": "482a84830f235f4843f7be3c50487cb71e50ef32e2094b65ab086a607bebdfca",
+        "license": "Oracle/Sun: propietario. Archivo personal.",
+        "source_url": ""
+      },
+      {
+        "filename": "com.sun.idm.ide_8.1.0.20080630.jar",
+        "version": "Identity Manager IDE 8.1.0",
+        "variant": "Plugin (JAR)",
+        "year": "2008",
+        "visibility": "clave",
+        "size": "4.5 MB",
+        "sha256": "179e9828897dd05aedb1c32075a6585ed487cf8b50f171ffa3714d7940e241da",
+        "license": "Oracle/Sun: propietario. Archivo personal.",
+        "source_url": ""
+      }
+    ],
     "oracle-linux": [
       {
         "filename": "V46135-01.iso",
@@ -3884,6 +4362,129 @@
         "size": "173.6 MB",
         "sha256": "da9e54f849d22acc11b7d24d7ac0ca795f91c05e7c7f93a368821320abad9c7f",
         "license": "Oracle: propietario, distribución gratuita. Archivo personal.",
+        "source_url": ""
+      }
+    ],
+    "oracle-weblogic-server": [
+      {
+        "filename": "fmw_12.1.3.0.0_wls.jar",
+        "version": "WebLogic Server 12.1.3",
+        "variant": "Instalador genérico (JAR)",
+        "year": "2014",
+        "visibility": "clave",
+        "size": "880.4 MB",
+        "sha256": "6a5367abb241d0f07385c64587cfa54a79aff4ad7c4e87e2e43a74ef16f90ba2",
+        "license": "Oracle: propietario. Archivo personal.",
+        "source_url": ""
+      },
+      {
+        "filename": "fmw_12.2.1.0.0_wls_quick.jar",
+        "version": "WebLogic Server 12.2.1.0.0",
+        "variant": "Instalador quick (JAR)",
+        "year": "2015",
+        "visibility": "clave",
+        "size": "211.3 MB",
+        "sha256": "8be0f0ada8f8b1fcf6236db1982a3ea01b36ea0b5abb6041ba70cc768e69c59d",
+        "license": "Oracle: propietario. Archivo personal.",
+        "source_url": ""
+      },
+      {
+        "filename": "fmw_12.2.1.1.0_wls_quick_Disk1_1of1.zip",
+        "version": "WebLogic Server 12.2.1.1.0",
+        "variant": "Instalador quick (ZIP)",
+        "year": "2017",
+        "visibility": "clave",
+        "size": "208.5 MB",
+        "sha256": "9b06ee0f80ee8bc880046fb9f7205425ed9349ef2ffcc88f6a365857b52f2a01",
+        "license": "Oracle: propietario. Archivo personal.",
+        "source_url": ""
+      },
+      {
+        "filename": "fmw_12.2.1.3.0_wls_quick_Disk1_1of1.zip",
+        "version": "WebLogic Server 12.2.1.3.0",
+        "variant": "Instalador quick (ZIP)",
+        "year": "2017",
+        "visibility": "clave",
+        "size": "230.9 MB",
+        "sha256": "1109ea6b21190f6f4e7dbcdfcfe35846a31b5fba04223863e4e002473c866511",
+        "license": "Oracle: propietario. Archivo personal.",
+        "source_url": ""
+      },
+      {
+        "filename": "fmw_12.2.1.4.0_wls.jar",
+        "version": "WebLogic Server 12.2.1.4.0",
+        "variant": "Instalador (JAR)",
+        "year": "2019",
+        "visibility": "clave",
+        "size": "826.6 MB",
+        "sha256": "84570f047ac95eed7f101353c05b1c1b6b6313fc322925d4ae69cca1900da276",
+        "license": "Oracle: propietario. Archivo personal.",
+        "source_url": ""
+      },
+      {
+        "filename": "wls1211_dev.zip",
+        "version": "WebLogic Server 12.1.1",
+        "variant": "Distribución de desarrollo (ZIP)",
+        "year": "2011",
+        "visibility": "clave",
+        "size": "182.7 MB",
+        "sha256": "0c90177cfb339c41248240932f8cc08ee48bab4743960c54fc17258a6e5edffb",
+        "license": "Oracle: propietario. Archivo personal.",
+        "source_url": ""
+      },
+      {
+        "filename": "wls1211_win32.exe",
+        "version": "WebLogic Server 12.1.1",
+        "variant": "Instalador Windows",
+        "year": "2011",
+        "visibility": "clave",
+        "size": "800.0 MB",
+        "sha256": "070c1abce00ea6e241e4563457424e0c4d4c6e20ffc2ce0f9c40085c04636142",
+        "license": "Oracle: propietario. Archivo personal.",
+        "source_url": ""
+      },
+      {
+        "filename": "wls1212_dev.zip",
+        "version": "WebLogic Server 12.1.2",
+        "variant": "Distribución de desarrollo (ZIP)",
+        "year": "2012",
+        "visibility": "clave",
+        "size": "181.6 MB",
+        "sha256": "7dfd73617cbffc95b60a83c78815160c67679b7e7bd00b7c5736f9007d36ec60",
+        "license": "Oracle: propietario. Archivo personal.",
+        "source_url": ""
+      },
+      {
+        "filename": "wls1213_dev.zip",
+        "version": "WebLogic Server 12.1.3",
+        "variant": "Distribución de desarrollo (ZIP)",
+        "year": "2014",
+        "visibility": "clave",
+        "size": "189.5 MB",
+        "sha256": "2d4ab20b6e6222f90121520db4149f500612aeaa170704841e61fd00ce242519",
+        "license": "Oracle: propietario. Archivo personal.",
+        "source_url": ""
+      },
+      {
+        "filename": "wls1213_dev_update3.zip",
+        "version": "WebLogic Server 12.1.3",
+        "variant": "Distribución de desarrollo Update 3 (ZIP)",
+        "year": "2014",
+        "visibility": "clave",
+        "size": "189.6 MB",
+        "sha256": "9fae17beb862f49c8c1ca21a95711c9527fb4620777264c00153ffdec3e367ab",
+        "license": "Oracle: propietario. Archivo personal.",
+        "source_url": ""
+      },
+      {
+        "filename": "wls_121200.jar",
+        "version": "WebLogic Server 12.1.2",
+        "variant": "Instalador genérico (JAR)",
+        "year": "2012",
+        "visibility": "clave",
+        "size": "880.0 MB",
+        "sha256": "e6efe85f3aec005ce037bd740f512e23c136635c63e20e02589ee0d0c50c065c",
+        "license": "Oracle: propietario. Archivo personal.",
         "source_url": ""
       }
     ],
@@ -3944,6 +4545,19 @@
         "sha256": "8c56352b318e8a2e1962e3e10d71517408c5ee954e6427c92ac28b75676e28c9",
         "license": "Shareware — Jasc Software",
         "source_url": "http://web.archive.org/web/20010603073327/http://www.jasc.com:80/"
+      }
+    ],
+    "payara-micro": [
+      {
+        "filename": "payaramicro5194.jar",
+        "version": "Payara Micro 5.194",
+        "variant": "JAR ejecutable",
+        "year": "2019",
+        "visibility": "clave",
+        "size": "75.8 MB",
+        "sha256": "4ce969e03593d80da75afe43ac923431b5a5b44221a114722c07e41ec9d92c3a",
+        "license": "CDDL/GPL v2 (open source).",
+        "source_url": ""
       }
     ],
     "pdf-xchange": [
@@ -5277,6 +5891,19 @@
         "sha256": "f1d0b5f5b1a574dc1c9f68e2605d3cfec6bd008f3a7edd8ae013d2865e43c5af",
         "license": "RealVNC (comercial) y TigerVNC (GPLv2)",
         "source_url": "https://www.realvnc.com/"
+      }
+    ],
+    "wampserver": [
+      {
+        "filename": "wampserver3.0.6_x64_apache2.4.23_mysql5.7.14_php5.6.25-7.0.10.exe",
+        "version": "WampServer 3.0.6 x64",
+        "variant": "Windows (Apache 2.4.23, MySQL 5.7.14, PHP 5.6/7.0)",
+        "year": "2016",
+        "visibility": "clave",
+        "size": "209.3 MB",
+        "sha256": "1e0adb23af1a7d91602be1bd7ed29c02e66c5eb4306f8185cf76f69c5fb78a34",
+        "license": "GPL v2 (pila); componentes con sus licencias.",
+        "source_url": ""
       }
     ],
     "wcreator": [

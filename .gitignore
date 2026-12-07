@@ -39,6 +39,14 @@ ops/reports/db-verify.log
 ops/reports/db-upload-pilot.json
 ops/reports/db-upload-pilot-state.json
 
+# Servers batch transient files
+ops/reports/.servers-sha256.json
+ops/reports/servers-upload.log
+ops/reports/servers-register.log
+ops/reports/servers-verify.log
+ops/reports/servers-upload-pilot.json
+ops/reports/servers-upload-pilot-state.json
+
 # Java batch transient state (log + resumable upload state)
 ops/reports/java-upload.log
 ops/reports/java-upload-state.json

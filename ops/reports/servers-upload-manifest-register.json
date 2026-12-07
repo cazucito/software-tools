@@ -1,0 +1,334 @@
+{
+  "items": {
+    "AccessManager7_1update1.zip": {
+      "slug": "oracle-access-manager",
+      "ok": true,
+      "message": "Archivo registrado.",
+      "checked_at": "2026-12-07T15:11:50+00:00"
+    },
+    "IdM6-2008.rar": {
+      "slug": "oracle-identity-manager",
+      "ok": true,
+      "message": "Archivo registrado.",
+      "checked_at": "2026-12-07T15:11:51+00:00"
+    },
+    "IDM_7_0_0.zip": {
+      "slug": "oracle-identity-manager",
+      "ok": true,
+      "message": "Archivo registrado.",
+      "checked_at": "2026-12-07T15:11:52+00:00"
+    },
+    "IDM_7_0_0.rar": {
+      "slug": "oracle-identity-manager",
+      "ok": true,
+      "message": "Archivo registrado.",
+      "checked_at": "2026-12-07T15:11:54+00:00"
+    },
+    "IDM_8_0_0_0.zip": {
+      "slug": "oracle-identity-manager",
+      "ok": true,
+      "message": "Archivo registrado.",
+      "checked_at": "2026-12-07T15:11:55+00:00"
+    },
+    "IDM_8_0_L10N_RTM.zip": {
+      "slug": "oracle-identity-manager",
+      "ok": true,
+      "message": "Archivo registrado.",
+      "checked_at": "2026-12-07T15:11:55+00:00"
+    },
+    "IDM8_Installing.zip": {
+      "slug": "oracle-identity-manager",
+      "ok": true,
+      "message": "Archivo registrado.",
+      "checked_at": "2026-12-07T15:11:56+00:00"
+    },
+    "com-sun-idm-ide_8.1.0.20080630.nbm": {
+      "slug": "oracle-identity-manager",
+      "ok": true,
+      "message": "Archivo registrado.",
+      "checked_at": "2026-12-07T15:11:57+00:00"
+    },
+    "com.sun.idm.ide_8.1.0.20080630.jar": {
+      "slug": "oracle-identity-manager",
+      "ok": true,
+      "message": "Archivo registrado.",
+      "checked_at": "2026-12-07T15:11:57+00:00"
+    },
+    "REF.zip": {
+      "slug": "oracle-identity-manager",
+      "ok": true,
+      "message": "Archivo registrado.",
+      "checked_at": "2026-12-07T15:11:58+00:00"
+    },
+    "wls1211_dev.zip": {
+      "slug": "oracle-weblogic-server",
+      "ok": true,
+      "message": "Archivo registrado.",
+      "checked_at": "2026-12-07T15:11:59+00:00"
+    },
+    "wls1211_win32.exe": {
+      "slug": "oracle-weblogic-server",
+      "ok": true,
+      "message": "Archivo registrado.",
+      "checked_at": "2026-12-07T15:12:03+00:00"
+    },
+    "wls1212_dev.zip": {
+      "slug": "oracle-weblogic-server",
+      "ok": true,
+      "message": "Archivo registrado.",
+      "checked_at": "2026-12-07T15:12:04+00:00"
+    },
+    "wls_121200.jar": {
+      "slug": "oracle-weblogic-server",
+      "ok": true,
+      "message": "Archivo registrado.",
+      "checked_at": "2026-12-07T15:12:08+00:00"
+    },
+    "wls1213_dev.zip": {
+      "slug": "oracle-weblogic-server",
+      "ok": true,
+      "message": "Archivo registrado.",
+      "checked_at": "2026-12-07T15:12:10+00:00"
+    },
+    "wls1213_dev_update3.zip": {
+      "slug": "oracle-weblogic-server",
+      "ok": true,
+      "message": "Archivo registrado.",
+      "checked_at": "2026-12-07T15:12:11+00:00"
+    },
+    "fmw_12.1.3.0.0_wls.jar": {
+      "slug": "oracle-weblogic-server",
+      "ok": true,
+      "message": "Archivo registrado.",
+      "checked_at": "2026-12-07T15:12:15+00:00"
+    },
+    "fmw_12.2.1.0.0_wls_quick.jar": {
+      "slug": "oracle-weblogic-server",
+      "ok": true,
+      "message": "Archivo registrado.",
+      "checked_at": "2026-12-07T15:12:17+00:00"
+    },
+    "fmw_12.2.1.1.0_wls_quick_Disk1_1of1.zip": {
+      "slug": "oracle-weblogic-server",
+      "ok": true,
+      "message": "Archivo registrado.",
+      "checked_at": "2026-12-07T15:12:18+00:00"
+    },
+    "fmw_12.2.1.3.0_wls_quick_Disk1_1of1.zip": {
+      "slug": "oracle-weblogic-server",
+      "ok": true,
+      "message": "Archivo registrado.",
+      "checked_at": "2026-12-07T15:12:20+00:00"
+    },
+    "fmw_12.2.1.4.0_wls.jar": {
+      "slug": "oracle-weblogic-server",
+      "ok": true,
+      "message": "Archivo registrado.",
+      "checked_at": "2026-12-07T15:12:23+00:00"
+    },
+    "glassfish-installer-v2-b41d.jar": {
+      "slug": "glassfish",
+      "ok": true,
+      "message": "Archivo registrado.",
+      "checked_at": "2026-12-07T15:12:24+00:00"
+    },
+    "glassfish-3.1-windows-ml.exe": {
+      "slug": "glassfish",
+      "ok": true,
+      "message": "Archivo registrado.",
+      "checked_at": "2026-12-07T15:12:25+00:00"
+    },
+    "glassfish-3.1.2-windows.exe": {
+      "slug": "glassfish",
+      "ok": true,
+      "message": "Archivo registrado.",
+      "checked_at": "2026-12-07T15:12:26+00:00"
+    },
+    "glassfish-3.1.2.2-windows.exe": {
+      "slug": "glassfish",
+      "ok": true,
+      "message": "Archivo registrado.",
+      "checked_at": "2026-12-07T15:12:27+00:00"
+    },
+    "glassfish-4.1.1.zip": {
+      "slug": "glassfish",
+      "ok": true,
+      "message": "Archivo registrado.",
+      "checked_at": "2026-12-07T15:12:28+00:00"
+    },
+    "glassfish-4.1.2.zip": {
+      "slug": "glassfish",
+      "ok": true,
+      "message": "Archivo registrado.",
+      "checked_at": "2026-12-07T15:12:29+00:00"
+    },
+    "glassfish-5.0.zip": {
+      "slug": "glassfish",
+      "ok": true,
+      "message": "Archivo registrado.",
+      "checked_at": "2026-12-07T15:12:30+00:00"
+    },
+    "glassfish-5.0-web.zip": {
+      "slug": "glassfish",
+      "ok": true,
+      "message": "Archivo registrado.",
+      "checked_at": "2026-12-07T15:12:31+00:00"
+    },
+    "tomcat4118.zip": {
+      "slug": "apache-tomcat",
+      "ok": true,
+      "message": "Archivo registrado.",
+      "checked_at": "2026-12-07T15:12:31+00:00"
+    },
+    "jakarta-tomcat-5.5.9.zip": {
+      "slug": "apache-tomcat",
+      "ok": true,
+      "message": "Archivo registrado.",
+      "checked_at": "2026-12-07T15:12:32+00:00"
+    },
+    "jakarta-tomcat-5.5.9-admin.zip": {
+      "slug": "apache-tomcat",
+      "ok": true,
+      "message": "Archivo registrado.",
+      "checked_at": "2026-12-07T15:12:32+00:00"
+    },
+    "jakarta-tomcat-5.5.9-embed.zip": {
+      "slug": "apache-tomcat",
+      "ok": true,
+      "message": "Archivo registrado.",
+      "checked_at": "2026-12-07T15:12:33+00:00"
+    },
+    "tomcat559.zip": {
+      "slug": "apache-tomcat",
+      "ok": true,
+      "message": "Archivo registrado.",
+      "checked_at": "2026-12-07T15:12:33+00:00"
+    },
+    "apache-tomcat-8.0.27.zip": {
+      "slug": "apache-tomcat",
+      "ok": true,
+      "message": "Archivo registrado.",
+      "checked_at": "2026-12-07T15:12:34+00:00"
+    },
+    "apache-tomcat-8.0.38-windows-x64.zip": {
+      "slug": "apache-tomcat",
+      "ok": true,
+      "message": "Archivo registrado.",
+      "checked_at": "2026-12-07T15:12:35+00:00"
+    },
+    "apache-tomcat-8.5.51-windows-x64.zip": {
+      "slug": "apache-tomcat",
+      "ok": true,
+      "message": "Archivo registrado.",
+      "checked_at": "2026-12-07T15:12:35+00:00"
+    },
+    "apache-tomcat-8.5.51.exe": {
+      "slug": "apache-tomcat",
+      "ok": true,
+      "message": "Archivo registrado.",
+      "checked_at": "2026-12-07T15:12:36+00:00"
+    },
+    "apache-tomcat-9.0.31-windows-x64.zip": {
+      "slug": "apache-tomcat",
+      "ok": true,
+      "message": "Archivo registrado.",
+      "checked_at": "2026-12-07T15:12:37+00:00"
+    },
+    "apache-tomcat-9.0.31.exe": {
+      "slug": "apache-tomcat",
+      "ok": true,
+      "message": "Archivo registrado.",
+      "checked_at": "2026-12-07T15:12:37+00:00"
+    },
+    "apache-tomcat-10.0.0-M1-windows-x64.zip": {
+      "slug": "apache-tomcat",
+      "ok": true,
+      "message": "Archivo registrado.",
+      "checked_at": "2026-12-07T15:12:38+00:00"
+    },
+    "apache-tomcat-10.0.0-M1.exe": {
+      "slug": "apache-tomcat",
+      "ok": true,
+      "message": "Archivo registrado.",
+      "checked_at": "2026-12-07T15:12:38+00:00"
+    },
+    "jboss-4.0.2.zip": {
+      "slug": "jboss",
+      "ok": true,
+      "message": "Archivo registrado.",
+      "checked_at": "2026-12-07T15:12:39+00:00"
+    },
+    "jboss-eap-6.2.0-installer.jar": {
+      "slug": "jboss",
+      "ok": true,
+      "message": "Archivo registrado.",
+      "checked_at": "2026-12-07T15:12:40+00:00"
+    },
+    "jboss4guide.zip": {
+      "slug": "jboss",
+      "ok": true,
+      "message": "Archivo registrado.",
+      "checked_at": "2026-12-07T15:12:41+00:00"
+    },
+    "startguide40.zip": {
+      "slug": "jboss",
+      "ok": true,
+      "message": "Archivo registrado.",
+      "checked_at": "2026-12-07T15:12:42+00:00"
+    },
+    "resin-2.1.17.zip": {
+      "slug": "caucho-resin",
+      "ok": true,
+      "message": "Archivo registrado.",
+      "checked_at": "2026-12-07T15:12:42+00:00"
+    },
+    "resin-3.0.22.zip": {
+      "slug": "caucho-resin",
+      "ok": true,
+      "message": "Archivo registrado.",
+      "checked_at": "2026-12-07T15:12:43+00:00"
+    },
+    "resin-3.1.7a.rar": {
+      "slug": "caucho-resin",
+      "ok": true,
+      "message": "Archivo registrado.",
+      "checked_at": "2026-12-07T15:12:43+00:00"
+    },
+    "jakarta.zip": {
+      "slug": "apache-ant",
+      "ok": true,
+      "message": "Archivo registrado.",
+      "checked_at": "2026-12-07T15:12:44+00:00"
+    },
+    "apache-ant-1.7.0-bin.zip": {
+      "slug": "apache-ant",
+      "ok": true,
+      "message": "Archivo registrado.",
+      "checked_at": "2026-12-07T15:12:44+00:00"
+    },
+    "apache-ant-1.7.0-src.zip": {
+      "slug": "apache-ant",
+      "ok": true,
+      "message": "Archivo registrado.",
+      "checked_at": "2026-12-07T15:12:45+00:00"
+    },
+    "node-v8.11.3-x64.msi": {
+      "slug": "nodejs",
+      "ok": true,
+      "message": "Archivo registrado.",
+      "checked_at": "2026-12-07T15:12:46+00:00"
+    },
+    "payaramicro5194.jar": {
+      "slug": "payara-micro",
+      "ok": true,
+      "message": "Archivo registrado.",
+      "checked_at": "2026-12-07T15:12:47+00:00"
+    },
+    "wampserver3.0.6_x64_apache2.4.23_mysql5.7.14_php5.6.25-7.0.10.exe": {
+      "slug": "wampserver",
+      "ok": true,
+      "message": "Archivo registrado.",
+      "checked_at": "2026-12-07T15:12:48+00:00"
+    }
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "variorum": "0.1",
+  "id": "urn:variorum:sha256:883a2eed5150ca2bb00147288345d9ee2ec6db29c747527310767c435d34c08d",
+  "artifact": {
+    "digest": "sha256:883a2eed5150ca2bb00147288345d9ee2ec6db29c747527310767c435d34c08d",
+    "size": 56426918,
+    "mediaType": "application/x-msdownload",
+    "name": "glassfish-3.1.2-windows.exe"
+  },
+  "scheme": {
+    "name": "custom",
+    "version": "GlassFish 3.1.2"
+  },
+  "created": "2026-12-07T09:23:00-06:00",
+  "producer": {
+    "name": "software-tools",
+    "kind": "software",
+    "software": {
+      "name": "ops/tools/variorum_record.py",
+      "version": "1.0.0"
+    }
+  },
+  "extensions": {
+    "variorum:conformance": [
+      "core"
+    ]
+  }
+}

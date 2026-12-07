@@ -79,7 +79,8 @@
       {"slug": "pruebas-de-software", "label": "Pruebas de software", "tools": ["soapui"]},
       {"slug": "procesos", "label": "Procesos (BPM)", "tools": ["savvion-process-modeler"]},
       {"slug": "controladores", "label": "Controladores", "tools": ["bluetooth-suite"]},
-      {"slug": "interfaces-graficas", "label": "Interfaces gráficas", "tools": ["scene-builder", "abagui-builder"]}
+      {"slug": "interfaces-graficas", "label": "Interfaces gráficas", "tools": ["scene-builder", "abagui-builder"]},
+      {"slug": "build", "label": "Build", "tools": ["apache-ant"]}
     ],
     "editor": [
       {"slug": "ides", "label": "IDEs",
@@ -94,7 +95,8 @@
       {"slug": "borland", "label": "Borland",
        "tools": ["turbo-c", "borland-cpp", "borland-pascal-7", "delphi"]},
       {"slug": "basic", "label": "BASIC", "tools": ["qbasic", "visual-basic-6", "visual-basic-net"]},
-      {"slug": "java", "label": "Java", "tools": ["java-se", "java-ee", "javafx"]}
+      {"slug": "java", "label": "Java", "tools": ["java-se", "java-ee", "javafx"]},
+      {"slug": "javascript", "label": "JavaScript", "tools": ["nodejs"]}
     ],
     "database": [
       {"slug": "motores-de-datos", "label": "Motores de datos",
@@ -105,6 +107,15 @@
        "tools": ["oracle-sql-developer", "datagrip", "squirrel-sql", "sqlwave", "sql-assistant"]},
       {"slug": "utilidades-y-drivers", "label": "Utilidades y drivers",
        "tools": ["db-browser-for-sqlite", "microsoft-sql-server-jdbc-driver"]}
+    ],
+    "infra": [
+      {"slug": "servidores-de-aplicaciones", "label": "Servidores de aplicaciones",
+       "tools": ["oracle-weblogic-server", "glassfish", "apache-tomcat", "jboss", "caucho-resin", "payara-micro"]},
+      {"slug": "identidad-y-directorio", "label": "Identidad y directorio",
+       "tools": ["oracle-access-manager", "oracle-directory-server", "oracle-identity-manager"]},
+      {"slug": "pilas-web", "label": "Pilas web", "tools": ["wampserver"]},
+      {"slug": "contenedores", "label": "Contenedores", "tools": ["docker", "kubernetes"]},
+      {"slug": "virtualizacion", "label": "Virtualización", "tools": ["virtualbox", "vmware-workstation"]}
     ]
   }
 }
