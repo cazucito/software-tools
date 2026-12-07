@@ -1,0 +1,28 @@
+{
+  "variorum": "0.1",
+  "id": "urn:variorum:sha256:b8b8a4f39d8ce7c41637d9e91793b25a49b39a85b50d3f80774cf5a80fc67524",
+  "artifact": {
+    "digest": "sha256:b8b8a4f39d8ce7c41637d9e91793b25a49b39a85b50d3f80774cf5a80fc67524",
+    "size": 3192,
+    "mediaType": "application/zip",
+    "name": "menagerie-db.zip"
+  },
+  "scheme": {
+    "name": "custom",
+    "version": "Menagerie"
+  },
+  "created": "2026-12-07T08:37:19-06:00",
+  "producer": {
+    "name": "software-tools",
+    "kind": "software",
+    "software": {
+      "name": "ops/tools/variorum_record.py",
+      "version": "1.0.0"
+    }
+  },
+  "extensions": {
+    "variorum:conformance": [
+      "core"
+    ]
+  }
+}

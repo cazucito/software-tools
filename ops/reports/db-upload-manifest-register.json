@@ -1,0 +1,238 @@
+{
+  "items": {
+    "linux_11gR2_database_1of2.zip": {
+      "slug": "oracle-database",
+      "ok": true,
+      "message": "Archivo registrado.",
+      "checked_at": "2026-12-07T14:14:29+00:00"
+    },
+    "linux_11gR2_database_2of2.zip": {
+      "slug": "oracle-database",
+      "ok": true,
+      "message": "Archivo registrado.",
+      "checked_at": "2026-12-07T14:14:34+00:00"
+    },
+    "linux.x64_11gR2_database_1of2.zip": {
+      "slug": "oracle-database",
+      "ok": true,
+      "message": "Archivo registrado.",
+      "checked_at": "2026-12-07T14:14:39+00:00"
+    },
+    "linux.x64_11gR2_database_2of2.zip": {
+      "slug": "oracle-database",
+      "ok": true,
+      "message": "Archivo registrado.",
+      "checked_at": "2026-12-07T14:14:44+00:00"
+    },
+    "win64_11gR2_database_1of2.zip": {
+      "slug": "oracle-database",
+      "ok": true,
+      "message": "Archivo registrado.",
+      "checked_at": "2026-12-07T14:14:49+00:00"
+    },
+    "win64_11gR2_database_2of2.zip": {
+      "slug": "oracle-database",
+      "ok": true,
+      "message": "Archivo registrado.",
+      "checked_at": "2026-12-07T14:14:54+00:00"
+    },
+    "linuxamd64_12102_database_1of2.zip": {
+      "slug": "oracle-database",
+      "ok": true,
+      "message": "Archivo registrado.",
+      "checked_at": "2026-12-07T14:15:00+00:00"
+    },
+    "linuxamd64_12102_database_2of2.zip": {
+      "slug": "oracle-database",
+      "ok": true,
+      "message": "Archivo registrado.",
+      "checked_at": "2026-12-07T14:15:05+00:00"
+    },
+    "winx64_12102_database_1of2.zip": {
+      "slug": "oracle-database",
+      "ok": true,
+      "message": "Archivo registrado.",
+      "checked_at": "2026-12-07T14:15:12+00:00"
+    },
+    "winx64_12102_database_2of2.zip": {
+      "slug": "oracle-database",
+      "ok": true,
+      "message": "Archivo registrado.",
+      "checked_at": "2026-12-07T14:15:17+00:00"
+    },
+    "OracleXE112_Win32.zip": {
+      "slug": "oracle-database",
+      "ok": true,
+      "message": "Archivo registrado.",
+      "checked_at": "2026-12-07T14:15:18+00:00"
+    },
+    "instantclient-basic-windows.x64-11.2.0.3.0.zip": {
+      "slug": "oracle-database",
+      "ok": true,
+      "message": "Archivo registrado.",
+      "checked_at": "2026-12-07T14:15:19+00:00"
+    },
+    "ojdbc14.jar": {
+      "slug": "oracle-database",
+      "ok": true,
+      "message": "Archivo registrado.",
+      "checked_at": "2026-12-07T14:15:20+00:00"
+    },
+    "oracle-xe-11.2.0-1.0.x86_64.rpm.zip": {
+      "slug": "oracle-database",
+      "ok": true,
+      "message": "Archivo registrado.",
+      "checked_at": "2026-12-07T14:15:22+00:00"
+    },
+    "sqldeveloper-20.4.1.407.0006-no-jre.zip": {
+      "slug": "oracle-sql-developer",
+      "ok": true,
+      "message": "Archivo registrado.",
+      "checked_at": "2026-12-07T14:15:24+00:00"
+    },
+    "sqldeveloper64-3.2.20.09.87-no-jre.zip": {
+      "slug": "oracle-sql-developer",
+      "ok": true,
+      "message": "Archivo registrado.",
+      "checked_at": "2026-12-07T14:15:30+00:00"
+    },
+    "mysql-connector-java-3.1.10-bin.jar": {
+      "slug": "mysql",
+      "ok": true,
+      "message": "Archivo registrado.",
+      "checked_at": "2026-12-07T14:15:31+00:00"
+    },
+    "sakila-db.zip": {
+      "slug": "mysql",
+      "ok": true,
+      "message": "Archivo registrado.",
+      "checked_at": "2026-12-07T14:15:31+00:00"
+    },
+    "menagerie-db.zip": {
+      "slug": "mysql",
+      "ok": true,
+      "message": "Archivo registrado.",
+      "checked_at": "2026-12-07T14:15:32+00:00"
+    },
+    "world.sql": {
+      "slug": "mysql",
+      "ok": true,
+      "message": "Archivo registrado.",
+      "checked_at": "2026-12-07T14:16:56+00:00"
+    },
+    "mysql-cluster-excerpt-5.1-en.pdf": {
+      "slug": "mysql",
+      "ok": true,
+      "message": "Archivo registrado.",
+      "checked_at": "2026-12-07T14:15:33+00:00"
+    },
+    "mssql-jdbc-1.2.zip": {
+      "slug": "microsoft-sql-server-jdbc-driver",
+      "ok": true,
+      "message": "Archivo registrado.",
+      "checked_at": "2026-12-07T14:15:33+00:00"
+    },
+    "postgresql-10.9-2-windows-x64.exe": {
+      "slug": "postgresql",
+      "ok": true,
+      "message": "Archivo registrado.",
+      "checked_at": "2026-12-07T14:15:35+00:00"
+    },
+    "sqlite-tools-win32-x86-3300100.zip": {
+      "slug": "sqlite",
+      "ok": true,
+      "message": "Archivo registrado.",
+      "checked_at": "2026-12-07T14:15:35+00:00"
+    },
+    "sqlite-dll-win64-x64-3300100.zip": {
+      "slug": "sqlite",
+      "ok": true,
+      "message": "Archivo registrado.",
+      "checked_at": "2026-12-07T14:15:36+00:00"
+    },
+    "DB.Browser.for.SQLite-3.11.2-win64.msi": {
+      "slug": "db-browser-for-sqlite",
+      "ok": true,
+      "message": "Archivo registrado.",
+      "checked_at": "2026-12-07T14:15:36+00:00"
+    },
+    "SQLiteDatabaseBrowserPortable_3.12.0_English.paf.exe": {
+      "slug": "db-browser-for-sqlite",
+      "ok": true,
+      "message": "Archivo registrado.",
+      "checked_at": "2026-12-07T14:15:37+00:00"
+    },
+    "squirrel-sql-3.9.1.zip": {
+      "slug": "squirrel-sql",
+      "ok": true,
+      "message": "Archivo registrado.",
+      "checked_at": "2026-12-07T14:15:38+00:00"
+    },
+    "install.zip": {
+      "slug": "pointbase",
+      "ok": true,
+      "message": "Archivo registrado.",
+      "checked_at": "2026-12-07T14:15:38+00:00"
+    },
+    "pointbase.zip": {
+      "slug": "pointbase",
+      "ok": true,
+      "message": "Archivo registrado.",
+      "checked_at": "2026-12-07T14:15:39+00:00"
+    },
+    "pbinstall47ev-win.exe": {
+      "slug": "pointbase",
+      "ok": true,
+      "message": "Archivo registrado.",
+      "checked_at": "2026-12-07T14:15:39+00:00"
+    },
+    "pbinstall53ev-unix.bin": {
+      "slug": "pointbase",
+      "ok": true,
+      "message": "Archivo registrado.",
+      "checked_at": "2026-12-07T14:15:40+00:00"
+    },
+    "pbclient40re.jar": {
+      "slug": "pointbase",
+      "ok": true,
+      "message": "Archivo registrado.",
+      "checked_at": "2026-12-07T14:15:41+00:00"
+    },
+    "pbclient53ev.jar": {
+      "slug": "pointbase",
+      "ok": true,
+      "message": "Archivo registrado.",
+      "checked_at": "2026-12-07T14:15:41+00:00"
+    },
+    "pbembedded.lic": {
+      "slug": "pointbase",
+      "ok": true,
+      "message": "Archivo registrado.",
+      "checked_at": "2026-12-07T14:15:42+00:00"
+    },
+    "sqlwave-4.0-setup.exe": {
+      "slug": "sqlwave",
+      "ok": true,
+      "message": "Archivo registrado.",
+      "checked_at": "2026-12-07T14:15:42+00:00"
+    },
+    "sqlassist_setup2.exe": {
+      "slug": "sql-assistant",
+      "ok": true,
+      "message": "Archivo registrado.",
+      "checked_at": "2026-12-07T14:15:43+00:00"
+    },
+    "db-derby-10.14.2.0-bin.zip": {
+      "slug": "apache-derby",
+      "ok": true,
+      "message": "Archivo registrado.",
+      "checked_at": "2026-12-07T14:15:43+00:00"
+    },
+    "db-derby-10.14.2.0-bin.tar.gz": {
+      "slug": "apache-derby",
+      "ok": true,
+      "message": "Archivo registrado.",
+      "checked_at": "2026-12-07T14:15:44+00:00"
+    }
+  }
+}

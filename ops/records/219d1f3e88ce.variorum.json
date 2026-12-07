@@ -1,0 +1,28 @@
+{
+  "variorum": "0.1",
+  "id": "urn:variorum:sha256:219d1f3e88ce108629e198a45d1afda6a2b5f2ee4b2b3ae360bf21b65fbbcd9f",
+  "artifact": {
+    "digest": "sha256:219d1f3e88ce108629e198a45d1afda6a2b5f2ee4b2b3ae360bf21b65fbbcd9f",
+    "size": 1580194397,
+    "mediaType": "application/zip",
+    "name": "winx64_12102_database_1of2.zip"
+  },
+  "scheme": {
+    "name": "custom",
+    "version": "Oracle Database 12c R1 (12.1.0.2)"
+  },
+  "created": "2026-12-07T08:33:30-06:00",
+  "producer": {
+    "name": "software-tools",
+    "kind": "software",
+    "software": {
+      "name": "ops/tools/variorum_record.py",
+      "version": "1.0.0"
+    }
+  },
+  "extensions": {
+    "variorum:conformance": [
+      "core"
+    ]
+  }
+}

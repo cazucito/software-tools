@@ -1,0 +1,28 @@
+{
+  "variorum": "0.1",
+  "id": "urn:variorum:sha256:7a5c131e48de5d14fb73e9e89a38a53418777e9359f7930308c256746ba11e2b",
+  "artifact": {
+    "digest": "sha256:7a5c131e48de5d14fb73e9e89a38a53418777e9359f7930308c256746ba11e2b",
+    "size": 1007988954,
+    "mediaType": "application/zip",
+    "name": "win64_11gR2_database_2of2.zip"
+  },
+  "scheme": {
+    "name": "custom",
+    "version": "Oracle Database 11gR2 (11.2.0.1)"
+  },
+  "created": "2026-12-07T08:27:14-06:00",
+  "producer": {
+    "name": "software-tools",
+    "kind": "software",
+    "software": {
+      "name": "ops/tools/variorum_record.py",
+      "version": "1.0.0"
+    }
+  },
+  "extensions": {
+    "variorum:conformance": [
+      "core"
+    ]
+  }
+}

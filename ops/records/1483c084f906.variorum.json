@@ -1,0 +1,28 @@
+{
+  "variorum": "0.1",
+  "id": "urn:variorum:sha256:1483c084f906541b08dd3d93699ae6c32fed3ef60d402ba058d27ecfe300b686",
+  "artifact": {
+    "digest": "sha256:1483c084f906541b08dd3d93699ae6c32fed3ef60d402ba058d27ecfe300b686",
+    "size": 2316359,
+    "mediaType": "application/x-msdownload",
+    "name": "sqlwave-4.0-setup.exe"
+  },
+  "scheme": {
+    "name": "custom",
+    "version": "SQLWave 4.0"
+  },
+  "created": "2026-12-07T08:38:00-06:00",
+  "producer": {
+    "name": "software-tools",
+    "kind": "software",
+    "software": {
+      "name": "ops/tools/variorum_record.py",
+      "version": "1.0.0"
+    }
+  },
+  "extensions": {
+    "variorum:conformance": [
+      "core"
+    ]
+  }
+}

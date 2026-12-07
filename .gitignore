@@ -31,6 +31,14 @@ _private/
 # Java inventory hash cache (regenerable)
 ops/reports/.dev-java-sha256.json
 
+# DB batch transient files (cache, log, pilot)
+ops/reports/.db-sha256.json
+ops/reports/db-upload.log
+ops/reports/db-register.log
+ops/reports/db-verify.log
+ops/reports/db-upload-pilot.json
+ops/reports/db-upload-pilot-state.json
+
 # Java batch transient state (log + resumable upload state)
 ops/reports/java-upload.log
 ops/reports/java-upload-state.json

@@ -1,0 +1,28 @@
+{
+  "variorum": "0.1",
+  "id": "urn:variorum:sha256:941135b2de75ffd27ef277b7e4538de4d8bdc4050dd2a87af05ce31b2bb7d95f",
+  "artifact": {
+    "digest": "sha256:941135b2de75ffd27ef277b7e4538de4d8bdc4050dd2a87af05ce31b2bb7d95f",
+    "size": 453418348,
+    "mediaType": "application/zip",
+    "name": "sqldeveloper-20.4.1.407.0006-no-jre.zip"
+  },
+  "scheme": {
+    "name": "custom",
+    "version": "SQL Developer 20.4.1"
+  },
+  "created": "2026-12-07T08:37:00-06:00",
+  "producer": {
+    "name": "software-tools",
+    "kind": "software",
+    "software": {
+      "name": "ops/tools/variorum_record.py",
+      "version": "1.0.0"
+    }
+  },
+  "extensions": {
+    "variorum:conformance": [
+      "core"
+    ]
+  }
+}

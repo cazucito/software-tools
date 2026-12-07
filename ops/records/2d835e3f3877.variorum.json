@@ -1,0 +1,28 @@
+{
+  "variorum": "0.1",
+  "id": "urn:variorum:sha256:2d835e3f387744a10acef1e84fffa2350195e1b442145fd337ddc9cbb8d112c7",
+  "artifact": {
+    "digest": "sha256:2d835e3f387744a10acef1e84fffa2350195e1b442145fd337ddc9cbb8d112c7",
+    "size": 165523,
+    "mediaType": "application/java-archive",
+    "name": "pbclient40re.jar"
+  },
+  "scheme": {
+    "name": "custom",
+    "version": "PointBase Client 4.0"
+  },
+  "created": "2026-12-07T08:37:57-06:00",
+  "producer": {
+    "name": "software-tools",
+    "kind": "software",
+    "software": {
+      "name": "ops/tools/variorum_record.py",
+      "version": "1.0.0"
+    }
+  },
+  "extensions": {
+    "variorum:conformance": [
+      "core"
+    ]
+  }
+}

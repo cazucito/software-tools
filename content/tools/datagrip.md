@@ -8,7 +8,7 @@ context: "El IDE de bases de datos de JetBrains. Consistencia total con IntelliJ
 usedUntil: null
 successor: null
 successorSlug: null
-related: ["oracle-sql-developer", "intellij-idea", "oracle-database"]
+related: ["oracle-sql-developer", "intellij-idea", "oracle-database", "postgresql", "squirrel-sql"]
 published: true
 ---
 

@@ -8,11 +8,18 @@ context: "El estándar empresarial que estudié y enseñé durante mis años de 
 usedUntil: null
 successor: null
 successorSlug: null
-related: ["oracle-sql-developer", "netbeans", "datagrip", "ms-access", "java-ee", "jdeveloper", "oracle-linux"]
+related: ["oracle-sql-developer", "netbeans", "datagrip", "ms-access", "java-ee", "jdeveloper", "oracle-linux", "mysql", "postgresql", "pointbase", "apache-derby", "squirrel-sql"]
 published: true
 ---
 
 Oracle nació en 1977 como Software Development Laboratories y publicó en 1979 el primer sistema de gestión de bases de datos relacionales comercial. Casi cinco décadas después, sigue siendo el estándar empresarial del sector.
+
+## Qué se conserva
+
+- **Oracle Database 11gR2 (11.2.0.1)** — medios de instalación para Linux x86, Linux x64 y Windows x64, en sus pares `1of2`/`2of2`.
+- **Oracle Database 12c R1 (12.1.0.2)** — medios para Linux x64 y Windows x64, también en pares `1of2`/`2of2`.
+- **Oracle Database XE 11.2** — Windows x86 y Linux x86_64 (RPM). La copia de Windows x64 está truncada y no se publica.
+- **Instant Client 11.2.0.3** para Windows x64 y el driver **ojdbc14** (9.0.2.0.0).
 
 ## El gigante relacional
 

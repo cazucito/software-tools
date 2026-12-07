@@ -95,6 +95,16 @@
        "tools": ["turbo-c", "borland-cpp", "borland-pascal-7", "delphi"]},
       {"slug": "basic", "label": "BASIC", "tools": ["qbasic", "visual-basic-6", "visual-basic-net"]},
       {"slug": "java", "label": "Java", "tools": ["java-se", "java-ee", "javafx"]}
+    ],
+    "database": [
+      {"slug": "motores-de-datos", "label": "Motores de datos",
+       "tools": ["oracle-database", "mysql", "postgresql", "ms-access"]},
+      {"slug": "motores-embebidos", "label": "Motores embebidos",
+       "tools": ["sqlite", "apache-derby", "pointbase"]},
+      {"slug": "clientes-sql", "label": "Clientes SQL",
+       "tools": ["oracle-sql-developer", "datagrip", "squirrel-sql", "sqlwave", "sql-assistant"]},
+      {"slug": "utilidades-y-drivers", "label": "Utilidades y drivers",
+       "tools": ["db-browser-for-sqlite", "microsoft-sql-server-jdbc-driver"]}
     ]
   }
 }

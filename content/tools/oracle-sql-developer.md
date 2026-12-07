@@ -8,11 +8,16 @@ context: "La herramienta oficial de Oracle para trabajar con sus bases de datos.
 usedUntil: 2018
 successor: "DataGrip / VS Code extensions"
 successorSlug: "datagrip"
-related: ["netbeans", "oracle-database", "datagrip", "java-se"]
+related: ["netbeans", "oracle-database", "datagrip", "java-se", "mysql", "postgresql", "squirrel-sql", "sqlwave", "sql-assistant"]
 published: true
 ---
 
 Oracle SQL Developer fue mi herramienta principal para bases de datos Oracle durante más de una década de docencia. Reemplazó SQL*Plus como el IDE estándar para desarrollo PL/SQL.
+
+## Qué se conserva
+
+- **SQL Developer 20.4.1** — paquete sin JRE para Windows y Linux (`sqldeveloper-20.4.1.407.0006-no-jre.zip`).
+- **SQL Developer 3.2.20** — paquete sin JRE para Windows x64 (`sqldeveloper64-3.2.20.09.87-no-jre.zip`).
 
 ## Antes de SQL Developer
 

@@ -1,0 +1,28 @@
+{
+  "variorum": "0.1",
+  "id": "urn:variorum:sha256:42e3bda299420b29bb01590d1902c7d2fd9ae89e7e446ddd12fad9c9a0446cb8",
+  "artifact": {
+    "digest": "sha256:42e3bda299420b29bb01590d1902c7d2fd9ae89e7e446ddd12fad9c9a0446cb8",
+    "size": 24755360,
+    "mediaType": "application/x-msdownload",
+    "name": "SQLiteDatabaseBrowserPortable_3.12.0_English.paf.exe"
+  },
+  "scheme": {
+    "name": "custom",
+    "version": "DB Browser 3.12.0"
+  },
+  "created": "2026-12-07T08:37:43-06:00",
+  "producer": {
+    "name": "software-tools",
+    "kind": "software",
+    "software": {
+      "name": "ops/tools/variorum_record.py",
+      "version": "1.0.0"
+    }
+  },
+  "extensions": {
+    "variorum:conformance": [
+      "core"
+    ]
+  }
+}

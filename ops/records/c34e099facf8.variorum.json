@@ -1,0 +1,28 @@
+{
+  "variorum": "0.1",
+  "id": "urn:variorum:sha256:c34e099facf88017caa53f012819d4baa45b5e0840338440b0581542e0f5dec5",
+  "artifact": {
+    "digest": "sha256:c34e099facf88017caa53f012819d4baa45b5e0840338440b0581542e0f5dec5",
+    "size": 3609030,
+    "mediaType": "application/x-msdownload",
+    "name": "sqlassist_setup2.exe"
+  },
+  "scheme": {
+    "name": "custom",
+    "version": "SQL Assistant 3.1.24"
+  },
+  "created": "2026-12-07T08:38:01-06:00",
+  "producer": {
+    "name": "software-tools",
+    "kind": "software",
+    "software": {
+      "name": "ops/tools/variorum_record.py",
+      "version": "1.0.0"
+    }
+  },
+  "extensions": {
+    "variorum:conformance": [
+      "core"
+    ]
+  }
+}

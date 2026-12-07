@@ -1,0 +1,28 @@
+{
+  "variorum": "0.1",
+  "id": "urn:variorum:sha256:04f92d67c126587a9e2ed806cd9acb4c19427c50775ebb05dc0c6fd521c2572b",
+  "artifact": {
+    "digest": "sha256:04f92d67c126587a9e2ed806cd9acb4c19427c50775ebb05dc0c6fd521c2572b",
+    "size": 54374557,
+    "mediaType": "application/zip",
+    "name": "instantclient-basic-windows.x64-11.2.0.3.0.zip"
+  },
+  "scheme": {
+    "name": "custom",
+    "version": "Instant Client 11.2.0.3"
+  },
+  "created": "2026-12-07T08:35:50-06:00",
+  "producer": {
+    "name": "software-tools",
+    "kind": "software",
+    "software": {
+      "name": "ops/tools/variorum_record.py",
+      "version": "1.0.0"
+    }
+  },
+  "extensions": {
+    "variorum:conformance": [
+      "core"
+    ]
+  }
+}

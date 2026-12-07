@@ -1,0 +1,28 @@
+{
+  "variorum": "0.1",
+  "id": "urn:variorum:sha256:64027558a7928fe7e6e5cbed0471a0b709591276ce132a457ec09bddca887258",
+  "artifact": {
+    "digest": "sha256:64027558a7928fe7e6e5cbed0471a0b709591276ce132a457ec09bddca887258",
+    "size": 1806671,
+    "mediaType": "application/zip",
+    "name": "sqlite-tools-win32-x86-3300100.zip"
+  },
+  "scheme": {
+    "name": "custom",
+    "version": "SQLite 3.30.1"
+  },
+  "created": "2026-12-07T08:37:38-06:00",
+  "producer": {
+    "name": "software-tools",
+    "kind": "software",
+    "software": {
+      "name": "ops/tools/variorum_record.py",
+      "version": "1.0.0"
+    }
+  },
+  "extensions": {
+    "variorum:conformance": [
+      "core"
+    ]
+  }
+}
