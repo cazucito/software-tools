@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T09:16:07",
+  "generated_at": "2026-12-07T19:29:12",
   "base_url": "https://software-tools.pcabrera.com",
   "tools": {
     "aare-converter": [
@@ -3064,6 +3064,52 @@
         "sha256": "d8df3f49a2b7a6c29addd860d58d6d4bd2def142c42f28f73ab6f1c357bb53ba",
         "license": "Open source (JavaZOOM).",
         "source_url": "https://web.archive.org/web/20031016181011/http://jlgui.sourceforge.net/"
+      }
+    ],
+    "jwsdp": [
+      {
+        "filename": "jwsdp-1.4-windows-i586.exe",
+        "version": "JWSDP 1.4",
+        "variant": "Windows x86 (instalador InstallAnywhere)",
+        "year": "2004",
+        "visibility": "clave",
+        "size": "16.5 MB",
+        "sha256": "b17940bdd83ef3787e73e517dc2470f58b5828a1d860295ee27b501f241c69a9",
+        "license": "Sun Microsystems: propietario; distribución gratuita para desarrollo. Archivo personal.",
+        "source_url": ""
+      },
+      {
+        "filename": "jwsdp-1.5-windows-i586.exe",
+        "version": "JWSDP 1.5",
+        "variant": "Windows x86 (instalador InstallAnywhere)",
+        "year": "2005",
+        "visibility": "clave",
+        "size": "17.4 MB",
+        "sha256": "a8769ebb9474ee3adb77299ff28fed5a2d677df58ecf90869f3d55b0c6acbf1e",
+        "license": "Sun Microsystems: propietario; distribución gratuita para desarrollo. Archivo personal.",
+        "source_url": ""
+      },
+      {
+        "filename": "jwsdp-1.6-readme.txt",
+        "version": "JWSDP 1.6",
+        "variant": "Readme de instalación (original JWSDP.readme)",
+        "year": "2006",
+        "visibility": "clave",
+        "size": "608 B",
+        "sha256": "a4fd080c39f22f4d21ff7250f47e11b234a82bc59d434e7a080daa95ee74ec46",
+        "license": "Sun Microsystems: propietario; distribución gratuita para desarrollo. Archivo personal.",
+        "source_url": ""
+      },
+      {
+        "filename": "jwsdp-1.6-windows-i586.exe",
+        "version": "JWSDP 1.6",
+        "variant": "Windows x86 (instalador InstallAnywhere)",
+        "year": "2006",
+        "visibility": "clave",
+        "size": "27.8 MB",
+        "sha256": "655c7951e46732a4ced780a9a7bb0d0ed2d094aa7ec22676aec88951d018db05",
+        "license": "Sun Microsystems: propietario; distribución gratuita para desarrollo. Archivo personal.",
+        "source_url": ""
       }
     ],
     "k-jofol": [

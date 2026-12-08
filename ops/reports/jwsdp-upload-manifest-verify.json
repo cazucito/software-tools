@@ -1,0 +1,28 @@
+{
+  "items": {
+    "jwsdp/jwsdp-1.4-windows-i586.exe": {
+      "bytes": 17344309,
+      "sha256": "b17940bdd83ef3787e73e517dc2470f58b5828a1d860295ee27b501f241c69a9",
+      "ok": true,
+      "record": "b17940bdd83e.variorum.json"
+    },
+    "jwsdp/jwsdp-1.5-windows-i586.exe": {
+      "bytes": 18213522,
+      "sha256": "a8769ebb9474ee3adb77299ff28fed5a2d677df58ecf90869f3d55b0c6acbf1e",
+      "ok": true,
+      "record": "a8769ebb9474.variorum.json"
+    },
+    "jwsdp/jwsdp-1.6-windows-i586.exe": {
+      "bytes": 29196014,
+      "sha256": "655c7951e46732a4ced780a9a7bb0d0ed2d094aa7ec22676aec88951d018db05",
+      "ok": true,
+      "record": "655c7951e467.variorum.json"
+    },
+    "jwsdp/jwsdp-1.6-readme.txt": {
+      "bytes": 608,
+      "sha256": "a4fd080c39f22f4d21ff7250f47e11b234a82bc59d434e7a080daa95ee74ec46",
+      "ok": true,
+      "record": "a4fd080c39f2.variorum.json"
+    }
+  }
+}

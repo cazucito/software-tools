@@ -1,0 +1,24 @@
+{
+  "items": {
+    "jwsdp-1.4-windows-i586.exe": {
+      "slug": "jwsdp",
+      "ok": true,
+      "message": "Archivo registrado."
+    },
+    "jwsdp-1.5-windows-i586.exe": {
+      "slug": "jwsdp",
+      "ok": true,
+      "message": "Archivo registrado."
+    },
+    "jwsdp-1.6-windows-i586.exe": {
+      "slug": "jwsdp",
+      "ok": true,
+      "message": "Archivo registrado."
+    },
+    "jwsdp-1.6-readme.txt": {
+      "slug": "jwsdp",
+      "ok": true,
+      "message": "Archivo registrado."
+    }
+  }
+}

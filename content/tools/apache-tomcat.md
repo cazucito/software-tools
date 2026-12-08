@@ -8,7 +8,7 @@ context: "El contenedor de servlets de referencia: el servidor ligero donde se d
 usedUntil: null
 successor: null
 successorSlug: null
-related: ["glassfish", "jboss", "caucho-resin", "oracle-weblogic-server", "wampserver"]
+related: ["glassfish", "jboss", "caucho-resin", "oracle-weblogic-server", "wampserver", "jwsdp"]
 published: true
 ---
 

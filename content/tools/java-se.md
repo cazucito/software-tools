@@ -5,7 +5,7 @@ year: 2002
 category: "lenguaje"
 tags: ["java", "jdk", "jre", "sun", "oracle", "openjdk", "plataforma", "docencia"]
 context: "La plataforma Java estándar: JDK y JRE de Sun y Oracle, desde J2SDK 1.4 hasta Java 21 LTS. La base de mi docencia y de buena parte de mi carrera."
-related: ["java-ee", "javafx", "netbeans", "eclipse", "intellij-idea", "oracle-sql-developer", "spring-tool-suite", "bluej", "scene-builder", "abagui-builder", "pointbase", "apache-derby", "apache-ant"]
+related: ["java-ee", "javafx", "netbeans", "eclipse", "intellij-idea", "oracle-sql-developer", "spring-tool-suite", "bluej", "scene-builder", "abagui-builder", "pointbase", "apache-derby", "apache-ant", "jwsdp"]
 published: true
 ---
 

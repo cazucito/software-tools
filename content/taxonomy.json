@@ -95,7 +95,7 @@
       {"slug": "borland", "label": "Borland",
        "tools": ["turbo-c", "borland-cpp", "borland-pascal-7", "delphi"]},
       {"slug": "basic", "label": "BASIC", "tools": ["qbasic", "visual-basic-6", "visual-basic-net"]},
-      {"slug": "java", "label": "Java", "tools": ["java-se", "java-ee", "javafx"]},
+      {"slug": "java", "label": "Java", "tools": ["java-se", "java-ee", "javafx", "jwsdp"]},
       {"slug": "javascript", "label": "JavaScript", "tools": ["nodejs"]}
     ],
     "database": [

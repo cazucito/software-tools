@@ -1,0 +1,61 @@
+{
+ "generated": "2026-12-08",
+ "items": [
+  {
+   "slug": "jwsdp",
+   "filename": "jwsdp-1.4-windows-i586.exe",
+   "local": "/mnt/thoth/incoming/_dev/_Servers/jee/jwsdp-1_4-windows-i586.exe",
+   "bytes": 17344309,
+   "version": "JWSDP 1.4",
+   "variant": "Windows x86 (instalador InstallAnywhere)",
+   "year": 2004,
+   "license": "Sun Microsystems: propietario; distribución gratuita para desarrollo. Archivo personal.",
+   "visibility": "clave",
+   "media_type": "application/x-msdownload",
+   "source": "_Servers/jee/jwsdp-1_4-windows-i586.exe",
+   "sha256": "b17940bdd83ef3787e73e517dc2470f58b5828a1d860295ee27b501f241c69a9"
+  },
+  {
+   "slug": "jwsdp",
+   "filename": "jwsdp-1.5-windows-i586.exe",
+   "local": "/mnt/thoth/incoming/_dev/_Servers/jee/jwsdp-1_5-windows-i586.exe",
+   "bytes": 18213522,
+   "version": "JWSDP 1.5",
+   "variant": "Windows x86 (instalador InstallAnywhere)",
+   "year": 2005,
+   "license": "Sun Microsystems: propietario; distribución gratuita para desarrollo. Archivo personal.",
+   "visibility": "clave",
+   "media_type": "application/x-msdownload",
+   "source": "_Servers/jee/jwsdp-1_5-windows-i586.exe",
+   "sha256": "a8769ebb9474ee3adb77299ff28fed5a2d677df58ecf90869f3d55b0c6acbf1e"
+  },
+  {
+   "slug": "jwsdp",
+   "filename": "jwsdp-1.6-windows-i586.exe",
+   "local": "/mnt/thoth/incoming/_dev/_Servers/jee/jwsdp-1_6-windows-i586.exe",
+   "bytes": 29196014,
+   "version": "JWSDP 1.6",
+   "variant": "Windows x86 (instalador InstallAnywhere)",
+   "year": 2006,
+   "license": "Sun Microsystems: propietario; distribución gratuita para desarrollo. Archivo personal.",
+   "visibility": "clave",
+   "media_type": "application/x-msdownload",
+   "source": "_Servers/jee/jwsdp-1_6-windows-i586.exe",
+   "sha256": "655c7951e46732a4ced780a9a7bb0d0ed2d094aa7ec22676aec88951d018db05"
+  },
+  {
+   "slug": "jwsdp",
+   "filename": "jwsdp-1.6-readme.txt",
+   "local": "/mnt/thoth/incoming/_dev/_Servers/jee/JWSDP.readme",
+   "bytes": 608,
+   "version": "JWSDP 1.6",
+   "variant": "Readme de instalación (original JWSDP.readme)",
+   "year": 2006,
+   "license": "Sun Microsystems: propietario; distribución gratuita para desarrollo. Archivo personal.",
+   "visibility": "clave",
+   "media_type": "text/plain",
+   "source": "_Servers/jee/JWSDP.readme",
+   "sha256": "a4fd080c39f22f4d21ff7250f47e11b234a82bc59d434e7a080daa95ee74ec46"
+  }
+ ]
+}

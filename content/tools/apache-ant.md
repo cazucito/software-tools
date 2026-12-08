@@ -8,7 +8,7 @@ context: "El build de Java antes de Maven y Gradle: un archivo XML, targets y ta
 usedUntil: null
 successor: null
 successorSlug: null
-related: ["java-se", "java-ee"]
+related: ["java-se", "java-ee", "jwsdp"]
 published: true
 ---
 

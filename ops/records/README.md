@@ -275,6 +275,10 @@ Este directorio guarda un registro por cada artefacto del archivo que se ha podi
 | [`5c3d801cc94d.variorum.json`](5c3d801cc94d.variorum.json) | `V46138-01.iso` — Oracle Linux 7.0 (2014) | `custom` Oracle Linux 7.0 | 359 661 568 B |
 | [`4324ec5ba9b6.variorum.json`](4324ec5ba9b6.variorum.json) | `vpumlse_20040705.exe` — Visual Paradigm for UML SE 2004 (2004) | `custom` Visual Paradigm for UML SE 2004 | 80 768 684 B |
 | [`38f20269efc7.variorum.json`](38f20269efc7.variorum.json) | `VS2012_ULT_esn.iso` — 2012 Ultimate (esn) (2012) | `custom` 2012 Ultimate (esn) | 1 647 085 568 B |
+| [`b17940bdd83e.variorum.json`](b17940bdd83e.variorum.json) | `jwsdp-1.4-windows-i586.exe` — Java Web Services Developer Pack 1.4 (2004) | `custom` JWSDP 1.4 | 17 344 309 B |
+| [`a8769ebb9474.variorum.json`](a8769ebb9474.variorum.json) | `jwsdp-1.5-windows-i586.exe` — Java Web Services Developer Pack 1.5 (2005) | `custom` JWSDP 1.5 | 18 213 522 B |
+| [`655c7951e467.variorum.json`](655c7951e467.variorum.json) | `jwsdp-1.6-windows-i586.exe` — Java Web Services Developer Pack 1.6 (2006) | `custom` JWSDP 1.6 | 29 196 014 B |
+| [`a4fd080c39f2.variorum.json`](a4fd080c39f2.variorum.json) | `jwsdp-1.6-readme.txt` — readme de instalación de JWSDP (2006) | `custom` JWSDP 1.6 | 608 B |
 
 ## Cómo se emite
 
