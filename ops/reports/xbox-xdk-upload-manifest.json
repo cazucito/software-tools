@@ -1,0 +1,33 @@
+{
+ "generated": "2026-12-07",
+ "items": [
+  {
+   "slug": "xbox-xdk",
+   "filename": "xdk-tools.zip",
+   "local": "/mnt/thoth/_TEMP/hermes-software-tools-xdk-2026-12-07/packages/xdk-tools.zip",
+   "bytes": 2974140,
+   "sha256": "7c5621d4dc0fa5fb15025016c0d1e7e0da2155de3ab3548ed701aaac640fbe62",
+   "version": "XDK (circa 2002)",
+   "variant": "Herramientas del kit (xbox/)",
+   "year": 2002,
+   "license": "Microsoft: SDK propietario, no redistribuible. Copia privada de archivo personal.",
+   "visibility": "clave",
+   "media_type": "application/zip",
+   "source": "_dvd/xbox"
+  },
+  {
+   "slug": "xbox-xdk",
+   "filename": "vc7-compiler-xbox.zip",
+   "local": "/mnt/thoth/_TEMP/hermes-software-tools-xdk-2026-12-07/packages/vc7-compiler-xbox.zip",
+   "bytes": 16191878,
+   "sha256": "45f346c24ab8c7c6076a4d0d0f94be9cd2c0d6ac4603e8859d907efccb052238",
+   "version": "Visual C++ 7 para Xbox (compilador 9210)",
+   "variant": "Toolchain VC7 (vc7/)",
+   "year": 2002,
+   "license": "Microsoft: SDK propietario, no redistribuible. Copia privada de archivo personal.",
+   "visibility": "clave",
+   "media_type": "application/zip",
+   "source": "_dvd/xbox/vc7"
+  }
+ ]
+}

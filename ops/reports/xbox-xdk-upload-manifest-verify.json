@@ -1,0 +1,16 @@
+{
+  "items": {
+    "xbox-xdk/xdk-tools.zip": {
+      "bytes": 2974140,
+      "sha256": "7c5621d4dc0fa5fb15025016c0d1e7e0da2155de3ab3548ed701aaac640fbe62",
+      "ok": true,
+      "record": "7c5621d4dc0f.variorum.json"
+    },
+    "xbox-xdk/vc7-compiler-xbox.zip": {
+      "bytes": 16191878,
+      "sha256": "45f346c24ab8c7c6076a4d0d0f94be9cd2c0d6ac4603e8859d907efccb052238",
+      "ok": true,
+      "record": "45f346c24ab8.variorum.json"
+    }
+  }
+}

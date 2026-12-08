@@ -80,7 +80,8 @@
       {"slug": "procesos", "label": "Procesos (BPM)", "tools": ["savvion-process-modeler"]},
       {"slug": "controladores", "label": "Controladores", "tools": ["bluetooth-suite"]},
       {"slug": "interfaces-graficas", "label": "Interfaces gráficas", "tools": ["scene-builder", "abagui-builder"]},
-      {"slug": "build", "label": "Build", "tools": ["apache-ant"]}
+      {"slug": "build", "label": "Build", "tools": ["apache-ant"]},
+      {"slug": "sdk", "label": "SDK y toolchains", "tools": ["xbox-xdk"]}
     ],
     "editor": [
       {"slug": "ides", "label": "IDEs",

@@ -1,0 +1,16 @@
+{
+  "items": {
+    "xdk-tools.zip": {
+      "slug": "xbox-xdk",
+      "ok": true,
+      "message": "Archivo registrado.",
+      "checked_at": "2026-12-08T01:45:55+00:00"
+    },
+    "vc7-compiler-xbox.zip": {
+      "slug": "xbox-xdk",
+      "ok": true,
+      "message": "Archivo registrado.",
+      "checked_at": "2026-12-08T01:45:56+00:00"
+    }
+  }
+}
