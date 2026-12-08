@@ -20,7 +20,7 @@ La versión 5.2 Patch 4 para Windows es la copia conservada. Incluye el instalad
 
 - **Directory Server 5.2 Patch 4 para Windows** — `ds.5.2.P4.Windows.full.zip`.
 
-La copia tiene un **error de CRC en un miembro del JRE embebido** (`i18n.jar`); por eso no se publica como descarga y queda documentada aquí. El original permanece intacto en `_dev/_Servers` para que el dueño decida si lo repara o lo conserva como evidencia.
+La copia tiene **errores de CRC/datos en siete miembros**: `setup_data/base/nsbasesys.zip` y seis archivos del JRE embebido (`jpishare.dll`, `msvcrt.dll`, `NPJava11.dll`, `NPJava12.dll`, `NPJava13.dll` e `i18n.jar`). Por eso no se publica como descarga y queda documentada aquí. El ZIP original se eliminó junto con la carpeta `_dev/_Servers` el 2026-12-07, antes de conseguir una copia limpia; se conservan como referencia el tamaño (45 929 592 B) y el SHA-256 (`2943da40…`).
 
 ## Por qué se conserva
 

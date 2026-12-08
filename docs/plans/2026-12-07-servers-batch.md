@@ -29,9 +29,11 @@ WebLogic y el árbol JDK 8u77 de GlassFish. Se excluyen de este lote.
 
 ## Exclusiones documentadas
 
-- **`ds.5.2.P4.Windows.full.zip`**: CRC error en un miembro del JRE embebido
-  (`i18n.jar`); no se publica como descarga. La ficha lo explica y el original
-  queda intacto.
+- **`ds.5.2.P4.Windows.full.zip`**: 7 miembros dañados (CRC/datos):
+  `setup_data/base/nsbasesys.zip`, `jpishare.dll`, `msvcrt.dll`,
+  `NPJava11.dll`, `NPJava12.dll`, `NPJava13.dll` e `i18n.jar`; no se publica.
+  El original se eliminó con `_dev/_Servers` el 2026-12-07 antes de obtener
+  una copia limpia; quedan tamaño y SHA-256 como referencia.
 - **Árboles extraídos**: `GlassFishV41/GF`, `GlassFish/GF4_1_1`,
   `GlassFish/glassfish-4.1.1/`, `glassfish/`, `glassfish4/`, `glassfish5/`,
   `weblogic/wls/` e `IDM_8_0_0_0/` son instalaciones desplegadas que duplican
