@@ -23,7 +23,7 @@ published: true
 
 ## La copia conservada
 
-Se conserva el RAR original `Personal Ear Trainer 1.0 (00).rar` (**2 509 490 B**) con el instalador InstallShield de 16 bits y su readme. **No se publica descarga**: el RAR no se puede extraer sin errores (7z falla en once subelementos). Queda documentado y el archivo se conserva en el lote.
+Se conserva el **ZIP de instalación** `personal-ear-trainer-1.0.zip` (**2 534 627 B**) con el instalador InstallShield de 16 bits (`SETUP.EXE`, `_SETUP.1`, `_INST16.EX_`, `_SETUP.LIB`, `SETUP.INS`…), el `Readme.txt` del fabricante y los archivos de instalación. El readme declara la versión **1.10** (1998-2000, Jana Software). El RAR original se conserva en el lote.
 
 ## Uso personal
 

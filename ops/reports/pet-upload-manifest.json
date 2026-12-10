@@ -1,0 +1,19 @@
+{
+ "generated": "2026-12-10",
+ "items": [
+  {
+   "slug": "personal-ear-trainer",
+   "filename": "personal-ear-trainer-1.0.zip",
+   "local": "/mnt/thoth/backups/personal-ear-trainer-2026-12-10/personal-ear-trainer-1.0.zip",
+   "bytes": 2534627,
+   "version": "1.0",
+   "variant": "ZIP con instalador InstallShield 16 bits y readme",
+   "year": 2000,
+   "license": "Jana Software: shareware (30 días de prueba). Copia privada del archivo personal.",
+   "visibility": "clave",
+   "media_type": "application/zip",
+   "source": "Personal Ear Trainer 1.0 (00) -> ZIP (sin el DIZ del release)",
+   "sha256": "42f34b4476c1ce054f6ddd43f0a74326b5e2062d53589015dd680bae7fd27a3c"
+  }
+ ]
+}
