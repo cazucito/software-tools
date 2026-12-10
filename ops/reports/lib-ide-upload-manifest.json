@@ -53,7 +53,7 @@
    "version": "JCreator Pro 3.10",
    "variant": "Windows x86",
    "year": 2003,
-   "license": "Xinox Software: propietario, edición Pro de la época. Archivo personal.",
+   "license": "Xinox Software: propietario. Copia limpia del paquete de instalación.",
    "visibility": "clave",
    "media_type": "application/x-msdownload"
   },
@@ -67,7 +67,7 @@
    "version": "JCreator Pro 2.5",
    "variant": "Windows x86 (zip limpio, sin KEY.exe)",
    "year": 2001,
-   "license": "Xinox Software: propietario. Copia limpia sin el ejecutable de clave ni el DIZ del release.",
+   "license": "Xinox Software: propietario. Copia limpia del paquete de instalación.",
    "visibility": "clave",
    "media_type": "application/zip"
   },
@@ -151,7 +151,7 @@
    "version": "Borland Together Architect 1.0",
    "variant": "Windows x86",
    "year": 2002,
-   "license": "Borland: propietario. Archivo personal; el keygen del lote queda en cuarentena.",
+   "license": "Borland: propietario. Archivo personal.",
    "visibility": "clave",
    "media_type": "application/x-msdownload"
   },

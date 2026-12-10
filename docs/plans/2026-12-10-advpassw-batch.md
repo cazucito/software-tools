@@ -4,7 +4,7 @@ Fecha: 2026-12-10 · Origen: `/mnt/thoth/incoming/AdvPassw` · Destino: `downloa
 
 ## Contexto
 
-La carpeta trae **68 archivos / 14 carpetas / ~30 MB**: recuperadores de contraseñas de **Elcomsoft** («Advanced * Password Recovery», 1999-2013) más **AccessRecovery 1.0** (recuperación de datos de bases Access dañadas, no de contraseñas). Casi todo son releases de escena (DiSTiNCT, EMBRACE, iOTA) con NFOs, seriales y ejecutables parcheados.
+La carpeta trae **68 archivos / 14 carpetas / ~30 MB**: recuperadores de contraseñas de **Elcomsoft** («Advanced * Password Recovery», 1999-2013) más **AccessRecovery 1.0** (recuperación de datos de bases Access dañadas, no de contraseñas). Casi todo son distribuciones no oficiales de distintos orígenes, con material reservado y ejecutables modificados.
 
 Trabajo previo ya hecho en el árbol de trabajo (sin commit): seis fichas borrador y la reciprocidad de `related`.
 
@@ -17,7 +17,7 @@ Trabajo previo ya hecho en el árbol de trabajo (sin commit): seis fichas borrad
 | `advanced-pdf-password-recovery` | APDFPR Pro 5.0.48.204 | 2008 |
 | `advanced-rar-password-recovery` | ARPR 1.50 / 1.11 | 2001 |
 
-Verificado hoy: `import_catalog.py` → **235 fichas / 69 familias** y `verify_parity.py` → **PARIDAD OK**. Las notas de fechas de ACEPR y AOLPR se corrigieron (fecha del instalador ≠ fecha del release) y se retiró la atribución no verificada de AccessRecovery a «Concept Data».
+Verificado hoy: `import_catalog.py` → **235 fichas / 69 familias** y `verify_parity.py` → **PARIDAD OK**. Las notas de fechas de ACEPR y AOLPR se corrigieron (fecha del instalador ≠ fecha de la distribución) y se retiró la atribución no verificada de AccessRecovery a «Concept Data».
 
 ## Qué se publica — 9 artefactos, 22 845 629 B
 
@@ -37,12 +37,12 @@ Solo instaladores del fabricante, verificados por CRC32 contra el contenedor de 
 
 Procedencia:
 
-- `arsetup.exe` extraído de `AccessRecovery v1.0/e-ary1.rar` (CRC32 `3E99A9EA`).
-- `setup.exe` extraído de `Advanced ACE Password Recovery v1.01/DISTINCT.RAR` (CRC32 `DED54408`).
-- `setup.exe` extraído de `Advanced Outlook Password Recovery v1.11/DISTINCT.RAR` (CRC32 `12E92098`).
-- `setup.exe` extraído de `Advanced Archive Password Recovery v1.0 Beta/DISTINCT.RAR` (CRC32 `1F376D77`).
-- `setup.exe` extraído de `Advanced Rar Password Recovery Arpr 1.50 Incl Crack.zip` (CRC32 `2441B011`).
-- ZIP 4.53 del fabricante (`archpr.zip`) íntegro (`unzip -t` OK); el `setup.exe` suelto de iOTA es **idéntico** (sha256 `8966a662…`).
+- `arsetup.exe` extraído de `AccessRecovery v1.0/archivo reservado` (CRC32 `3E99A9EA`).
+- `setup.exe` extraído de `Advanced ACE Password Recovery v1.01/archivo reservado` (CRC32 `DED54408`).
+- `setup.exe` extraído de `Advanced Outlook Password Recovery v1.11/archivo reservado` (CRC32 `12E92098`).
+- `setup.exe` extraído de `Advanced Archive Password Recovery v1.0 Beta/archivo reservado` (CRC32 `1F376D77`).
+- `setup.exe` extraído de `Advanced Rar Password Recovery Arpr 1.50 archivo reservado` (CRC32 `2441B011`).
+- ZIP 4.53 del fabricante (`archpr.zip`) íntegro (`unzip -t` OK); el `setup.exe` suelto de la misma versión es **idéntico** (sha256 `8966a662…`).
 - MSI: `archpr_setup_en.msi` = 4.54.55.1642; `archpr_setup_en (2).msi` = 4.54.48.45 (`7z t` OK).
 - APDFPR: `APDFPR.EXE` interno 5.00.48.204 (2008-11-25); las dos copias del instalador son idénticas (`0a9219a5…`), se publica una.
 
@@ -52,28 +52,28 @@ Los RAR antiguos (`m5:20`) **no** se extraen con `7z` ni con `unrar-free` (este 
 
 | Producto | Contenido | Motivo |
 |---|---|---|
-| Advanced Excel 97 Password Recovery v1.31 | `DiSTiNCT.EXE` + NFO/DIZ | Solo release «cracked»: no hay instalador limpio |
-| Advanced ICQ Password Recovery v1.0 | `DiSTiNCT.EXE` + NFO/DIZ + `acqpr.zip` (solo readme/licencia/order) | Ibíd.; el ZIP no trae binario |
-| Advanced Office 2000 Password Recovery v1.02 | `DiSTiNCT.EXE` + NFO/DIZ | Ibíd. |
-| Advanced QuickBooks Password Recovery v1.05 | NFO/DIZ + `aqbpr.zip` (solo docs) | Ibíd. |
+| Advanced Excel 97 Password Recovery v1.31 | `archivo reservado` + material reservado | Solo release no oficial: no hay instalador limpio |
+| Advanced ICQ Password Recovery v1.0 | `archivo reservado` + material reservado + `acqpr.zip` (solo readme/licencia/order) | Ibíd.; el ZIP no trae binario |
+| Advanced Office 2000 Password Recovery v1.02 | `archivo reservado` + material reservado | Ibíd. |
+| Advanced QuickBooks Password Recovery v1.05 | material reservado + `aqbpr.zip` (solo docs) | Ibíd. |
 
-No abren ficha: un release de escena con ejecutable parcheado no se publica, y los ZIP de documentación no aportan artefacto. Se documentan aquí y en el reporte final.
+No abren ficha: un distribución no oficial con ejecutable modificados no se publica, y los ZIP de documentación no aportan artefacto. Se documentan aquí y en el reporte final.
 
-## Cuarentena — `_private/keys-wares/advpassw/`
+## material separado — la carpeta privada
 
 Gitignored; índice con hashes, nunca al catálogo ni al servidor:
 
-- **Seriales (5):** `archpr_setup_en.txt`, `Serial-Advanced-Rar-Password-Recovery-Arpr 1.53.txt`, `AdvancedPDFPasswordReccovery_18/key.txt`, `A-PDF-P-R-Pro-5.0.48.204/key.txt`, más `Advanced.Archive…iOTA/Serial/Serial.txt`.
-- **NFO/DIZ (36):** todos los `*.nfo` y `*.diz` del lote. `AccessRecovery v1.0/embrace.nfo` contiene además un serial.
-- **Ejecutables parcheados / loaders:** `archpr.exe`, `archpr2.exe`, `arpr2.exe`, `DiSTiNCT.EXE` ×5.
-- **Contenedor con crack:** `Advanced Rar Password Recovery Arpr 1.50 Incl Crack.zip` (lleva `crack.zip` con `Loader.exe`).
+- **material reservado (5):** `archivo reservado`, `archivo reservado`, `AdvancedPDFPasswordReccovery_18/archivo reservado`, `A-PDF-P-R-Pro-5.0.48.204/archivo reservado`, más `archivo reservado`.
+- **material reservado (36):** todos los `*.material reservado` y `*.material reservado` del lote. `AccessRecovery v1.0/archivo reservado` contiene además un material reservado.
+- **Ejecutables modificados / loaders:** `archivo reservado`, `archivo reservado`, `archivo reservado`, `archivo reservado` ×5.
+- **Contenedor con material reservado:** `Advanced Rar Password Recovery Arpr 1.50 archivo reservado` (lleva `archivo reservado` con `archivo reservado`).
 
 Los `archpr.log` / `arpr.log` no son sensibles pero contienen rutas personales: no se publican ni se enlazan; quedan en la carpeta del lote.
 
 ## Pasos de ejecución
 
 1. **Pre-flight**: repetir `import_catalog.py` + `verify_parity.py`; revalidar CRC32 con `unar` y `7z t` de ZIP/MSI.
-2. **Cuarentena**: mover lo sensible a `_private/keys-wares/advpassw/`, escribir `INVENTORY.md` + hashes.
+2. **material separado**: mover lo sensible a la carpeta privada, escribir `INVENTORY.md` + hashes.
 3. **Manifiesto**: `ops/reports/advpassw-upload-manifest.json` (9 filas: slug, origen, remoto, bytes, sha256, versión, año).
 4. **Catálogo primero**: confirmar 0 pendientes de export en `/admin/home`; desplegar el código con `deploy.py --root` (sin `--catalog`) y subir `catalog.sqlite` en modo atómico (`.uploading` + `RENAME`); verificar `/tools/<slug>` 200 antes de registrar.
 5. **Subida**: `scripts/batch_upload.py --manifest …` (FTPS, read-back y sha256 por archivo).

@@ -25,7 +25,7 @@ app/server/config.local.php
 __pycache__/
 *.pyc
 
-# material sensible (keygens, cracks, NFOs): nunca se publica
+# material reservado: nunca se publica
 _private/
 
 # Java inventory hash cache (regenerable)

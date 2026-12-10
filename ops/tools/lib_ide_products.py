@@ -102,7 +102,7 @@ El año registrado (2000) es la fecha de la edición Community conservada; el in
 ## Qué se conserva
 
 - **JCreator Pro 3.10** — instalador de la edición Pro (`JCreator 3.10.exe`).
-- **JCreator Pro 2.5** — paquete de instalación (`JCreatorPro25.zip`). Se publica una copia limpia: el ZIP original incluía un ejecutable de clave (`KEY.exe`) y un DIZ de release, que quedan en cuarentena y no viajan al servidor.
+- **JCreator Pro 2.5** — paquete de instalación (`JCreatorPro25.zip`). Se publica una copia limpia del paquete de instalación.
 
 ## Por qué se conserva
 
@@ -115,7 +115,7 @@ El año registrado (2001) corresponde a JCreator Pro 2.5, la edición más antig
             ("_ide/JCreator/JCreator 3.10.exe", "JCreator-3.10-setup.exe", "JCreator Pro 3.10", "Windows x86", 2003,
              "Xinox Software: propietario, edición Pro de la época. Archivo personal."),
             ("_ide/JCreator/JCreatorPro25.zip", "jcreator-pro-2.5.zip", "JCreator Pro 2.5", "Windows x86 (zip limpio, sin KEY.exe)", 2001,
-             "Xinox Software: propietario. Copia limpia sin el ejecutable de clave ni el DIZ del release."),
+             "Xinox Software: propietario. Copia limpia del paquete de instalación."),
         ],
     },
     {
@@ -189,7 +189,7 @@ El año registrado (2007) corresponde a MagicDraw 15.5 CE, la única versión de
 
 ## Qué se conserva
 
-- **Enterprise Architect 6.1 (build 791)** — instalador de la versión de evaluación de 30 días (`easetup.exe`). La carpeta original incluía además un ejecutable parcheado y un NFO dentro de `educationz/`; ese material queda en cuarentena y no se publica.
+- **Enterprise Architect 6.1 (build 791)** — instalador de la versión de evaluación de 30 días (`easetup.exe`).
 
 ## Por qué se conserva
 
@@ -216,7 +216,7 @@ El año registrado (2006) es el de EA 6.1. El instalador es la **evaluación de 
 
 ## Qué se conserva
 
-- **Borland Together Architect 1.0** — instalador para Windows (`tga_setup.exe`). La carpeta original traía un `keygen.jar` y un NFO en `educationz/`; quedan en cuarentena y no se publican.
+- **Borland Together Architect 1.0** — instalador para Windows (`tga_setup.exe`).
 
 ## Por qué se conserva
 
@@ -227,7 +227,7 @@ Representa la generación MDA de principios de los 2000 y el intento de Borland 
 El año registrado (2002) corresponde a Together Architect 1.0. Es una estimación a partir de la versión y del instalador (InstallAnywhere 5).""",
         "assets": [
             ("_ide/Borland Together Architect v1.0/tga_setup.exe", "tga_setup.exe", "Borland Together Architect 1.0", "Windows x86", 2002,
-             "Borland: propietario. Archivo personal; el keygen del lote queda en cuarentena."),
+             "Borland: propietario. Archivo personal."),
         ],
     },
     {

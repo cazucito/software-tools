@@ -36,10 +36,10 @@ El directorio central del ZIP perdido estaba intacto y conservaba los CRC32 y
 tamaños de los siete miembros dañados, así que un donante puede validarse
 byte a byte:
 
-- `setup_data/base/nsbasesys.zip` — de otra instalación/parche DS 5.2 P4
-  Windows (117667-03, solo vía My Oracle Support).
+- `setup_data/base/nsbasesys.zip` — de otra instalación/revisiones DS 5.2 P4
+ Windows (117667-03, solo vía My Oracle Support).
 - `jpishare.dll`, `msvcrt.dll`, `NPJava11.dll`, `NPJava12.dll`, `NPJava13.dll`
-  e `i18n.jar` — del JRE 1.4.2 del mismo build (2005-08-18).
+ e `i18n.jar` — del JRE 1.4.2 del mismo build (2005-08-18).
 
 Sin un ejemplar donante del contenedor no es posible reconstruir el instalador:
 los datos de los siete miembros no están en ningún registro local.
@@ -49,5 +49,5 @@ los datos de los siete miembros no están en ningún registro local.
 No publicar como descarga. La ficha
 [`oracle-directory-server`](../../content/tools/oracle-directory-server.md)
 documenta la pérdida y el estado real; el plan del lote
-[`2026-12-07-servers-batch.md`](../plans/2026-12-07-servers-batch.md) recoge la
+[`2026-12-07-servers-batch.md`](../../docs/plans/2026-12-07-servers-batch.md) recoge la
 exclusión.

@@ -30,39 +30,39 @@ WebLogic y el árbol JDK 8u77 de GlassFish. Se excluyen de este lote.
 ## Exclusiones documentadas
 
 - **`ds.5.2.P4.Windows.full.zip`**: 7 miembros dañados (CRC/datos):
-  `setup_data/base/nsbasesys.zip`, `jpishare.dll`, `msvcrt.dll`,
-  `NPJava11.dll`, `NPJava12.dll`, `NPJava13.dll` e `i18n.jar`; no se publica.
-  El original se eliminó con `_dev/_Servers` el 2026-12-07 antes de obtener
-  una copia limpia; quedan tamaño y SHA-256 como referencia.
+ `setup_data/base/nsbasesys.zip`, `jpishare.dll`, `msvcrt.dll`,
+ `NPJava11.dll`, `NPJava12.dll`, `NPJava13.dll` e `i18n.jar`; no se publica.
+ El original se eliminó con `_dev/_Servers` el 2026-12-07 antes de obtener
+ una copia limpia; quedan tamaño y SHA-256 como referencia.
 - **Árboles extraídos**: `GlassFishV41/GF`, `GlassFish/GF4_1_1`,
-  `GlassFish/glassfish-4.1.1/`, `glassfish/`, `glassfish4/`, `glassfish5/`,
-  `weblogic/wls/` e `IDM_8_0_0_0/` son instalaciones desplegadas que duplican
-  los ZIP/instaladores. No se publican; algunos contienen dominios y
-  credenciales personales.
+ `GlassFish/glassfish-4.1.1/`, `glassfish/`, `glassfish4/`, `glassfish5/`,
+ `weblogic/wls/` e `IDM_8_0_0_0/` son instalaciones desplegadas que duplican
+ los ZIP/instaladores. No se publican; algunos contienen dominios y
+ credenciales personales.
 - **`weblogic/domain/`**: dominio personal con `fileRealm.properties`,
-  `boot.properties`, keystores y `SerializedSystemIni.dat`. No se publica.
+ `boot.properties`, keystores y `SerializedSystemIni.dat`. No se publica.
 - **`jee/PipeWorldFull.exe`**: es un juego (`Pipe World`, 2007), no un
-  servidor; no pertenece al catálogo de este lote.
+ servidor; no pertenece al catálogo de este lote.
 - **Duplicados exactos**: `jee/glassfish-4.1.2.zip` = `GlassFish/glassfish-4.1.2.zip`;
-  `jee/Tomcat/tomcat559.zip` = `jee/tomcat559.zip`;
-  `WL/fmw_12.2.1.0.0_wls_quick_Disk1_1of1.zip` contiene el mismo JAR que
-  `WL/fmw_12.2.1.0.0_wls_quick.jar`; `IDM8_Installing (2).zip` repite la guía.
+ `jee/Tomcat/tomcat559.zip` = `jee/tomcat559.zip`;
+ `WL/fmw_12.2.1.0.0_wls_quick_Disk1_1of1.zip` contiene el mismo JAR que
+ `WL/fmw_12.2.1.0.0_wls_quick.jar`; `IDM8_Installing (2).zip` repite la guía.
 - **Documentación suelta** (`IdM_docs/`, PDFs de JBoss y GlassFish): se
-  conserva en el original; no se sube como binario.
+ conserva en el original; no se sube como binario.
 
 ## Empaquetado
 
 - `tomcat4118.zip` y `apache-tomcat-8.0.27.zip`: árboles sin ZIP oficial, sin
-  `logs/`, `work/` ni `temp/`.
+ `logs/`, `work/` ni `temp/`.
 - Los RAR de Identity Manager 6/7 y Resin 3.1.7a se conservan tal cual: 7z no
-  puede verificar todos sus métodos de compresión en este equipo; el read-back
-  FTP sí verifica los bytes servidos.
+ puede verificar todos sus métodos de compresión en este equipo; el read-back
+ FTP sí verifica los bytes servidos.
 
 ## Resultado previsto
 
 **55 artefactos, 7 465 245 135 B (7,46 GB)**, 12 fichas nuevas y 68 familias en
 el catálogo. El detalle por archivo vive en
-[`ops/reports/servers-upload-manifest.json`](../reports/servers-upload-manifest.json).
+[`ops/reports/servers-upload-manifest.json`](../../ops/reports/servers-upload-manifest.json).
 
 ## Resultado (2026-12-07)
 

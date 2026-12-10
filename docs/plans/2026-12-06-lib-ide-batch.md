@@ -7,11 +7,11 @@ la colección privada y se documenta; no se pierde ninguna versión**.
 ## Inventario
 
 - `_lib`: `jakarta-struts-1.1.zip` (16,8 MB) y `grizzly-websockets-1.9.50-fix.jar`
-  (44 KB). El «jar» es en realidad un **alias de macOS** (`file` lo identifica
-  como MacOS Alias file): no es un JAR utilizable. Se conserva el original y se
-  documenta; no se publica como binario.
+ (44 KB). El «jar» es en realidad un **alias de macOS** (`file` lo identifica
+ como MacOS Alias file): no es un JAR utilizable. Se conserva el original y se
+ documenta; no se publica como binario.
 - `_ide`: 54 archivos publicables, **12 882 028 033 B**, agrupados en 22 fichas
-  nuevas más tres fichas existentes (`atom`, `eclipse`, `visual-studio`).
+ nuevas más tres fichas existentes (`atom`, `eclipse`, `visual-studio`).
 
 ### Productos nuevos
 
@@ -43,14 +43,14 @@ la colección privada y se documenta; no se pierde ninguna versión**.
 Artefactos que se suman a fichas existentes: Atom 1.29.0, Eclipse Installer
 2021-06 y Eclipse Galileo 3.5, Visual Studio 2012 Ultimate (español).
 
-## Material sensible (cuarentena, no se publica)
+## material reservado (material separado, no se publica)
 
 | Archivo | Producto | Tipo |
 |---|---|---|
-| `educationz/keygen.jar` + `ror.wri` | Borland Together | keygen + NFO |
-| `educationz/EA.exe` + `ngen.nfo` | Enterprise Architect | parche + NFO |
-| `file_id.diz` + `s1s5u1se-win-en.exe.info` | Sun ONE Studio | DIZ/NFO de release |
-| `KEY.exe` + `file_id.diz` (dentro del zip) | JCreator Pro 2.5 | keygen + NFO |
+| `educationz/archivo reservado` + `ror.wri` | Borland Together | material reservado + material reservado |
+| `educationz/archivo reservado` + `archivo reservado` | Enterprise Architect | revisiones + material reservado |
+| `archivo reservado` + `s1s5u1se-win-en.exe.info` | Sun ONE Studio | material reservado no oficial |
+| `archivo reservado` + `archivo reservado` (dentro del zip) | JCreator Pro 2.5 | material reservado + material reservado |
 
 El ZIP de JCreator Pro 2.5 se reconstruye sin esos dos miembros y se publica la
 copia limpia (`jcreator-pro-2.5.zip`); el original no se toca.
@@ -58,24 +58,24 @@ copia limpia (`jcreator-pro-2.5.zip`); el original no se toca.
 ## Exclusiones documentadas (no son pérdida de versión)
 
 - **`grizzly-websockets-1.9.50-fix.jar`**: alias de macOS, no un JAR. El original
-  queda en `_lib`; se documenta aquí y en el reporte del lote.
+ queda en `_lib`; se documenta aquí y en el reporte del lote.
 - **`SoapUI/default-soapui-workspace.xml` y `soapui-settings.xml`**: ajustes
-  personales del entorno (no software). No se publican; quedan en el original.
+ personales del entorno (no software). No se publican; quedan en el original.
 - **`MagicDraw/community_readme.html` y `notes.html`**: documentación del
-  fabricante ya incluida en el ZIP `MD_UML_155_CE_no_install.zip`. No abren fila.
+ fabricante ya incluida en el ZIP `MD_UML_155_CE_no_install.zip`. No abren fila.
 
 ## Licencias que requieren decisión del dueño
 
 - `VS2012_ULT_esn.iso` (Microsoft, propietario): se sube a la **colección
-  privada** con nota de licencia, siguiendo la instrucción de no perder ningún
-  artefacto. No es una imagen redistribuible.
+ privada** con nota de licencia, siguiendo la instrucción de no perder ningún
+ artefacto. No es una imagen redistribuible.
 - `Enterprise Architect 6.1` es el instalador **trial de 30 días** original, y
-  `Together Architect`/`JCreator` son ediciones comerciales de la época. Se
-  publican como copia privada con su nota, sin claves.
+ `Together Architect`/`JCreator` son ediciones comerciales de la época. Se
+ publican como copia privada con su nota, sin material reservado.
 
 ## Verificación
 
 - 32 artefactos en manifiesto (`ops/reports/lib-ide-upload-manifest.json`), con
-  SHA-256 local; subida FTPS resumible (`dev_batch_ops.py upload`); registro por
-  panel para que el servidor calcule el hash de los bytes en disco; read-back
-  FTP + registro Variorum por artefacto.
+ SHA-256 local; subida FTPS resumible (`dev_batch_ops.py upload`); registro por
+ panel para que el servidor calcule el hash de los bytes en disco; read-back
+ FTP + registro Variorum por artefacto.
