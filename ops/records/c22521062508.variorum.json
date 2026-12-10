@@ -1,0 +1,28 @@
+{
+  "variorum": "0.1",
+  "id": "urn:variorum:sha256:c2252106250857ef3c45445a10eaff700b5bd154a657795be8dd877ac6ec09e9",
+  "artifact": {
+    "digest": "sha256:c2252106250857ef3c45445a10eaff700b5bd154a657795be8dd877ac6ec09e9",
+    "size": 5745152,
+    "mediaType": "application/x-msi",
+    "name": "archpr-4.54.55.0.msi"
+  },
+  "scheme": {
+    "name": "custom",
+    "version": "4.54.55.0"
+  },
+  "created": "2026-12-10T15:08:39-06:00",
+  "producer": {
+    "name": "software-tools",
+    "kind": "software",
+    "software": {
+      "name": "ops/tools/variorum_record.py",
+      "version": "1.0.0"
+    }
+  },
+  "extensions": {
+    "variorum:conformance": [
+      "core"
+    ]
+  }
+}

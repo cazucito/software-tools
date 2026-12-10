@@ -8,7 +8,7 @@ context: "Editor de PDF para Windows: añadir texto e imágenes, borrar contenid
 usedUntil: null
 successor: null
 successorSlug: null
-related: []
+related: ["advanced-pdf-password-recovery"]
 published: true
 ---
 

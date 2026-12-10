@@ -1,0 +1,58 @@
+{
+  "items": {
+    "accessrecovery-1.0.exe": {
+      "slug": "accessrecovery",
+      "ok": true,
+      "message": "Archivo registrado.",
+      "checked_at": "2026-12-10T21:07:52+00:00"
+    },
+    "advanced-ace-password-recovery-1.01.exe": {
+      "slug": "advanced-ace-password-recovery",
+      "ok": true,
+      "message": "Archivo registrado.",
+      "checked_at": "2026-12-10T21:07:53+00:00"
+    },
+    "archpr-1.0-beta4-build135.exe": {
+      "slug": "advanced-archive-password-recovery",
+      "ok": true,
+      "message": "Archivo registrado.",
+      "checked_at": "2026-12-10T21:07:53+00:00"
+    },
+    "archpr-4.53.zip": {
+      "slug": "advanced-archive-password-recovery",
+      "ok": true,
+      "message": "Archivo registrado.",
+      "checked_at": "2026-12-10T21:07:54+00:00"
+    },
+    "archpr-4.54.48.45.msi": {
+      "slug": "advanced-archive-password-recovery",
+      "ok": true,
+      "message": "Archivo registrado.",
+      "checked_at": "2026-12-10T21:07:55+00:00"
+    },
+    "archpr-4.54.55.0.msi": {
+      "slug": "advanced-archive-password-recovery",
+      "ok": true,
+      "message": "Archivo registrado.",
+      "checked_at": "2026-12-10T21:07:56+00:00"
+    },
+    "advanced-outlook-password-recovery-1.11.exe": {
+      "slug": "advanced-outlook-password-recovery",
+      "ok": true,
+      "message": "Archivo registrado.",
+      "checked_at": "2026-12-10T21:07:56+00:00"
+    },
+    "advanced-pdf-password-recovery-5.0.48.204.exe": {
+      "slug": "advanced-pdf-password-recovery",
+      "ok": true,
+      "message": "Archivo registrado.",
+      "checked_at": "2026-12-10T21:07:57+00:00"
+    },
+    "advanced-rar-password-recovery-1.50.exe": {
+      "slug": "advanced-rar-password-recovery",
+      "ok": true,
+      "message": "Archivo registrado.",
+      "checked_at": "2026-12-10T21:07:57+00:00"
+    }
+  }
+}

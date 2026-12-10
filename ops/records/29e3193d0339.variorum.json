@@ -1,0 +1,28 @@
+{
+  "variorum": "0.1",
+  "id": "urn:variorum:sha256:29e3193d03396fd62448176ab512eabcb32609597607c55070cddc32441730a4",
+  "artifact": {
+    "digest": "sha256:29e3193d03396fd62448176ab512eabcb32609597607c55070cddc32441730a4",
+    "size": 639898,
+    "mediaType": "application/x-msdownload",
+    "name": "advanced-outlook-password-recovery-1.11.exe"
+  },
+  "scheme": {
+    "name": "custom",
+    "version": "1.11"
+  },
+  "created": "2026-12-10T15:08:39-06:00",
+  "producer": {
+    "name": "software-tools",
+    "kind": "software",
+    "software": {
+      "name": "ops/tools/variorum_record.py",
+      "version": "1.0.0"
+    }
+  },
+  "extensions": {
+    "variorum:conformance": [
+      "core"
+    ]
+  }
+}

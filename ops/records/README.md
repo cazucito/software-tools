@@ -279,6 +279,15 @@ Este directorio guarda un registro por cada artefacto del archivo que se ha podi
 | [`a8769ebb9474.variorum.json`](a8769ebb9474.variorum.json) | `jwsdp-1.5-windows-i586.exe` — Java Web Services Developer Pack 1.5 (2005) | `custom` JWSDP 1.5 | 18 213 522 B |
 | [`655c7951e467.variorum.json`](655c7951e467.variorum.json) | `jwsdp-1.6-windows-i586.exe` — Java Web Services Developer Pack 1.6 (2006) | `custom` JWSDP 1.6 | 29 196 014 B |
 | [`a4fd080c39f2.variorum.json`](a4fd080c39f2.variorum.json) | `jwsdp-1.6-readme.txt` — readme de instalación de JWSDP (2006) | `custom` JWSDP 1.6 | 608 B |
+| [`205a6336fb96.variorum.json`](205a6336fb96.variorum.json) | `accessrecovery-1.0.exe` — AccessRecovery 1.0 (2001) | `custom` 1.0 | 707 566 B |
+| [`a11d13d6a4d2.variorum.json`](a11d13d6a4d2.variorum.json) | `advanced-ace-password-recovery-1.01.exe` — Advanced ACE Password Recovery 1.01 (2000) | `custom` 1.01 | 592 356 B |
+| [`e79f766a0a58.variorum.json`](e79f766a0a58.variorum.json) | `archpr-1.0-beta4-build135.exe` — ARCHPR 1.0 beta 4 build 135 (2001) | `custom` 1.0 beta 4 build 135 | 735 815 B |
+| [`13b54d37dc30.variorum.json`](13b54d37dc30.variorum.json) | `archpr-4.53.zip` — ARCHPR 4.53 (2009) | `custom` 4.53 | 2 394 782 B |
+| [`a0132b151448.variorum.json`](a0132b151448.variorum.json) | `archpr-4.54.48.45.msi` — ARCHPR 4.54.48.45 (2012) | `custom` 4.54.48.45 | 8 435 712 B |
+| [`c22521062508.variorum.json`](c22521062508.variorum.json) | `archpr-4.54.55.0.msi` — ARCHPR 4.54.55.0 (2013) | `custom` 4.54.55.0 | 5 745 152 B |
+| [`29e3193d0339.variorum.json`](29e3193d0339.variorum.json) | `advanced-outlook-password-recovery-1.11.exe` — Advanced Outlook Password Recovery 1.11 (2000) | `custom` 1.11 | 639 898 B |
+| [`0a9219a50c7d.variorum.json`](0a9219a50c7d.variorum.json) | `advanced-pdf-password-recovery-5.0.48.204.exe` — Advanced PDF Password Recovery 5.0.48.204 (2008) | `custom` 5.0.48.204 | 2 214 440 B |
+| [`3f2775b3a6de.variorum.json`](3f2775b3a6de.variorum.json) | `advanced-rar-password-recovery-1.50.exe` — Advanced RAR Password Recovery 1.50 (2003) | `custom` 1.50 | 1 379 908 B |
 
 ## Cómo se emite
 

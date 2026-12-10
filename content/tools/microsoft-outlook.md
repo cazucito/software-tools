@@ -8,7 +8,7 @@ context: "El relevo de Eudora en mi escritorio. Outlook juntó correo, calendari
 usedUntil: null
 successor: null
 successorSlug: null
-related: ["eudora", "microsoft-excel"]
+related: ["eudora", "microsoft-excel", "advanced-outlook-password-recovery"]
 published: true
 ---
 

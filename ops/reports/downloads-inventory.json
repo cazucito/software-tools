@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T19:48:52",
+  "generated_at": "2026-12-10T15:10:15",
   "base_url": "https://software-tools.pcabrera.com",
   "tools": {
     "aare-converter": [
@@ -25,6 +25,19 @@
         "size": "7.9 MB",
         "sha256": "84e7e33837f4c379177d1a5924297c329386ba669dde62342e4f22744a167e6c",
         "license": "Abacus Research AG: propietario; distribución de evaluación. Archivo personal.",
+        "source_url": ""
+      }
+    ],
+    "accessrecovery": [
+      {
+        "filename": "accessrecovery-1.0.exe",
+        "version": "1.0",
+        "variant": "Instalador (Wise)",
+        "year": "2001",
+        "visibility": "clave",
+        "size": "691 KB",
+        "sha256": "205a6336fb96450fba8172a23b1a00d5315ab20a5956c3ad3604a9efdd33c5c2",
+        "license": "Software propietario (shareware). Copia privada del archivo personal; sin claves.",
         "source_url": ""
       }
     ],
@@ -74,6 +87,104 @@
         "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
         "license": "Commercial — Adobe Systems",
         "source_url": "http://web.archive.org/web/20030603213815/http://www.adobe.com:80/products/photoshop/"
+      }
+    ],
+    "advanced-ace-password-recovery": [
+      {
+        "filename": "advanced-ace-password-recovery-1.01.exe",
+        "version": "1.01",
+        "variant": "Instalador Windows",
+        "year": "2000",
+        "visibility": "clave",
+        "size": "578 KB",
+        "sha256": "a11d13d6a4d217932e7dc106cadebc6b4c3e1d288a6d49ab35242861f8b122e4",
+        "license": "Elcomsoft: software propietario (shareware). Copia privada del archivo personal; sin claves ni parches.",
+        "source_url": ""
+      }
+    ],
+    "advanced-archive-password-recovery": [
+      {
+        "filename": "archpr-1.0-beta4-build135.exe",
+        "version": "1.0 beta 4 build 135",
+        "variant": "Instalador de la beta de 2001",
+        "year": "2001",
+        "visibility": "clave",
+        "size": "719 KB",
+        "sha256": "e79f766a0a58876fc759bc1bb14255ed3f6f4ce9ba55f4816da4e18bfcd8717b",
+        "license": "Elcomsoft: software propietario (shareware). Copia privada del archivo personal; sin claves ni parches.",
+        "source_url": ""
+      },
+      {
+        "filename": "archpr-4.53.zip",
+        "version": "4.53",
+        "variant": "ZIP del fabricante (setup, licencia, readme, order)",
+        "year": "2009",
+        "visibility": "clave",
+        "size": "2.3 MB",
+        "sha256": "13b54d37dc30082115bb0a9145f6d57d1568dbfeb42d7c50e1e71d991d1d4d19",
+        "license": "Elcomsoft: software propietario (shareware). Copia privada del archivo personal; el serial del release no se publica.",
+        "source_url": ""
+      },
+      {
+        "filename": "archpr-4.54.48.45.msi",
+        "version": "4.54.48.45",
+        "variant": "MSI (edición de 2012)",
+        "year": "2012",
+        "visibility": "clave",
+        "size": "8.0 MB",
+        "sha256": "a0132b1514481aeea254fdc6ce9e7e9c59196810bdcf671e30a6b72990c76937",
+        "license": "Elcomsoft: software propietario (shareware). Copia privada del archivo personal; sin claves.",
+        "source_url": ""
+      },
+      {
+        "filename": "archpr-4.54.55.0.msi",
+        "version": "4.54.55.0",
+        "variant": "MSI (edición de 2013)",
+        "year": "2013",
+        "visibility": "clave",
+        "size": "5.5 MB",
+        "sha256": "c2252106250857ef3c45445a10eaff700b5bd154a657795be8dd877ac6ec09e9",
+        "license": "Elcomsoft: software propietario (shareware). Copia privada del archivo personal; sin claves.",
+        "source_url": ""
+      }
+    ],
+    "advanced-outlook-password-recovery": [
+      {
+        "filename": "advanced-outlook-password-recovery-1.11.exe",
+        "version": "1.11",
+        "variant": "Instalador Windows",
+        "year": "2000",
+        "visibility": "clave",
+        "size": "625 KB",
+        "sha256": "29e3193d03396fd62448176ab512eabcb32609597607c55070cddc32441730a4",
+        "license": "Elcomsoft: software propietario (shareware). Copia privada del archivo personal; sin claves ni parches.",
+        "source_url": ""
+      }
+    ],
+    "advanced-pdf-password-recovery": [
+      {
+        "filename": "advanced-pdf-password-recovery-5.0.48.204.exe",
+        "version": "5.0.48.204",
+        "variant": "Professional (instalador NSIS)",
+        "year": "2008",
+        "visibility": "clave",
+        "size": "2.1 MB",
+        "sha256": "0a9219a50c7db9cc520b5b76493a3cdc4cd7f85c243c8f704899c2a029890959",
+        "license": "Elcomsoft: software propietario (shareware). Copia privada del archivo personal; el serial del release no se publica.",
+        "source_url": ""
+      }
+    ],
+    "advanced-rar-password-recovery": [
+      {
+        "filename": "advanced-rar-password-recovery-1.50.exe",
+        "version": "1.50",
+        "variant": "Instalador (extraído del ZIP Incl Crack)",
+        "year": "2003",
+        "visibility": "clave",
+        "size": "1.3 MB",
+        "sha256": "3f2775b3a6de5e8f8cd0e3d4e8b0059668d216a93d87ba3958e70af1fb0158e2",
+        "license": "Elcomsoft: software propietario (shareware). Copia privada del archivo personal; el crack del release no se publica.",
+        "source_url": ""
       }
     ],
     "apache-ant": [

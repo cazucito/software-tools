@@ -1,0 +1,28 @@
+{
+  "variorum": "0.1",
+  "id": "urn:variorum:sha256:13b54d37dc30082115bb0a9145f6d57d1568dbfeb42d7c50e1e71d991d1d4d19",
+  "artifact": {
+    "digest": "sha256:13b54d37dc30082115bb0a9145f6d57d1568dbfeb42d7c50e1e71d991d1d4d19",
+    "size": 2394782,
+    "mediaType": "application/zip",
+    "name": "archpr-4.53.zip"
+  },
+  "scheme": {
+    "name": "custom",
+    "version": "4.53"
+  },
+  "created": "2026-12-10T15:08:39-06:00",
+  "producer": {
+    "name": "software-tools",
+    "kind": "software",
+    "software": {
+      "name": "ops/tools/variorum_record.py",
+      "version": "1.0.0"
+    }
+  },
+  "extensions": {
+    "variorum:conformance": [
+      "core"
+    ]
+  }
+}
