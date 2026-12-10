@@ -23,7 +23,7 @@ published: true
 
 ## La copia conservada
 
-Se conservan cinco instaladores de la línea Windows, todos originales y sin material sensible:
+Se conservan cinco instaladores de la línea Windows, todos originales:
 
 | Archivo | Versión | Año | Tamaño |
 |---|---|---:|---:|

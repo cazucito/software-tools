@@ -28,7 +28,7 @@ Se conserva una carpeta de instalación de **QuickTime 6** para Windows:
 - `QuickTimeInstaller.exe` (544 768 B), el instalador de Apple.
 - `QuickTimeInstallCache.qdat` (10 570 062 B), la caché con los componentes que el instalador descarga.
 
-Los dos archivos se empaquetan juntos para conservar una instalación offline. La copia original incluía un keygen (`qtime6kg.exe`); se separó y **no se publica** (ver la carpeta privada de inventario).
+Los dos archivos se empaquetan juntos para conservar una instalación offline.
 
 ## Uso personal
 

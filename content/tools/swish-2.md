@@ -26,7 +26,7 @@ Fue la puerta de entrada al Flash para quien hacía webs a finales de los 90: me
 
 ## La copia conservada
 
-Se conserva el instalador `SetupSwish200.exe` (**4 829 184 B**, sello PE del **9 de junio de 1999**). Sin clave ni documentación adicional.
+Se conserva el instalador `SetupSwish200.exe` (**4 829 184 B**, sello PE del **9 de junio de 1999**). Sin documentación adicional.
 
 ## Uso personal
 

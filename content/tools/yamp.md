@@ -24,7 +24,7 @@ published: true
 
 ## La copia conservada
 
-Se conserva la versión **3.0** (`yamp-3.0.zip`, 1 121 356 B), una copia portable con `Yamp.exe`, diseños, herramientas y el `file_id.diz` original. El binario declara producto, versión y compañía en sus recursos PE.
+Se conserva la versión **3.0** (`yamp-3.0.zip`, 1 121 356 B), una copia portable con `Yamp.exe`, diseños y herramientas. El binario declara producto, versión y compañía en sus recursos PE.
 
 ## Uso personal
 
@@ -34,4 +34,4 @@ Lo conservo como uno de los reproductores más ambiciosos de la primera generaci
 
 Yamp quedó como freeware histórico. [Jet-Audio](jet-audio.md) y [WPlay](wplay.md) son otros reproductores de la misma época con enfoques distintos: el primero apostaba por el "todo en uno" y el segundo por la velocidad.
 
-> **Nota de fechas**: 1997 es el año de la versión 3.0 según el `file_id.diz` y los recursos del binario; el dueño no recuerda cuándo empezó ni cuándo dejó de usarlo.
+> **Nota de fechas**: 1997 es el año de la versión 3.0 según los recursos del binario; el dueño no recuerda cuándo empezó ni cuándo dejó de usarlo.

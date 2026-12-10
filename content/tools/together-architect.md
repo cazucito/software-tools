@@ -16,7 +16,7 @@ Together Architect llegó a Borland con la compra de TogetherSoft. Su idea centr
 
 ## Qué se conserva
 
-- **Borland Together Architect 1.0** — instalador para Windows (`tga_setup.exe`). La carpeta original traía un `keygen.jar` y un NFO en `educationz/`; quedan en cuarentena y no se publican.
+- **Borland Together Architect 1.0** — instalador para Windows (`tga_setup.exe`).
 
 ## Por qué se conserva
 

@@ -23,7 +23,7 @@ published: true
 
 ## La copia conservada
 
-Se conserva el instalador **`cepsetup.exe` de Cool Edit Pro 2.0** (20 281 344 B), con metadatos de **Syntrillium Software Corporation** y copyright de 2002. La copia original venía acompañada de una herramienta de registro no oficial y NFOs de release; ese material se separó y **no se publica** (ver la carpeta privada de inventario). Aquí solo queda el instalador.
+Se conserva el instalador **`cepsetup.exe` de Cool Edit Pro 2.0** (20 281 344 B), con metadatos de **Syntrillium Software Corporation** y copyright de 2002. Aquí solo queda el instalador.
 
 ## Uso personal
 

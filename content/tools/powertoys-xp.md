@@ -24,7 +24,7 @@ published: true
 
 ## La copia conservada
 
-Se conserva `PowerToySetup.exe` (**962 560 B**, «Powertoys For Windows XP» 1.00.0000, Microsoft Corporation, sello PE del **3 de agosto de 2001**). Instalador único, sin clave.
+Se conserva `PowerToySetup.exe` (**962 560 B**, «Powertoys For Windows XP» 1.00.0000, Microsoft Corporation, sello PE del **3 de agosto de 2001**). Instalador único.
 
 ## Uso personal
 

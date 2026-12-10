@@ -24,7 +24,7 @@ published: true
 
 ## La copia conservada
 
-Se conserva `lkmn65.exe` (**2 955 776 B**, Outer Technologies, sello PE del **25 de octubre de 2001**). Instalador, sin clave.
+Se conserva `lkmn65.exe` (**2 955 776 B**, Outer Technologies, sello PE del **25 de octubre de 2001**). Instalador.
 
 ## Uso personal
 

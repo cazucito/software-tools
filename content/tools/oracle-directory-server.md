@@ -14,11 +14,11 @@ published: true
 
 Directory Server Enterprise Edition es la línea de directorios LDAP que Oracle heredó de Sun: Netscape Directory Server → Sun Java System Directory Server → Oracle DSEE. Durante años fue el almacén canónico de usuarios, grupos, roles y políticas de acceso en arquitecturas de identidad empresarial.
 
-La versión 5.2 Patch 4 para Windows es la copia conservada. Incluye el instalador completo, la consola de administración y el JRE embebido que la instalación necesitaba en esa época.
+La versión 5.2 P4 para Windows es la copia conservada. Incluye el instalador completo, la consola de administración y el JRE embebido que la instalación necesitaba en esa época.
 
 ## Qué se conserva
 
-- **Directory Server 5.2 Patch 4 para Windows** — `ds.5.2.P4.Windows.full.zip`.
+- **Directory Server 5.2 P4 para Windows** — `ds.5.2.P4.Windows.full.zip`.
 
 La copia tiene **errores de CRC/datos en siete miembros**: `setup_data/base/nsbasesys.zip` y seis archivos del JRE embebido (`jpishare.dll`, `msvcrt.dll`, `NPJava11.dll`, `NPJava12.dll`, `NPJava13.dll` e `i18n.jar`). Por eso no se publica como descarga y queda documentada aquí. El ZIP original se eliminó junto con la carpeta `_dev/_Servers` el 2026-12-07, antes de conseguir una copia limpia; se conservan como referencia el tamaño (45 929 592 B) y el SHA-256 (`2943da40…`).
 
@@ -28,4 +28,4 @@ El directorio LDAP fue la infraestructura silenciosa de la identidad: sin él no
 
 ## Nota de fechas
 
-El año registrado (2007) corresponde a la versión 5.2 Patch 4. Es una estimación del inicio de uso.
+El año registrado (2007) corresponde a la versión 5.2 P4. Es una estimación del inicio de uso.

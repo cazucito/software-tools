@@ -24,7 +24,7 @@ published: true
 
 ## La copia conservada
 
-Se conserva el instalador `Elby CloneDVD2 v2.4.5.4.exe` (**4 704 674 B**, sello PE del **2 de septiembre de 2004**). La carpeta original incluía además un archivo `.key` de registro y un keygen de la versión 2.2; ambos se separaron a la carpeta privada de material sensible antes de publicar.
+Se conserva el instalador `Elby CloneDVD2 v2.4.5.4.exe` (**4 704 674 B**, sello PE del **2 de septiembre de 2004**).
 
 ## Uso personal
 

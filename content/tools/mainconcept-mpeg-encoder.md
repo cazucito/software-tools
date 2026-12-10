@@ -23,7 +23,7 @@ published: true
 
 ## La copia conservada
 
-Se conserva el instalador `MainConcept MPEG Encoder v1.3.1.exe` (**10 084 352 B**; recursos de producto «MainConcept MPEG Encoder», versión 1.03.0000, sello PE del **24 de junio de 2002**). El archivo `.info` con el serial se separó a la carpeta privada.
+Se conserva el instalador `MainConcept MPEG Encoder v1.3.1.exe` (**10 084 352 B**; recursos de producto «MainConcept MPEG Encoder», versión 1.03.0000, sello PE del **24 de junio de 2002**).
 
 ## Uso personal
 

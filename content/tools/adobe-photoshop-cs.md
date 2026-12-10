@@ -25,7 +25,7 @@ published: true
 
 ## La copia conservada
 
-Se conserva la carpeta del instalador InstallShield (**197 MB**, `setup.exe`, `data1.cab`, `data2.cab`, `engine32.cab`, manual `Manual.pdf`) y el archivo `go!.txt` con la clave, que se separó a la carpeta privada. El paquete publicado va sin la clave.
+Se conserva la carpeta del instalador InstallShield (**197 MB**, `setup.exe`, `data1.cab`, `data2.cab`, `engine32.cab`, manual `Manual.pdf`).
 
 ## Uso personal
 
@@ -33,6 +33,6 @@ Es la herramienta central del trabajo de imagen: retoque, preparación de origin
 
 ## Estado
 
-Adobe pasó a suscripción con Creative Cloud en 2013; la CS es la última generación que se vendía con licencia perpetua. Sigue funcionando en Windows con parches de compatibilidad.
+Adobe pasó a suscripción con Creative Cloud en 2013; la CS es la última generación que se vendía con licencia perpetua. Sigue funcionando en Windows con actualizaciones de compatibilidad.
 
 > **Nota de fechas**: 2003 es el año de la versión CS.

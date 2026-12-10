@@ -24,7 +24,7 @@ published: true
 
 ## La copia conservada
 
-Se conserva la carpeta `mecanox` con `SETUP.EXE`, `SETUP.LST` y los archivos comprimidos del instalador (VB5 runtime incluido), **~2 MB**. Sin clave.
+Se conserva la carpeta `mecanox` con `SETUP.EXE`, `SETUP.LST` y los archivos comprimidos del instalador (VB5 runtime incluido), **~2 MB**.
 
 ## Uso personal
 

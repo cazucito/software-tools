@@ -24,7 +24,7 @@ published: true
 
 ## La copia conservada
 
-Se conserva `Pn30lous.exe` (**2 502 144 B**, autoextraíble de PSNotes 3 Lite, 2003), con la aplicación, la ayuda y la licencia de 3M. Sin clave.
+Se conserva `Pn30lous.exe` (**2 502 144 B**, autoextraíble de PSNotes 3 Lite, 2003), con la aplicación, la ayuda y la licencia de 3M.
 
 ## Uso personal
 

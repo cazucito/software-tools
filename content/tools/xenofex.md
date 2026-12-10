@@ -23,7 +23,7 @@ published: true
 
 ## La copia conservada
 
-Se conserva el instalador `Xenofex_OK.exe` (**589 381 B**). La clave (`go!.txt`) se separó a la carpeta privada.
+Se conserva el instalador `Xenofex_OK.exe` (**589 381 B**).
 
 ## Uso personal
 

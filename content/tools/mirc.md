@@ -26,7 +26,7 @@ Fue el lugar donde se resolvían dudas técnicas en tiempo real: canales de sopo
 
 ## La copia conservada
 
-Se conserva `mirc616.exe` (**1 302 528 B**, «mIRC» 6.16, mIRC Co. Ltd., sello PE del **7 de julio de 2004**). Instalador único, sin clave.
+Se conserva `mirc616.exe` (**1 302 528 B**, «mIRC» 6.16, mIRC Co. Ltd., sello PE del **7 de julio de 2004**). Instalador único.
 
 ## Uso personal
 

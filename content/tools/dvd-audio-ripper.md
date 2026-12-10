@@ -23,7 +23,7 @@ published: true
 
 ## La copia conservada
 
-Se conserva el instalador `dvd-audio-ripper.exe` (2 110 371 B). Es un ejecutable suelto, sin serial ni documentación; no expone una versión legible en los recursos PE, así que la ficha queda como **versión sin identificar**.
+Se conserva el instalador `dvd-audio-ripper.exe` (2 110 371 B). Es un ejecutable suelto, sin documentación; no expone una versión legible en los recursos PE, así que la ficha queda como **versión sin identificar**.
 
 ## Uso personal
 
@@ -31,6 +31,6 @@ Lo conservo como pieza del kit de DVD doméstico, para separar el audio de un co
 
 ## Estado
 
-DVD Audio Ripper quedó como shareware histórico. Esta copia es el instalador original, sin claves ni material sensible.
+DVD Audio Ripper quedó como shareware histórico. Esta copia es el instalador original.
 
 > **Nota de fechas**: la versión no se pudo identificar; 2004 es el año estimado del lote. El dueño no recuerda cuándo empezó ni cuándo dejó de usarlo.

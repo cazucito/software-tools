@@ -31,6 +31,6 @@ Lo conservo como arqueología de la escena de ripeo de finales de los noventa. N
 
 ## Estado
 
-La herramienta quedó superada por DVD Shrink, DVD Decrypter y los rippers modernos. Esta copia se conserva por valor documental, sin claves ni seriales.
+La herramienta quedó superada por DVD Shrink, DVD Decrypter y los rippers modernos. Esta copia se conserva por valor documental.
 
 > **Nota de fechas**: 1999 es la fecha de compilación del ejecutable 1.1; el dueño no recuerda cuándo empezó ni cuándo dejó de usarlo.

@@ -23,7 +23,7 @@ published: true
 
 ## La copia conservada
 
-Se conserva el instalador de la **versión 5** (`aare-converter-5.exe`, 3 078 656 B). Es un producto de catálogo, sin documentación técnica ni serial en el paquete.
+Se conserva el instalador de la **versión 5** (`aare-converter-5.exe`, 3 078 656 B). Es un producto de catálogo, sin documentación técnica en el paquete.
 
 ## Uso personal
 
@@ -31,6 +31,6 @@ Lo conservo por completitud del lote de conversores. No tengo registro del perio
 
 ## Estado
 
-Aare quedó como shareware histórico. Esta copia es el instalador original, sin claves.
+Aare quedó como shareware histórico. Esta copia es el instalador original.
 
 > **Nota de fechas**: 2005 es el año estimado de la versión 5; el dueño no recuerda cuándo empezó ni cuándo dejó de usarlo.

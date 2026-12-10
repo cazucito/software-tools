@@ -4,7 +4,7 @@ slug: "avi2vcd-pro"
 year: 2004
 category: "tool"
 tags: ["conversion", "video", "vcd", "dvd", "mpeg", "windows", "shareware"]
-context: "Conversor comercial de AVI a MPEG/VCD/DVD; conservo el instalador 4.10, sin la clave."
+context: "Conversor comercial de AVI a MPEG/VCD/DVD; conservo el instalador 4.10."
 usedUntil: null
 successor: null
 successorSlug: null
@@ -23,7 +23,7 @@ published: true
 
 ## La copia conservada
 
-Se conserva el instalador de la versión **4.10** (`avi2vcd-pro-4.10.exe`, 3 385 344 B). La clave de registro original se separó a `_private/keys-wares/`; esta ficha y su descarga publican **solo el instalador**.
+Se conserva el instalador de la versión **4.10** (`avi2vcd-pro-4.10.exe`, 3 385 344 B). Esta ficha y su descarga publican **solo el instalador**.
 
 ## Uso personal
 
@@ -31,6 +31,6 @@ Lo conservo como ejemplo de los conversores comerciales genéricos del lote. No 
 
 ## Estado
 
-El producto quedó descatalogado. La copia conservada es el instalador, sin serial ni crack.
+El producto quedó descatalogado. La copia conservada es el instalador.
 
 > **Nota de fechas**: 2004 es el año estimado de la versión 4.10; el dueño no recuerda cuándo empezó ni cuándo dejó de usarlo.

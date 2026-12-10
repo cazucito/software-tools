@@ -26,7 +26,7 @@ Era la alternativa asequible a DVD Maestro: menos control, pero sin dongle ni cu
 
 ## La copia conservada
 
-Se conserva el instalador `TDA-1.5.20.exe` (**13 398 016 B**; recursos «TMPGEnc DVD Author 1.5», versión 1.5.0020, Pegasys; sello PE del **24 de junio de 2002**). El `.info` de release que lo acompañaba se separó a la carpeta privada.
+Se conserva el instalador `TDA-1.5.20.exe` (**13 398 016 B**; recursos «TMPGEnc DVD Author 1.5», versión 1.5.0020, Pegasys; sello PE del **24 de junio de 2002**).
 
 ## Uso personal
 

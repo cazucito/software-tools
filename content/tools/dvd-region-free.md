@@ -23,7 +23,7 @@ published: true
 
 ## La copia conservada
 
-Se conserva un ZIP con los dos ejecutables (`DVDRegionFree.exe`, **178 176 B**, sello PE del **6 de mayo de 2004** y recursos de versión 3.6.2.8 de Fengtao; y `DVDRegionFree36.exe`, **725 504 B**), **864 087 B** en total. Los archivos `.nfo` y `.diz` del release original se separaron a la carpeta privada.
+Se conserva un ZIP con los dos ejecutables (`DVDRegionFree.exe`, **178 176 B**, sello PE del **6 de mayo de 2004** y recursos de versión 3.6.2.8 de Fengtao; y `DVDRegionFree36.exe`, **725 504 B**), **864 087 B** en total.
 
 ## Uso personal
 

@@ -16,7 +16,7 @@ Enterprise Architect, de Sparx Systems, se ganó su lugar por una razón simple:
 
 ## Qué se conserva
 
-- **Enterprise Architect 6.1 (build 791)** — instalador de la versión de evaluación de 30 días (`easetup.exe`). La carpeta original incluía además un ejecutable parcheado y un NFO dentro de `educationz/`; ese material queda en cuarentena y no se publica.
+- **Enterprise Architect 6.1 (build 791)** — instalador de la versión de evaluación de 30 días (`easetup.exe`).
 
 ## Por qué se conserva
 

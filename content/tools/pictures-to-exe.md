@@ -24,7 +24,7 @@ published: true
 
 ## La copia conservada
 
-Se conserva el ZIP original `PictureToExe 1.6 (2000).zip` (**1 017 519 B**) con el instalador, historia, FAQ y licencia. El `FILE_ID.DIZ` del release se separó a la carpeta privada; el paquete publicado va sin él.
+Se conserva el ZIP original `PictureToExe 1.6 (2000).zip` (**1 017 519 B**) con el instalador, historia, FAQ y licencia.
 
 ## Uso personal
 

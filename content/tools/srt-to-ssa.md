@@ -31,6 +31,6 @@ Lo conservo como ejemplo de las utilidades de subtitulado que acompañaban al fl
 
 ## Estado
 
-SRTtoSSA quedó como freeware histórico. Esta copia es el portable original, sin claves.
+SRTtoSSA quedó como freeware histórico. Esta copia es el portable original.
 
 > **Nota de fechas**: 2001 es la fecha de compilación de la versión 1.0.0.0; el dueño no recuerda cuándo empezó ni cuándo dejó de usarlo.

@@ -26,7 +26,7 @@ Era la forma práctica de hacer VCD en Windows: debajo estaba vcdimager, la herr
 
 ## La copia conservada
 
-Se conserva el instalador `VCDEasy_commercial_v2.0.1_Setup.exe` (**13 292 544 B**; recursos «VCDEasy v2.0.1 (Commercial)», compañía «delphi stuff»). No requiere serial en la copia conservada.
+Se conserva el instalador `VCDEasy_commercial_v2.0.1_Setup.exe` (**13 292 544 B**; recursos «VCDEasy v2.0.1 (Commercial)», compañía «delphi stuff»). No requiere componentes adicionales en la copia conservada.
 
 ## Uso personal
 

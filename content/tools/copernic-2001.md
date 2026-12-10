@@ -27,7 +27,7 @@ La base común: más de **1 000 motores de búsqueda** agrupados en **96 categor
 
 ## La copia conservada
 
-Se conserva el **instalador original** (`CopernicPro2001.exe`, 3 314 688 B; instalador Wise con sello 1.0.0.3) y **16 pieles** `.csk` (Albert, Brown, Bubblegum, Cube, Electric, Excelsior, Fantasy, Flatscape, Openstep-eui, Purity, Regal, Screen, Showbizznet, Sled, Technologia…). El archivo `go.txt` original traía la **clave de registro** de la versión Pro; se excluyó del zip publicado para no distribuirla.
+Se conserva el **instalador original** (`CopernicPro2001.exe`, 3 314 688 B; instalador Wise con sello 1.0.0.3) y **16 pieles** `.csk` (Albert, Brown, Bubblegum, Cube, Electric, Excelsior, Fantasy, Flatscape, Openstep-eui, Purity, Regal, Screen, Showbizznet, Sled, Technologia…).
 
 ## Uso personal
 

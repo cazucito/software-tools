@@ -24,7 +24,7 @@ published: true
 
 ## La copia conservada
 
-Se conserva el paquete de instalación completo (**18 075 961 B** comprimidos, 84 archivos): `Setup.exe` (InstallShield), los CAB del programa, `DXMEDIA.EXE` y utilidades. Se excluyeron del ZIP la carpeta `fredoom` —con un serial y su nota— y el NFO de release, ambos en la carpeta privada.
+Se conserva el paquete de instalación completo (**18 075 961 B** comprimidos, 84 archivos): `Setup.exe` (InstallShield), los CAB del programa, `DXMEDIA.EXE` y utilidades. El ZIP publicado excluye la carpeta `fredoom`.
 
 ## Uso personal
 

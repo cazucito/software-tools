@@ -24,7 +24,7 @@ published: true
 
 ## La copia conservada
 
-Se conserva el instalador **`winpdfeditor.exe` de la versión 2.0.1** (28 391 488 B), hecho con Inno Setup y firmado por `http://www.WinPDFEditor.com`. La copia original incluía un `key.zip` con la clave de registro; se separó y **no se publica** (ver la carpeta privada de inventario). Aquí solo queda el instalador.
+Se conserva el instalador **`winpdfeditor.exe` de la versión 2.0.1** (28 391 488 B), hecho con Inno Setup y firmado por `http://www.WinPDFEditor.com`. Aquí solo queda el instalador.
 
 ## Uso personal
 

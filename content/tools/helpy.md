@@ -23,7 +23,7 @@ published: true
 
 ## La copia conservada
 
-Se conserva `Helpy 1.0.zip` (**359 082 B**) con `Helpy.DOT`, `Helpy.hlp`, `Install.doc`, `readme.txt` y el `FILE_ID.DIZ` del release; este último se separó a la carpeta privada. **Contiene macros**: se conserva como documento, no se recomienda abrirlo en Word moderno sin analizarlo.
+Se conserva `Helpy 1.0.zip` (**359 082 B**) con `Helpy.DOT`, `Helpy.hlp`, `Install.doc` y `readme.txt`. **Contiene macros**: se conserva como documento, no se recomienda abrirlo en Word moderno sin analizarlo.
 
 ## Uso personal
 

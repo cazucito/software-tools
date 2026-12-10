@@ -26,11 +26,11 @@ Era la herramienta para mirar dentro de un ejecutable, corregir un archivo daña
 
 ## La copia conservada
 
-Se conserva `hw32v31.exe` (**1 836 032 B**, «Hex Workshop» 3.11, BreakPoint Software, sello PE del **13 de agosto de 1999**). Instalador, sin clave.
+Se conserva `hw32v31.exe` (**1 836 032 B**, «Hex Workshop» 3.11, BreakPoint Software, sello PE del **13 de agosto de 1999**). Instalador.
 
 ## Uso personal
 
-Se conserva como la lupa sobre los binarios: cabeceras, parches y comparaciones. Sin periodo de uso registrado.
+Se conserva como la lupa sobre los binarios: cabeceras, diferencias y comparaciones. Sin periodo de uso registrado.
 
 ## Estado
 

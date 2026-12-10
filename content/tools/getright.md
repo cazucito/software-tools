@@ -26,7 +26,7 @@ Era la solución de la época del módem: bajar 50 MB sin perderlo todo a la mit
 
 ## La copia conservada
 
-Se conserva el instalador `Getrt510.exe` (**3 048 387 B**, «GetRight Installation», Headlight Software, sello PE del **25 de abril de 2000**) y las máscaras que traía el lote. El `.info` con la clave de registro se separó a la carpeta privada.
+Se conserva el instalador `Getrt510.exe` (**3 048 387 B**, «GetRight Installation», Headlight Software, sello PE del **25 de abril de 2000**) y las máscaras que traía el lote.
 
 ## Uso personal
 

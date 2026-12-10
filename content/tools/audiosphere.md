@@ -26,7 +26,7 @@ El sitio del fabricante lo presentaba como «The Ultimate Volume Control Replace
 
 ## La copia conservada
 
-Se conserva el zip original de **AudioSphere 2.57**, publicado el **25 de julio de 2001** por **Svet-Soft** (653 289 B). Contiene `ausp257.exe` (670 657 B), el `readme.txt`, la licencia y el `file_id.diz`. Era **shareware**: 14,97 USD la copia individual, con 30 días de garantía.
+Se conserva el zip original de **AudioSphere 2.57**, publicado el **25 de julio de 2001** por **Svet-Soft** (653 289 B). Contiene `ausp257.exe` (670 657 B), el `readme.txt` y la licencia. Era **shareware**: 14,97 USD la copia individual, con 30 días de garantía.
 
 ## Uso personal
 

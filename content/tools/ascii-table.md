@@ -23,7 +23,7 @@ published: true
 
 ## La copia conservada
 
-Se conserva `Ascii Table.exe` (**31 744 B**, producto «ASCII TABLE Application» 2.0.1.1, Rob Warner, sello PE del **28 de enero de 1997**). Sin instalador ni clave.
+Se conserva `Ascii Table.exe` (**31 744 B**, producto «ASCII TABLE Application» 2.0.1.1, Rob Warner, sello PE del **28 de enero de 1997**). Sin instalador.
 
 ## Uso personal
 

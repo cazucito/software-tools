@@ -32,7 +32,7 @@ Lo desarrollaron tres ingenieros técnicos españoles —**Fernando Acevedo, Án
 
 Se conserva el **instalador original de 2003** completo: 128 archivos, 53 811 674 B sin comprimir, empaquetado en `codigo-b-3.0-2003.zip` (49 366 010 B). Es el CD de instalación de Visual Basic 5: el ejecutable `CODIGO_B.EXE` es la versión **3.0.0.0** (1 de septiembre de 2003), acompañado del runtime de VB5, las 36 imágenes `DORE_*.BMP`, los textos bíblicos (`PENTA.H`, `224–250.H`, `L1–L5`), el léxico (`LEXICO_A–Z.rtf`), la ayuda en RTF y la fuente hebrea `WEHAD.TTF`.
 
-> **Nota de conservación**: la copia de Internet Archive (sinresolver.com) incluye un **parche** del ejecutable fechado el 29 de septiembre de 2003; la que se conserva aquí es el ejecutable **original del 1 de septiembre**, sin parchear. También se corrigió el nombre del archivo `LEXICO_Ñ.rt_`, que había llegado con la Ñ mal codificada.
+> **Nota de conservación**: la copia conservada es el ejecutable **original del 1 de septiembre de 2003**. También se corrigió el nombre del archivo `LEXICO_Ñ.rt_`, que había llegado con la Ñ mal codificada.
 
 ## Uso personal
 
@@ -40,7 +40,7 @@ Lo usé para **experimentar**: la promesa de encontrar mensajes ocultos y «pron
 
 ## Enlaces
 
-- [Copia en Internet Archive (sinresolver.com)](https://archive.org/details/codigo-b-sinresolver.com) — incluye el parche.
+- [Copia en Internet Archive (sinresolver.com)](https://archive.org/details/codigo-b-sinresolver.com).
 - [Ficha del libro en Open Library](https://openlibrary.org/books/OL9131629M) — Edaf, 2004.
 
 > **Nota de fechas**: 2003 es la fecha de distribución del programa; el dueño no recuerda cuándo empezó ni cuándo dejó de usarlo, así que no hay fecha de fin registrada.

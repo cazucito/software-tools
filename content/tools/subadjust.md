@@ -31,6 +31,6 @@ Lo conservo como ejemplo de las herramientas de sincronización que acompañaban
 
 ## Estado
 
-SubAdjust quedó como freeware histórico. Esta copia es el portable original, sin claves.
+SubAdjust quedó como freeware histórico. Esta copia es el portable original.
 
 > **Nota de fechas**: 2004 es el año estimado de la versión 1.56; el dueño no recuerda cuándo empezó ni cuándo dejó de usarlo.

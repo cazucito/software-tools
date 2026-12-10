@@ -17,7 +17,7 @@ JCreator, de Xinox Software, era el IDE Java que no pedía nada: un ejecutable n
 ## Qué se conserva
 
 - **JCreator Pro 3.10** — instalador de la edición Pro (`JCreator 3.10.exe`).
-- **JCreator Pro 2.5** — paquete de instalación (`JCreatorPro25.zip`). Se publica una copia limpia: el ZIP original incluía un ejecutable de clave (`KEY.exe`) y un DIZ de release, que quedan en cuarentena y no viajan al servidor.
+- **JCreator Pro 2.5** — paquete de instalación (`JCreatorPro25.zip`). Se publica una copia limpia del paquete de instalación.
 
 ## Por qué se conserva
 

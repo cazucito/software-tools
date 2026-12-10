@@ -23,7 +23,7 @@ published: true
 
 ## La copia conservada
 
-Se conserva el instalador de **DVDtoOGM 1.41 beta** (`dvdtoogm-1.41-beta.exe`, 7 074 818 B), con sello de **diciembre de 2002**. Es una beta completa, sin serial ni componentes adicionales.
+Se conserva el instalador de **DVDtoOGM 1.41 beta** (`dvdtoogm-1.41-beta.exe`, 7 074 818 B), con sello de **diciembre de 2002**. Es una beta completa.
 
 ## Uso personal
 

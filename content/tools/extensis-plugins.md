@@ -24,7 +24,7 @@ published: true
 
 ## La copia conservada
 
-Se conserva la carpeta `_PlugIn/Extensis` (**22 MB**) con `PHOTOFRA.EXE`, `INTELLIH.EXE`, `PHOTOTOO.EXE`, `PhotoBevel.exe` y `PORTFOLI.EXE`. Las claves (`go!.txt`) y el desbloqueo `AllExtensisProducts.exe`/`.txt` se separaron a la carpeta privada.
+Se conserva la carpeta `_PlugIn/Extensis` (**22 MB**) con `PHOTOFRA.EXE`, `INTELLIH.EXE`, `PHOTOTOO.EXE`, `PhotoBevel.exe` y `PORTFOLI.EXE`.
 
 ## Uso personal
 

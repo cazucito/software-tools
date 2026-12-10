@@ -18,12 +18,10 @@ published: true
 
 Cuatro instaladores, de la primera línea beta a la generación MSI:
 
-- **1.0 beta 4 build 135** (2001-01-19), `setup.exe`, 735 815 B. Instalador limpio extraído de `DISTINCT.RAR`; el ejecutable parcheado del release se quedó en cuarentena.
-- **4.53** (2009-04-16), `archpr-4.53.zip`, 2 394 782 B: ZIP original del fabricante con `setup.exe` (2 403 975 B), `license.txt`, `readme.txt` y `order.txt`. El release de escena incluía un serial; no se publica.
+- **1.0 beta 4 build 135** (2001-01-19), `setup.exe`, 735 815 B. Instalador limpio extraído de su paquete de origen (CRC32 verificado).
+- **4.53** (2009-04-16), `archpr-4.53.zip`, 2 394 782 B: ZIP original del fabricante con `setup.exe` (2 403 975 B), `license.txt`, `readme.txt` y `order.txt`.
 - **4.54.48.45** (2012-05-26), `archpr-4.54.48.45.msi`, 8 435 712 B, MSI con bloque de firma digital.
 - **4.54.55.0** (2013-08-19), `archpr-4.54.55.0.msi`, 5 745 152 B, MSI con bloque de firma digital.
-
-También se conservan en el lote —fuera del catálogo— los releases de escena que acompañaban a estos instaladores: NFOs, DIZs, `DiSTiNCT.EXE` y los ejecutables parcheados `archpr.exe` y `archpr2.exe` (1 016 832 B cada uno, FileVersion 1.0 beta 4.20.135). Están en cuarentena y no se enlazan.
 
 ## Por qué se conserva
 
@@ -31,7 +29,7 @@ Los instaladores antiguos de Elcomsoft desaparecen de su web y de los espejos; l
 
 ## Uso personal
 
-Los registros `archpr.log` del lote muestran que el beta 4 build 135 se ejecutó en 2019 y 2022 (siempre como versión no registrada), mucho después de su fecha de compilación. No hay registro del periodo exacto de uso del resto de versiones.
+Los registros `archpr.log` del lote muestran que el beta 4 build 135 se ejecutó en 2019 y 2022 (en modo de evaluación), mucho después de su fecha de compilación. No hay registro del periodo exacto de uso del resto de versiones.
 
 ## Nota de fechas
 

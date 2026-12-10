@@ -4,7 +4,7 @@ slug: "accessrecovery"
 year: 2001
 category: "tool"
 tags: ["access", "microsoft", "recuperacion", "datos", "windows", "shareware"]
-context: "Utilidad para rescatar datos de bases Microsoft Access dañadas; release 1.0 de 2001."
+context: "Utilidad para rescatar datos de bases Microsoft Access dañadas; versión 1.0 de 2001."
 usedUntil: null
 successor: null
 successorSlug: null
@@ -16,8 +16,7 @@ published: true
 
 ## Qué se conserva
 
-- **1.0** (release 2001-03-16), `arsetup.exe`, 707 566 B, instalador limpio extraído de `e-ary1.rar`; el CRC32 coincide.
-- En cuarentena: el serial y los NFOs del release de EMBRACE.
+- **1.0** (2001-03-16), `arsetup.exe`, 707 566 B, instalador limpio extraído de su paquete de origen; el CRC32 coincide.
 
 ## Por qué se conserva
 
@@ -25,4 +24,4 @@ Access fue la base de datos de escritorio de Office y los `.mdb` dañados eran u
 
 ## Nota de fechas
 
-2001 es la fecha del release (16 de marzo); la cabecera PE del instalador marca 2000-04-25. No hay registro del periodo de uso.
+2001 es la fecha de la versión (16 de marzo); la cabecera PE del instalador marca 2000-04-25. No hay registro del periodo de uso.

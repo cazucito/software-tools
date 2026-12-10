@@ -24,7 +24,7 @@ published: true
 
 ## La copia conservada
 
-Se conserva `csm35demo.exe` (**5 030 943 B**, «CD Storage Master 3 (Demo Version 3.5) Setup», cdstorager.com). Sin clave.
+Se conserva `csm35demo.exe` (**5 030 943 B**, «CD Storage Master 3 (Demo Version 3.5) Setup», cdstorager.com).
 
 ## Uso personal
 

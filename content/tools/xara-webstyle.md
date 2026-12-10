@@ -24,7 +24,7 @@ published: true
 
 ## La copia conservada
 
-Se conserva el ZIP original `webstyle.zip` (**2 547 372 B**), con `webstyle/install.exe` (instalador, 2 626 096 B) y el `file_id.diz` del release. Se excluyen del paquete publicado el `reg.exe` (utilidad de registro, en cuarentena) y el `.diz`.
+Se conserva el ZIP original `webstyle.zip` (**2 547 372 B**), con `webstyle/install.exe` (instalador, 2 626 096 B). El paquete publicado contiene solo la instalación.
 
 ## Uso personal
 

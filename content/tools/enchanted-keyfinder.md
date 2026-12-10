@@ -3,8 +3,8 @@ name: "Enchanted Keyfinder"
 slug: "enchanted-keyfinder"
 year: 2008
 category: "tool"
-tags: ["claves", "windows", "utilidades", "open-source"]
-context: "Buscador de claves de producto de Windows y Office; conservo la beta 0.1 beta 7."
+tags: ["licencias", "windows", "utilidades", "open-source"]
+context: "Buscador de licencias de producto de Windows y Office; conservo la beta 0.1 beta 7."
 usedUntil: null
 successor: null
 successorSlug: null
@@ -12,16 +12,16 @@ related: []
 published: true
 ---
 
-**Enchanted Keyfinder** es un **buscador de claves de producto** de Windows, Office y otros programas de Microsoft, de código abierto. La copia conservada es la **0.1 beta 7**.
+**Enchanted Keyfinder** es un **buscador de licencias de producto** de Windows, Office y otros programas de Microsoft, de código abierto. La copia conservada es la **0.1 beta 7**.
 
 ## Qué ofrecía
 
-- Lectura de la **clave de producto** desde el registro y los archivos de activación.
+- Lectura de la **licencia de producto** desde el registro y los archivos de activación.
 - Soporte de Windows XP, Vista, 7, Office y Visual Studio.
 - Interfaz mínima y versión de línea de comandos.
 - Guardado del resultado en texto para reinstalaciones.
 
-Era la herramienta para recuperar la clave antes de formatear un equipo, cuando la etiqueta del portátil ya no se leía.
+Era la herramienta para recuperar la licencia antes de formatear un equipo, cuando la etiqueta del portátil ya no se leía.
 
 ## La copia conservada
 

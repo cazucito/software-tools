@@ -24,7 +24,7 @@ published: true
 
 ## La copia conservada
 
-Se conserva la carpeta `stars26` con `setup.exe`, `ReadMe.txt` y el `file_id.diz` del release; este último se separó a la carpeta privada.
+Se conserva la carpeta `stars26` con `setup.exe` y `ReadMe.txt`.
 
 ## Uso personal
 

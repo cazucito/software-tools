@@ -24,7 +24,7 @@ published: true
 
 ## La copia conservada
 
-Se conserva el instalador `BCompare-4.4.0.25886.exe` (**22 663 128 B**, recursos «Beyond Compare 4», Scooter Software, sello PE del **9 de agosto de 2021**). Sin clave ni parche.
+Se conserva el instalador `BCompare-4.4.0.25886.exe` (**22 663 128 B**, recursos «Beyond Compare 4», Scooter Software, sello PE del **9 de agosto de 2021**).
 
 ## Uso personal
 

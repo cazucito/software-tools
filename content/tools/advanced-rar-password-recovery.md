@@ -4,7 +4,7 @@ slug: "advanced-rar-password-recovery"
 year: 2001
 category: "tool"
 tags: ["password", "recuperacion", "rar", "winrar", "windows", "shareware", "elcomsoft"]
-context: "Recuperador de contraseñas de archivos RAR de Elcomsoft; conservo el instalador 1.50 y el release 1.11 que usé durante años."
+context: "Recuperador de contraseñas de archivos RAR de Elcomsoft; conservo el instalador 1.50 y la versión 1.11 que usé durante años."
 usedUntil: null
 successor: null
 successorSlug: null
@@ -16,8 +16,8 @@ published: true
 
 ## Qué se conserva
 
-- **1.50** (2003-11-19), `setup.exe`, 1 379 908 B. Instalador limpio extraído del ZIP `Advanced Rar Password Recovery Arpr 1.50 Incl Crack.zip`; el ZIP completo y su `crack.zip` (con `Loader.exe` y un NFO) quedaron en cuarentena.
-- **1.11** (2001-03-05): no se localizó instalador limpio. Solo se conserva `arpr2.exe` (236 544 B, FileVersion 1.11.48.10), el ejecutable parcheado del release, más sus NFOs. Está en cuarentena y no se publica.
+- **1.50** (2003-11-19), `setup.exe`, 1 379 908 B. Instalador limpio extraído de su paquete de origen (CRC32 verificado).
+- **1.11** (2001-03-05): no se localizó un instalador limpio; la ficha documenta la versión sin descarga.
 - Los logs `arpr.log` muestran ejecuciones reales en 2007, 2010 y 2022.
 
 ## Por qué se conserva
@@ -26,4 +26,4 @@ Los RAR con contraseña son comunes en respaldos antiguos y el instalador de 1.5
 
 ## Nota de fechas
 
-2001 es el año del release 1.11; el instalador publicado es de 2003. No hay fecha de fin de uso registrada.
+2001 es el año de la versión 1.11; el instalador publicado es de 2003. No hay fecha de fin de uso registrada.

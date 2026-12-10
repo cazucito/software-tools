@@ -23,7 +23,7 @@ published: true
 
 ## La copia conservada
 
-Se conserva el instalador `EyeCandy4K.exe` (**1 023 143 B**). La clave de registro (`go!.txt`) se separó a la carpeta privada; el paquete publicado va sin ella.
+Se conserva el instalador `EyeCandy4K.exe` (**1 023 143 B**). El paquete publicado contiene solo el instalador.
 
 ## Uso personal
 

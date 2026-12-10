@@ -23,7 +23,7 @@ published: true
 
 ## La copia conservada
 
-Se conserva la carpeta `_PlugIn` (**44 MB**) con `_8BF` (237 filtros), `PICO` (gestor y su ZIP completo) y las carpetas de Alien Skin y Extensis. Las claves (`go!.txt`) y el desbloqueo de Extensis se separaron a la carpeta privada. El paquete publicado incluye `_8BF` y PICO.
+Se conserva la carpeta `_PlugIn` (**44 MB**) con `_8BF` (237 filtros), `PICO` (gestor y su ZIP completo) y las carpetas de Alien Skin y Extensis. El paquete publicado incluye `_8BF` y PICO.
 
 ## Uso personal
 

@@ -24,7 +24,7 @@ published: true
 
 ## La copia conservada
 
-Se conserva el instalador `Intervideo.WinDVD.Platinum.5.exe` (**14 007 808 B**; recursos «WinDVD 4.0» e InterVideo —el stub conserva la versión anterior—, sello PE del **13 de agosto de 1999**). El keygen `.key.exe` que lo acompañaba se separó a la carpeta privada.
+Se conserva el instalador `Intervideo.WinDVD.Platinum.5.exe` (**14 007 808 B**; recursos «WinDVD 4.0» e InterVideo —el stub conserva la versión anterior—, sello PE del **13 de agosto de 1999**).
 
 ## Uso personal
 

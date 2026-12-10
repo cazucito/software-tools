@@ -25,7 +25,7 @@ Fue el intento de DivXNetworks de llevar su códec al público general, frente a
 
 ## La copia conservada
 
-Se conserva el instalador `Dr. DivX v1.0.2.exe` (**11 522 048 B**, sello PE del **10 de marzo de 2003**). El `.key.info` que lo acompañaba —arte ASCII con la clave— se separó a la carpeta privada.
+Se conserva el instalador `Dr. DivX v1.0.2.exe` (**11 522 048 B**, sello PE del **10 de marzo de 2003**).
 
 ## Uso personal
 

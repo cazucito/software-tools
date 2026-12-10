@@ -4,7 +4,7 @@ slug: "flaskmpeg"
 year: 2000
 category: "tool"
 tags: ["dvd", "divx", "encoding", "avisynth", "open-source"]
-context: "Uno de los primeros front-ends libres de DVD a AVI; conservo la 0.594 con el parche px3."
+context: "Uno de los primeros front-ends libres de DVD a AVI; conservo la 0.594 con la revisión px3."
 usedUntil: null
 successor: null
 successorSlug: null
@@ -12,7 +12,7 @@ related: ["virtualdub", "dr-divx", "dvd2avi", "dvdx"]
 published: true
 ---
 
-**FlaskMPEG** es uno de los **primeros front-ends libres de DVD a AVI** para Windows. La copia conservada es la **0.594** con el parche **px3 fix 0.0.4e**, de agosto de 2000.
+**FlaskMPEG** es uno de los **primeros front-ends libres de DVD a AVI** para Windows. La copia conservada es la **0.594** con la revisión **px3 fix 0.0.4e**, de agosto de 2000.
 
 ## Qué ofrecía
 

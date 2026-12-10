@@ -22,7 +22,7 @@ Se distribuyó en ediciones Enterprise, Embedded y cliente, y se integró en pro
 - **PointBase 4.7 EV** — instalador para Windows (`pbinstall47ev-win.exe`).
 - **PointBase 5.3 EV** — instalador para Unix (`pbinstall53ev-unix.bin`).
 - **Clientes JDBC** — `pbclient40re.jar` y `pbclient53ev.jar`.
-- **Licencia de evaluación** — `pbembedded.lic`, con vencimiento 2006-01-03 y firmada por el fabricante; se conserva como parte del paquete, no es una clave de registro.
+- **Licencia de evaluación** — `pbembedded.lic`, con vencimiento 2006-01-03 y firmada por el fabricante; se conserva como parte del paquete.
 
 ## Por qué se conserva
 

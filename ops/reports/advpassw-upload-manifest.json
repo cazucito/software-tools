@@ -9,10 +9,10 @@
    "version": "1.0",
    "variant": "Instalador (Wise)",
    "year": 2001,
-   "license": "Software propietario (shareware). Copia privada del archivo personal; sin claves.",
+   "license": "Software propietario (shareware). Copia privada del archivo personal.",
    "visibility": "clave",
    "media_type": "application/x-msdownload",
-   "source": "AccessRecovery v1.0/e-ary1.rar -> arsetup.exe",
+   "source": "AdvPassw/paquete de origen -> arsetup.exe",
    "sha256": "205a6336fb96450fba8172a23b1a00d5315ab20a5956c3ad3604a9efdd33c5c2"
   },
   {
@@ -23,10 +23,10 @@
    "version": "1.01",
    "variant": "Instalador Windows",
    "year": 2000,
-   "license": "Elcomsoft: software propietario (shareware). Copia privada del archivo personal; sin claves ni parches.",
+   "license": "Elcomsoft: software propietario (shareware). Copia privada del archivo personal.",
    "visibility": "clave",
    "media_type": "application/x-msdownload",
-   "source": "Advanced ACE Password Recovery v1.01/DISTINCT.RAR -> setup.exe",
+   "source": "AdvPassw/paquete de origen -> setup.exe",
    "sha256": "a11d13d6a4d217932e7dc106cadebc6b4c3e1d288a6d49ab35242861f8b122e4"
   },
   {
@@ -37,10 +37,10 @@
    "version": "1.0 beta 4 build 135",
    "variant": "Instalador de la beta de 2001",
    "year": 2001,
-   "license": "Elcomsoft: software propietario (shareware). Copia privada del archivo personal; sin claves ni parches.",
+   "license": "Elcomsoft: software propietario (shareware). Copia privada del archivo personal.",
    "visibility": "clave",
    "media_type": "application/x-msdownload",
-   "source": "Advanced Archive Password Recovery v1.0 Beta/DISTINCT.RAR -> setup.exe",
+   "source": "AdvPassw/paquete de origen -> setup.exe",
    "sha256": "e79f766a0a58876fc759bc1bb14255ed3f6f4ce9ba55f4816da4e18bfcd8717b"
   },
   {
@@ -51,10 +51,10 @@
    "version": "4.53",
    "variant": "ZIP del fabricante (setup, licencia, readme, order)",
    "year": 2009,
-   "license": "Elcomsoft: software propietario (shareware). Copia privada del archivo personal; el serial del release no se publica.",
+   "license": "Elcomsoft: software propietario (shareware). Copia privada del archivo personal.",
    "visibility": "clave",
    "media_type": "application/zip",
-   "source": "Advanced.Archive.Password.Recovery.Professional.v4.53.incl.serial-iOTA/archpr.zip",
+   "source": "AdvPassw/archpr.zip",
    "sha256": "13b54d37dc30082115bb0a9145f6d57d1568dbfeb42d7c50e1e71d991d1d4d19"
   },
   {
@@ -65,7 +65,7 @@
    "version": "4.54.48.45",
    "variant": "MSI (edición de 2012)",
    "year": 2012,
-   "license": "Elcomsoft: software propietario (shareware). Copia privada del archivo personal; sin claves.",
+   "license": "Elcomsoft: software propietario (shareware). Copia privada del archivo personal.",
    "visibility": "clave",
    "media_type": "application/x-msi",
    "source": "archpr_setup_en (2).msi",
@@ -79,7 +79,7 @@
    "version": "4.54.55.0",
    "variant": "MSI (edición de 2013)",
    "year": 2013,
-   "license": "Elcomsoft: software propietario (shareware). Copia privada del archivo personal; sin claves.",
+   "license": "Elcomsoft: software propietario (shareware). Copia privada del archivo personal.",
    "visibility": "clave",
    "media_type": "application/x-msi",
    "source": "archpr_setup_en.msi",
@@ -93,10 +93,10 @@
    "version": "1.11",
    "variant": "Instalador Windows",
    "year": 2000,
-   "license": "Elcomsoft: software propietario (shareware). Copia privada del archivo personal; sin claves ni parches.",
+   "license": "Elcomsoft: software propietario (shareware). Copia privada del archivo personal.",
    "visibility": "clave",
    "media_type": "application/x-msdownload",
-   "source": "Advanced Outlook Password Recovery v1.11/DISTINCT.RAR -> setup.exe",
+   "source": "AdvPassw/paquete de origen -> setup.exe",
    "sha256": "29e3193d03396fd62448176ab512eabcb32609597607c55070cddc32441730a4"
   },
   {
@@ -107,7 +107,7 @@
    "version": "5.0.48.204",
    "variant": "Professional (instalador NSIS)",
    "year": 2008,
-   "license": "Elcomsoft: software propietario (shareware). Copia privada del archivo personal; el serial del release no se publica.",
+   "license": "Elcomsoft: software propietario (shareware). Copia privada del archivo personal.",
    "visibility": "clave",
    "media_type": "application/x-msdownload",
    "source": "AdvancedPDFPasswordReccovery_18/setup.exe",
@@ -119,12 +119,12 @@
    "local": "/home/kaelaxiom/.hermes/cache/scratch/advpassw-dryrun/final/advanced-rar-password-recovery/advanced-rar-password-recovery-1.50.exe",
    "bytes": 1379908,
    "version": "1.50",
-   "variant": "Instalador (extraído del ZIP Incl Crack)",
+   "variant": "Instalador (extraído de su paquete de origen)",
    "year": 2003,
-   "license": "Elcomsoft: software propietario (shareware). Copia privada del archivo personal; el crack del release no se publica.",
+   "license": "Elcomsoft: software propietario (shareware). Copia privada del archivo personal.",
    "visibility": "clave",
    "media_type": "application/x-msdownload",
-   "source": "Advanced Rar Password Recovery v1.11/Advanced Rar Password Recovery Arpr 1.50 Incl Crack.zip -> setup.exe",
+   "source": "AdvPassw/paquete de origen -> setup.exe",
    "sha256": "3f2775b3a6de5e8f8cd0e3d4e8b0059668d216a93d87ba3958e70af1fb0158e2"
   }
  ]

@@ -19,12 +19,12 @@ published: true
 - Contenedores cifrados y **cifrado de particiones completas**, incluido el disco del sistema.
 - Cifrado en cascada (AES, Serpent, Twofish) y modos de ocultación de volumen.
 - Volúmenes ocultos y sistemas operativos señuelo.
-- Montaje como unidad virtual, con claves y keyfiles.
+- Montaje como unidad virtual, con contraseñas y keyfiles.
 - Versiones para Windows, macOS y Linux.
 
 ## La copia conservada
 
-Se conserva `TrueCrypt Setup 7.1a.exe` (**3 466 248 B**, «TrueCrypt» 7.1a, TrueCrypt Foundation, sello PE del **7 de febrero de 2012**). Es el instalador oficial, sin claves.
+Se conserva `TrueCrypt Setup 7.1a.exe` (**3 466 248 B**, «TrueCrypt» 7.1a, TrueCrypt Foundation, sello PE del **7 de febrero de 2012**). Es el instalador oficial.
 
 ## Uso personal
 

@@ -23,7 +23,7 @@ published: true
 
 ## La copia conservada
 
-Se conserva el instalador de **SubTitDS 1.4.0.0** (`subtit-ds-1.4.0.0.exe`, 273 759 B), con sello de **abril de 2002**. No incluye manual ni claves.
+Se conserva el instalador de **SubTitDS 1.4.0.0** (`subtit-ds-1.4.0.0.exe`, 273 759 B), con sello de **abril de 2002**. No incluye manual.
 
 ## Uso personal
 

@@ -26,7 +26,7 @@ Fue el encoder de referencia de la comunidad **KVCD**, que exprimía el MPEG-1 h
 
 ## La copia conservada
 
-Se conserva el instalador `setup.exe` (**7 982 386 B**, recursos «TMPGEnc Plus 2.5», versión 2.59.47.155, Pegasys) junto con la carpeta `plantillas` de perfiles `.mcf`; el ZIP completo son **7 244 548 B** y 45 entradas. El archivo de seriales que acompañaba al lote se separó a la carpeta privada.
+Se conserva el instalador `setup.exe` (**7 982 386 B**, recursos «TMPGEnc Plus 2.5», versión 2.59.47.155, Pegasys) junto con la carpeta `plantillas` de perfiles `.mcf`; el ZIP completo son **7 244 548 B** y 45 entradas.
 
 ## Uso personal
 

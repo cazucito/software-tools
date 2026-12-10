@@ -24,7 +24,7 @@ published: true
 
 ## La copia conservada
 
-Se conserva la carpeta `csky3231` (**~6,9 MB**) con `SETUP.EXE`, `README.TXT`, `WHATSNEW.TXT` y `LICENSE.TXT`. El `FILE_ID.DIZ` del release se separó a la carpeta privada.
+Se conserva la carpeta `csky3231` (**~6,9 MB**) con `SETUP.EXE`, `README.TXT`, `WHATSNEW.TXT` y `LICENSE.TXT`.
 
 ## Uso personal
 

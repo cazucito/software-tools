@@ -26,7 +26,7 @@ Estaba en el mismo segmento que Scenarist y Maestro era el favorito de los estud
 
 ## La copia conservada
 
-Se conserva el CD completo (instalador InstallShield de **39,9 MB**, `Offline Multiplexer`, `StandAlone Encoder`, manuales en PDF —el manual principal son **6,5 MB**—, notas de versión y guías). El ZIP publicado excluye la carpeta de **ejemplos** (113,8 MB de clips y proyectos) y el bloque de actualización y crack, que se separó a la carpeta privada: queda en **65 921 635 B** y 224 entradas.
+Se conserva el CD completo (instalador InstallShield de **39,9 MB**, `Offline Multiplexer`, `StandAlone Encoder`, manuales en PDF —el manual principal son **6,5 MB**—, notas de versión y guías). El ZIP publicado excluye la carpeta de **ejemplos** (113,8 MB de clips y proyectos): queda en **65 921 635 B** y 224 entradas.
 
 Los drivers del **dongle Sentinel** que trae el CD son parte del instalador original de Spruce, no material de desbloqueo.
 

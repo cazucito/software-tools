@@ -26,7 +26,7 @@ Fue el lector de referencia de la escena de cómics escaneados antes de que los 
 
 ## La copia conservada
 
-Se conserva el instalador `CDisplay Sequential Image Viewer 1.8.exe` (**1 189 345 B**, autoextraíble Inno Setup). No trae clave.
+Se conserva el instalador `CDisplay Sequential Image Viewer 1.8.exe` (**1 189 345 B**, autoextraíble Inno Setup).
 
 ## Uso personal
 

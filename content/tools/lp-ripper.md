@@ -22,7 +22,7 @@ published: true
 
 ## La copia conservada
 
-Se conserva el instalador **`LP Ripper 3.1.0 (Jan 09, 2000).exe`** (456 656 B), un instalador de **16 bits** (NE, Windows 3.1 o superior) con la fecha en el nombre. La copia original incluía un keygen de Mihal Soft; se separó y **no se publica** (ver la carpeta privada de inventario). Aquí solo queda el instalador.
+Se conserva el instalador **`LP Ripper 3.1.0 (Jan 09, 2000).exe`** (456 656 B), un instalador de **16 bits** (NE, Windows 3.1 o superior) con la fecha en el nombre. Aquí solo queda el instalador.
 
 ## Uso personal
 

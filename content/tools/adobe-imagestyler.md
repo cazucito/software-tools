@@ -26,7 +26,7 @@ Fue el intento de Adobe de cubrir el hueco entre Photoshop y la web; LiveMotion 
 
 ## La copia conservada
 
-Se conserva el instalador de prueba `IS1TRY.EXE` (**15 410 065 B**). El release incluía un parche de caducidad (`PZ_ADIS1.EXE`) y sus notas; ambos se separaron a la carpeta privada. El paquete publicado es solo el tryout original.
+Se conserva el instalador de prueba `IS1TRY.EXE` (**15 410 065 B**). El paquete publicado es solo el tryout original.
 
 ## Uso personal
 
@@ -36,4 +36,4 @@ Pertenece a la fase de las webs con botones y rollovers hechos a mano. Sin perio
 
 Adobe lo descatalogó en 2000 y no hay sucesor directo. Hoy el equivalente son las herramientas de diseño web actuales.
 
-> **Nota de fechas**: 1999 es la fecha del release conservado (crack de marzo de 1999).
+> **Nota de fechas**: 1999 es la fecha de la versión conservada (marzo de 1999).

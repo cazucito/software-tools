@@ -22,7 +22,7 @@ Instalar un sistema operativo en los 90s era tedioso:
 2. Instalar drivers (tarjeta de video, sonido, red)
 3. Instalar aplicaciones (Office, utilitarios)
 4. Configurar todo (preferencias, impresoras, red)
-5. Actualizar (patches, service packs)
+5. Actualizar (service packs y revisiones)
 
 Todo el proceso tomaba 1-2 días. Si el disco fallaba o había virus, empezabas de cero.
 

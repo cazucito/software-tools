@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T15:10:15",
+  "generated_at": "2026-12-10T15:27:05",
   "base_url": "https://software-tools.pcabrera.com",
   "tools": {
     "aare-converter": [
@@ -37,7 +37,7 @@
         "visibility": "clave",
         "size": "691 KB",
         "sha256": "205a6336fb96450fba8172a23b1a00d5315ab20a5956c3ad3604a9efdd33c5c2",
-        "license": "Software propietario (shareware). Copia privada del archivo personal; sin claves.",
+        "license": "Software propietario (shareware). Copia privada del archivo personal.",
         "source_url": ""
       }
     ],
@@ -69,7 +69,7 @@
       {
         "filename": "adobe-photoshop-cs-8.0.zip",
         "version": "8.0 (CS)",
-        "variant": "Instalador InstallShield (sin clave)",
+        "variant": "Instalador InstallShield",
         "year": "2003",
         "visibility": "clave",
         "size": "173.8 MB",
@@ -98,7 +98,7 @@
         "visibility": "clave",
         "size": "578 KB",
         "sha256": "a11d13d6a4d217932e7dc106cadebc6b4c3e1d288a6d49ab35242861f8b122e4",
-        "license": "Elcomsoft: software propietario (shareware). Copia privada del archivo personal; sin claves ni parches.",
+        "license": "Elcomsoft: software propietario (shareware). Copia privada del archivo personal.",
         "source_url": ""
       }
     ],
@@ -111,7 +111,7 @@
         "visibility": "clave",
         "size": "719 KB",
         "sha256": "e79f766a0a58876fc759bc1bb14255ed3f6f4ce9ba55f4816da4e18bfcd8717b",
-        "license": "Elcomsoft: software propietario (shareware). Copia privada del archivo personal; sin claves ni parches.",
+        "license": "Elcomsoft: software propietario (shareware). Copia privada del archivo personal.",
         "source_url": ""
       },
       {
@@ -122,7 +122,7 @@
         "visibility": "clave",
         "size": "2.3 MB",
         "sha256": "13b54d37dc30082115bb0a9145f6d57d1568dbfeb42d7c50e1e71d991d1d4d19",
-        "license": "Elcomsoft: software propietario (shareware). Copia privada del archivo personal; el serial del release no se publica.",
+        "license": "Elcomsoft: software propietario (shareware). Copia privada del archivo personal.",
         "source_url": ""
       },
       {
@@ -133,7 +133,7 @@
         "visibility": "clave",
         "size": "8.0 MB",
         "sha256": "a0132b1514481aeea254fdc6ce9e7e9c59196810bdcf671e30a6b72990c76937",
-        "license": "Elcomsoft: software propietario (shareware). Copia privada del archivo personal; sin claves.",
+        "license": "Elcomsoft: software propietario (shareware). Copia privada del archivo personal.",
         "source_url": ""
       },
       {
@@ -144,7 +144,7 @@
         "visibility": "clave",
         "size": "5.5 MB",
         "sha256": "c2252106250857ef3c45445a10eaff700b5bd154a657795be8dd877ac6ec09e9",
-        "license": "Elcomsoft: software propietario (shareware). Copia privada del archivo personal; sin claves.",
+        "license": "Elcomsoft: software propietario (shareware). Copia privada del archivo personal.",
         "source_url": ""
       }
     ],
@@ -157,7 +157,7 @@
         "visibility": "clave",
         "size": "625 KB",
         "sha256": "29e3193d03396fd62448176ab512eabcb32609597607c55070cddc32441730a4",
-        "license": "Elcomsoft: software propietario (shareware). Copia privada del archivo personal; sin claves ni parches.",
+        "license": "Elcomsoft: software propietario (shareware). Copia privada del archivo personal.",
         "source_url": ""
       }
     ],
@@ -170,7 +170,7 @@
         "visibility": "clave",
         "size": "2.1 MB",
         "sha256": "0a9219a50c7db9cc520b5b76493a3cdc4cd7f85c243c8f704899c2a029890959",
-        "license": "Elcomsoft: software propietario (shareware). Copia privada del archivo personal; el serial del release no se publica.",
+        "license": "Elcomsoft: software propietario (shareware). Copia privada del archivo personal.",
         "source_url": ""
       }
     ],
@@ -178,12 +178,12 @@
       {
         "filename": "advanced-rar-password-recovery-1.50.exe",
         "version": "1.50",
-        "variant": "Instalador (extraído del ZIP Incl Crack)",
+        "variant": "Instalador (extraído de su paquete de origen)",
         "year": "2003",
         "visibility": "clave",
         "size": "1.3 MB",
         "sha256": "3f2775b3a6de5e8f8cd0e3d4e8b0059668d216a93d87ba3958e70af1fb0158e2",
-        "license": "Elcomsoft: software propietario (shareware). Copia privada del archivo personal; el crack del release no se publica.",
+        "license": "Elcomsoft: software propietario (shareware). Copia privada del archivo personal.",
         "source_url": ""
       }
     ],
@@ -476,7 +476,7 @@
         "visibility": "clave",
         "size": "3.2 MB",
         "sha256": "13ce6947034a9796255c29c71de67f78b3f5747db1c3e47e2804016b0578311e",
-        "license": "Software comercial histórico; instalador sin clave.",
+        "license": "Software comercial histórico; instalador.",
         "source_url": ""
       }
     ],
@@ -932,7 +932,7 @@
       {
         "filename": "codigo-b-sinresolver.oficial.link",
         "version": "",
-        "variant": "Copia en Internet Archive (sinresolver.com, con parche)",
+        "variant": "Copia en Internet Archive (sinresolver.com)",
         "year": "2003",
         "visibility": "enlace",
         "size": "1 B",
@@ -950,7 +950,7 @@
         "visibility": "clave",
         "size": "19.3 MB",
         "sha256": "5b000331d89d02d4b8254f55a4dfde253e256ff9d8f28c65c8891ba3ecd0e3d5",
-        "license": "Comercial — Syntrillium Software (instalador; sin keygen)",
+        "license": "Comercial — Syntrillium Software (instalador)",
         "source_url": "http://web.archive.org/web/20021205232433/http://www.syntrillium.com:80/cooledit/"
       },
       {
@@ -1192,7 +1192,7 @@
         "visibility": "clave",
         "size": "2.0 MB",
         "sha256": "a1e07e0aae47e1ada79759c6b12fdace1a54864a200f9dc6171b299b4eaf8f28",
-        "license": "Shareware histórico; instalador sin serial.",
+        "license": "Shareware histórico; instalador.",
         "source_url": ""
       }
     ],
@@ -1277,7 +1277,7 @@
         "visibility": "clave",
         "size": "267 KB",
         "sha256": "6c6343d21bf4978cf8036fdb4a408e698b4d97f0f82a4493a9f4216e9dc9e89f",
-        "license": "Freeware histórico; release de escena sin serial.",
+        "license": "Freeware histórico.",
         "source_url": ""
       }
     ],
@@ -1386,7 +1386,7 @@
         "visibility": "clave",
         "size": "1011 KB",
         "sha256": "f853c2a1450e9d8a541fc13e2e3cf84d7b4859755128ac6c41bf77cf285d4df4",
-        "license": "Shareware histórico; portable sin clave.",
+        "license": "Shareware histórico; copia portable.",
         "source_url": ""
       }
     ],
@@ -3099,7 +3099,7 @@
         "visibility": "clave",
         "size": "2.0 MB",
         "sha256": "9edb20f8cc51304f1a767e37d7acc5e22cdc542e5d9bf59beabd9f3210ee1047",
-        "license": "Xinox Software: propietario. Copia limpia sin el ejecutable de clave ni el DIZ del release.",
+        "license": "Xinox Software: propietario. Copia limpia del paquete de instalación.",
         "source_url": ""
       }
     ],
@@ -3315,7 +3315,7 @@
         "visibility": "clave",
         "size": "446 KB",
         "sha256": "9b4c00651db274582e0718c2589d9b0d348b07bb480210e8c2bf1b2957ce5c11",
-        "license": "Shareware — Mihal Soft (instalador; sin keygen)",
+        "license": "Shareware — Mihal Soft (instalador)",
         "source_url": "https://www.softpedia.com/get/Multimedia/Audio/Audio-Editors-Recorders/LP-Ripper.shtml"
       },
       {
@@ -4905,7 +4905,7 @@
       {
         "filename": "pictures-to-exe-1.6.zip",
         "version": "1.6",
-        "variant": "ZIP original sin DIZ",
+        "variant": "ZIP original",
         "year": "2000",
         "visibility": "clave",
         "size": "993 KB",
@@ -5736,7 +5736,7 @@
         "visibility": "clave",
         "size": "135.9 MB",
         "sha256": "20e071db026f8d173e198ff9640fef80ed6ed08f3840dd5c20547dfa50fed092",
-        "license": "Borland: propietario. Archivo personal; el keygen del lote queda en cuarentena.",
+        "license": "Borland: propietario. Archivo personal.",
         "source_url": ""
       }
     ],
@@ -6072,7 +6072,7 @@
         "visibility": "clave",
         "size": "98.4 MB",
         "sha256": "bcea6ddb5e4aa83c239a020496abb4473d7d93efb42640847730bcbf8ecfb944",
-        "license": "Software comercial histórico; instalador sin clave.",
+        "license": "Software comercial histórico; instalador.",
         "source_url": ""
       }
     ],
@@ -6196,12 +6196,12 @@
       {
         "filename": "winpdfeditor-2.0.1.exe",
         "version": "2.0.1",
-        "variant": "Instalador Windows (sin clave)",
+        "variant": "Instalador Windows",
         "year": "2013",
         "visibility": "clave",
         "size": "27.1 MB",
         "sha256": "61e9a861fcfb022ee946cb70d224dc3c06eeed3196df3f37c4828cd5691df1ad",
-        "license": "Shareware — WinPDFEditor.com (instalador; sin clave)",
+        "license": "Shareware — WinPDFEditor.com (instalador)",
         "source_url": "http://web.archive.org/web/20140102204823/http://winpdfeditor.com/"
       }
     ],

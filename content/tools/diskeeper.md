@@ -24,7 +24,7 @@ published: true
 
 ## La copia conservada
 
-Se conserva `Diskeeper Pro 8.exe` (**20 048 360 B**, producto «Diskeeper» 8.0.478, Executive Software, sello PE del **2 de agosto de 2002**). Instalador único, sin clave.
+Se conserva `Diskeeper Pro 8.exe` (**20 048 360 B**, producto «Diskeeper» 8.0.478, Executive Software, sello PE del **2 de agosto de 2002**). Instalador único.
 
 ## Uso personal
 

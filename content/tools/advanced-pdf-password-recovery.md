@@ -18,7 +18,6 @@ published: true
 
 - **5.0.48.204** (2008-11-25), `setup.exe`, 2 214 440 B, instalador NSIS con `APDFPR.EXE` 5.00.48.204, `GPUManager.exe`, diccionarios y documentación.
 - El lote traía dos copias idénticas del instalador (`AdvancedPDFPasswordReccovery_18` y `A-PDF-P-R-Pro-5.0.48.204`); se publica una sola.
-- En cuarentena: `key.txt`, `nfo.nfo` y `file_id.diz` del release.
 
 ## Por qué se conserva
 
@@ -26,4 +25,4 @@ Los PDF protegidos con contraseñas débiles o restricciones de impresión sigue
 
 ## Nota de fechas
 
-2008 es la fecha de compilación de `APDFPR.EXE` y del instalador; el NFO del release está fechado el 16 de diciembre de 2008. No hay registro del periodo de uso.
+2008 es la fecha de compilación de `APDFPR.EXE` y del instalador (25 de noviembre). No hay registro del periodo de uso.

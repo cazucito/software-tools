@@ -23,7 +23,7 @@ published: true
 
 ## La copia conservada
 
-Se conserva el RAR original `Personal Ear Trainer 1.0 (00).rar` (**2 509 490 B**) con el instalador InstallShield de 16 bits y su readme. **No se publica descarga**: el RAR no se puede extraer sin errores (7z falla en once subelementos) y contiene el `file_id.diz` del release, que no se distribuye. Queda documentado y el archivo se conserva en el lote.
+Se conserva el RAR original `Personal Ear Trainer 1.0 (00).rar` (**2 509 490 B**) con el instalador InstallShield de 16 bits y su readme. **No se publica descarga**: el RAR no se puede extraer sin errores (7z falla en once subelementos). Queda documentado y el archivo se conserva en el lote.
 
 ## Uso personal
 
@@ -33,4 +33,4 @@ Se conserva como el entrenamiento auditivo que se hacía antes de las apps de ea
 
 Hoy hay apps específicas (Functional Ear Trainer, EarMaster) con el mismo enfoque; el instalador de 16 bits está atado a Windows antiguos.
 
-> **Nota de fechas**: 2000 es la fecha de referencia del release.
+> **Nota de fechas**: 2000 es la fecha de referencia de la versión.

@@ -23,7 +23,7 @@ La toolchain es Visual C++ 7 para Xbox: `cl.exe`, `link.exe`, `lib.exe`, las DLL
 
 ## Por qué se conserva
 
-Es material propietario de Microsoft que dejó de distribuirse hace décadas y que sostiene buena parte de la escena homebrew y de preservación de la Xbox original. Se conserva como **copia privada de archivo personal**, sin claves ni parches, y no se redistribuye.
+Es material propietario de Microsoft que dejó de distribuirse hace décadas y que sostiene buena parte de la escena homebrew y de preservación de la Xbox original. Se conserva como **copia privada de archivo personal**, sin componentes adicionales, y no se redistribuye.
 
 ## Nota de fechas
 
